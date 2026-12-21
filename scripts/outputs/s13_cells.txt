@@ -1,0 +1,10 @@
+observerade 19 saknade ['ea', 'eg', 'og', 'oi', 'ta', 'tz']
+anvanda bokstaver i losningen: abdeghiklmnoqrstuvz  oanvanda:  cfjpwxy
+S1 bokstaver 892042 IC(sum p^2) 0.0713
+   a 0.150 i 0.100 s 0.089 e 0.080 t 0.062 m 0.055 r 0.052 d 0.051 h 0.047 o 0.044 k 0.039 v 0.039 n 0.038 l 0.036 g 0.027 b 0.027 u 0.024 z 0.011 p 0.009 q 0.009 c 0.008 j 0.002
+S2 bokstaver 975605 IC(sum p^2) 0.0715
+   a 0.137 s 0.126 i 0.091 e 0.073 h 0.061 t 0.052 m 0.050 d 0.049 r 0.048 o 0.041 c 0.036 v 0.035 n 0.035 l 0.033 k 0.028 g 0.025 b 0.025 z 0.023 u 0.022 p 0.009 j 0.002
+mkhedruli IC 0.0695
+chiffer digram IC (sum p^2) 0.0837
+chiffer sorterade frekvenser 0.155 0.129 0.097 0.090 0.090 0.065 0.052 0.045 0.045 0.039 0.032 0.032 0.026 0.026 0.026 0.026 0.013 0.006 0.006
+mkhedruli sorterade 0.162 0.107 0.086 0.059 0.059 0.056 0.050 0.048 0.042 0.041 0.039 0.033 0.029 0.026 0.023 0.019 0.015 0.014 0.012

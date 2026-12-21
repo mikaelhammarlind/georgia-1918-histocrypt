@@ -1,0 +1,161 @@
+{
+ "system": "Monoalphabetic substitution of single plaintext letters by digrams; equivalent to a 5x5 checkerboard (Polybius square) whose rows are labelled d, e, o, s, t and whose columns are labelled a, g, i, n, z. 19 of the 25 cells occur. No transposition.",
+ "rows": [
+  "d",
+  "e",
+  "o",
+  "s",
+  "t"
+ ],
+ "columns": [
+  "a",
+  "g",
+  "i",
+  "n",
+  "z"
+ ],
+ "square": {
+  "d": {
+   "a": "l",
+   "g": "k",
+   "i": "o",
+   "n": "m",
+   "z": "n"
+  },
+  "e": {
+   "a": null,
+   "g": null,
+   "i": "t",
+   "n": "r",
+   "z": "s"
+  },
+  "o": {
+   "a": "g",
+   "g": null,
+   "i": null,
+   "n": "h",
+   "z": "i"
+  },
+  "s": {
+   "a": "b",
+   "g": "a",
+   "i": "e",
+   "n": "c",
+   "z": "d"
+  },
+  "t": {
+   "a": null,
+   "g": "u",
+   "i": "z",
+   "n": "v",
+   "z": null
+  }
+ },
+ "unused_cells": [
+  "ea",
+  "eg",
+  "og",
+  "oi",
+  "ta",
+  "tz"
+ ],
+ "mapping": {
+  "da": {
+   "latin": "l",
+   "georgian": "ლ",
+   "count": 7
+  },
+  "dg": {
+   "latin": "k",
+   "georgian": "კ / ქ / ხ",
+   "count": 7
+  },
+  "di": {
+   "latin": "o",
+   "georgian": "ო",
+   "count": 4
+  },
+  "dn": {
+   "latin": "m",
+   "georgian": "მ",
+   "count": 4
+  },
+  "dz": {
+   "latin": "n",
+   "georgian": "ნ",
+   "count": 6
+  },
+  "ei": {
+   "latin": "t",
+   "georgian": "თ / ტ (ჩ in tch)",
+   "count": 15
+  },
+  "en": {
+   "latin": "r",
+   "georgian": "რ",
+   "count": 14
+  },
+  "ez": {
+   "latin": "s",
+   "georgian": "ს",
+   "count": 5
+  },
+  "oa": {
+   "latin": "g",
+   "georgian": "გ",
+   "count": 2
+  },
+  "on": {
+   "latin": "h",
+   "georgian": "h, used in ch = შ, th = თ, tch = ჩ",
+   "count": 4
+  },
+  "oz": {
+   "latin": "i",
+   "georgian": "ი",
+   "count": 24
+  },
+  "sa": {
+   "latin": "b",
+   "georgian": "ბ",
+   "count": 4
+  },
+  "sg": {
+   "latin": "a",
+   "georgian": "ა",
+   "count": 20
+  },
+  "si": {
+   "latin": "e",
+   "georgian": "ე",
+   "count": 14
+  },
+  "sn": {
+   "latin": "c",
+   "georgian": "c, used for წ / ც / შ (ch) / ჩ (tch)",
+   "count": 8
+  },
+  "sz": {
+   "latin": "d",
+   "georgian": "დ",
+   "count": 5
+  },
+  "tg": {
+   "latin": "u",
+   "georgian": "უ",
+   "count": 1
+  },
+  "ti": {
+   "latin": "z",
+   "georgian": "ზ",
+   "count": 1
+  },
+  "tn": {
+   "latin": "v",
+   "georgian": "ვ",
+   "count": 10
+  }
+ },
+ "plaintext_alphabet": "Georgian written in Latin letters; c is the letter written by sn and h the letter written by on. Transliteration conventions (ch = შ, tch = ჩ, th = თ, merged k and t sounds) are inferences.",
+ "status": "PROVISIONAL (proposed solution, not confirmed against the archival image or by an original key)"
+}

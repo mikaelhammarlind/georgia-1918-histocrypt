@@ -1,0 +1,25 @@
+s=ს ts=ც q=ყ h=ჰ | {'tkveni': ['თქვენი'], 'sakme': ['საქმე']}
+s=ს ts=ც q=ყ h=ხ | {'tkveni': ['თქვენი'], 'sakme': ['საქმე']}
+s=ს ts=ც q=ხ h=ჰ | {'tkveni': ['თქვენი'], 'sakme': ['საქმე']}
+s=ს ts=ც q=ხ h=ხ | {'tkveni': ['თქვენი'], 'sakme': ['საქმე']}
+s=ს ts=წ q=ყ h=ჰ | {'tkveni': ['თქვენი'], 'sakme': ['საქმე']}
+s=ს ts=წ q=ყ h=ხ | {'tkveni': ['თქვენი'], 'sakme': ['საქმე']}
+s=ს ts=წ q=ხ h=ჰ | {'tkveni': ['თქვენი'], 'sakme': ['საქმე']}
+s=ს ts=წ q=ხ h=ხ | {'tkveni': ['თქვენი'], 'sakme': ['საქმე']}
+s=ს ts=ჩ q=ყ h=ჰ | {'tkveni': ['თქვენი'], 'sakme': ['საქმე'], 'tsertili': ['ჩერთილი']}
+s=ს ts=ჩ q=ყ h=ხ | {'tkveni': ['თქვენი'], 'sakme': ['საქმე'], 'tsertili': ['ჩერთილი']}
+s=ს ts=ჩ q=ხ h=ჰ | {'tsqenkeli': ['ჩხენკელი'], 'tkveni': ['თქვენი'], 'sakme': ['საქმე'], 'tsertili': ['ჩერთილი']}
+s=ს ts=ჩ q=ხ h=ხ | {'tsqenkeli': ['ჩხენკელი'], 'tkveni': ['თქვენი'], 'sakme': ['საქმე'], 'tsertili': ['ჩერთილი']}
+s=შ ts=ც q=ყ h=ჰ | {'sertili': ['შერთილი'], 'tkveni': ['თქვენი']}
+s=შ ts=ც q=ყ h=ხ | {'sertili': ['შერთილი'], 'tkveni': ['თქვენი']}
+s=შ ts=ც q=ხ h=ჰ | {'sertili': ['შერთილი'], 'tkveni': ['თქვენი']}
+s=შ ts=ც q=ხ h=ხ | {'sertili': ['შერთილი'], 'tkveni': ['თქვენი']}
+s=შ ts=წ q=ყ h=ჰ | {'sertili': ['შერთილი'], 'tkveni': ['თქვენი']}
+s=შ ts=წ q=ყ h=ხ | {'sertili': ['შერთილი'], 'tkveni': ['თქვენი']}
+s=შ ts=წ q=ხ h=ჰ | {'sertili': ['შერთილი'], 'tkveni': ['თქვენი']}
+s=შ ts=წ q=ხ h=ხ | {'sertili': ['შერთილი'], 'tkveni': ['თქვენი']}
+s=შ ts=ჩ q=ყ h=ჰ | {'sertili': ['შერთილი'], 'tkveni': ['თქვენი'], 'tsertili': ['ჩერთილი']}
+s=შ ts=ჩ q=ყ h=ხ | {'sertili': ['შერთილი'], 'tkveni': ['თქვენი'], 'tsertili': ['ჩერთილი']}
+s=შ ts=ჩ q=ხ h=ჰ | {'sertili': ['შერთილი'], 'tsqenkeli': ['ჩხენკელი'], 'tkveni': ['თქვენი'], 'tsertili': ['ჩერთილი']}
+s=შ ts=ჩ q=ხ h=ხ | {'sertili': ['შერთილი'], 'tsqenkeli': ['ჩხენკელი'], 'tkveni': ['თქვენი'], 'tsertili': ['ჩერთილი']}
+antal konventioner 24

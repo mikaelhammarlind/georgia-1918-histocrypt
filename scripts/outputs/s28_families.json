@@ -1,0 +1,56 @@
+{
+ "playfair": {
+  "pairs_mean": 78.41666666666667,
+  "doubled_mean": 0.0033333333333333335,
+  "frac_pairs_doubled": 4.250797024442083e-05,
+  "observed_split_pairs_mean": 3.566666666666667,
+  "frac_pairs_in_split": 0.045483528161530284,
+  "max_split_pairs": 13,
+  "runs_all_pairs_in_split": 0
+ },
+ "twosquare": {
+  "pairs_mean": 78.39666666666666,
+  "doubled_mean": 1.9833333333333334,
+  "frac_pairs_doubled": 0.025298694672392534,
+  "observed_split_pairs_mean": 4.833333333333333,
+  "frac_pairs_in_split": 0.06165228113440197,
+  "max_split_pairs": 14,
+  "runs_all_pairs_in_split": 0
+ },
+ "foursquare": {
+  "pairs_mean": 78.41333333333333,
+  "doubled_mean": 3.183333333333333,
+  "frac_pairs_doubled": 0.04059683727257269,
+  "observed_split_pairs_mean": 3.08,
+  "frac_pairs_in_split": 0.03927903417786091,
+  "max_split_pairs": 11,
+  "runs_all_pairs_in_split": 0
+ },
+ "bifid5": {
+  "pairs_mean": 77.0,
+  "doubled_mean": 3.6533333333333333,
+  "frac_pairs_doubled": 0.047445887445887444,
+  "observed_split_pairs_mean": 3.8933333333333335,
+  "frac_pairs_in_split": 0.050562770562770566,
+  "max_split_pairs": 10,
+  "runs_all_pairs_in_split": 0
+ },
+ "bifid7": {
+  "pairs_mean": 77.0,
+  "doubled_mean": 3.5766666666666667,
+  "frac_pairs_doubled": 0.04645021645021645,
+  "observed_split_pairs_mean": 3.9833333333333334,
+  "frac_pairs_in_split": 0.05173160173160173,
+  "max_split_pairs": 9,
+  "runs_all_pairs_in_split": 0
+ },
+ "bifid155": {
+  "pairs_mean": 77.0,
+  "doubled_mean": 3.8633333333333333,
+  "frac_pairs_doubled": 0.050173160173160175,
+  "observed_split_pairs_mean": 3.62,
+  "frac_pairs_in_split": 0.04701298701298701,
+  "max_split_pairs": 12,
+  "runs_all_pairs_in_split": 0
+ }
+}

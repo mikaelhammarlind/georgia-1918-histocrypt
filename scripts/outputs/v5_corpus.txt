@@ -1,0 +1,55 @@
+ordformer 137058 unika 38103
+ბერლინი          exakt    0  som del av ordform    0
+ბერლინში         exakt    0  som del av ordform    0
+თვრამეტი         exakt    2  som del av ordform    4
+ივნისი           exakt    1  som del av ordform    4
+ივნისს           exakt    1  som del av ordform    3
+არავისთან        exakt    0  som del av ordform    0
+არავის           exakt   47  som del av ordform   59
+არავითარი        exakt    5  som del av ordform    5
+ხელშეკრულობა     exakt    0  som del av ordform    0
+ხელშეკრულობას    exakt    0  som del av ordform    0
+ხელშეკრულება     exakt    0  som del av ordform    5
+ხელშეკრულებას    exakt    1  som del av ordform    1
+დადვათ           exakt    0  som del av ordform    0
+დადვა            exakt    2  som del av ordform    2
+დადვას           exakt    0  som del av ordform    0
+დადვან           exakt    0  som del av ordform    0
+დადოთ            exakt    0  som del av ordform    0
+დასდვათ          exakt    0  som del av ordform    0
+დასდოთ           exakt    0  som del av ordform    0
+დასდებთ          exakt    0  som del av ordform    0
+დადებულ          exakt    0  som del av ordform    5
+წერტილი          exakt    0  som del av ordform    0
+წერტილით         exakt    0  som del av ordform    0
+თქვენ            exakt  155  som del av ordform  408
+თქვენი           exakt  100  som del av ordform  118
+უთხრა            exakt   59  som del av ordform   63
+უთხრათ           exakt    0  som del av ordform    0
+უთხარი           exakt    5  som del av ordform   23
+ცნობები          exakt    4  som del av ordform    4
+ცნობებით         exakt    0  som del av ordform    0
+ცნობებ           exakt    0  som del av ordform    5
+თავთავის         exakt    0  som del av ordform    0
+თავთავისს        exakt    0  som del av ordform    0
+დროზედ           exakt    0  som del av ordform    0
+დროზე            exakt    8  som del av ordform    8
+მოგვეცით         exakt    1  som del av ordform    1
+მოგვეცი          exakt    0  som del av ordform    1
+აქ               exakt  181  som del av ordform 2643
+საქმე            exakt  127  som del av ordform  273
+კარგად           exakt   76  som del av ordform   78
+კარგათ           exakt    0  som del av ordform    1
+მიდის            exakt    4  som del av ordform   19
+ჩხენკელი         exakt    0  som del av ordform    0
+ჩხენკელმა        exakt    0  som del av ordform    0
+შეკრულობა        exakt    0  som del av ordform    0
+
+თვრამეტS*s+ივნის 0
+არავისთანS*s+არავითარი 0
+არS*s+დად 0
+არავისS*s+უთხრ 0
+თავS*s+დროზ 0
+აქS*s+საქმე 0
+კარგაS*s+მიდის 0
+წერტილი 0

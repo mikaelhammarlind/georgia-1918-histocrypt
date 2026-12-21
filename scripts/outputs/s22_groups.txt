@@ -1,0 +1,17 @@
+   1 berli nitvr aheti ivnim iarav
+     sasiendaoz dzozeitnen sgdnsieioz oztndzozez ozsgensgtn
+  26 imtan aravi tarik elsqe krulo
+     ozezeisgdz sgensgtnoz eisgenozdg sidasnonsi dgentgdadi
+  51 baard advat qsert ilitk venia
+     sasgsgensz sgsztnsgei onsnsienei ozdaozeidg tnsidzozsg
+  76 ravis itqra serti lisno bebit
+     ensgtnozsn ozeionensg snsieneioz daozsndzdi sasisaozei
+ 101 avtav imdro zedho gvesi tsert
+     sgtneisgtn ozezszendi tisiszdndi oatnsisnoz eisnsienei
+ 126 iliak makhe karga thidi mtsqe
+     ozdaozsgdg ezsgdgdnsi dgsgenoasg eidnozszoz ezeisnonsi
+ 151 nkeli
+     dzdgsidaoz
+kruleba 0; khelshekruleba 0; xelshekruleba 0; khelshekrulebis 1; saqme 0; saqmis 0; saqmeebi 0; midis 4; mivida 9; mivides 2; gamogzavnili 2; gzavnili 0; gzavnilia 0; gzavnil 0; momtsera 0; momtseres 0; momweres 0; pasuxi 0; pasukhi 41; cnoba 0; ambavi 63; ambebi 8; ambebit 0; ambebze 2; 
+[('khelshekrulebas', 1), ('khelshekrulebata', 4)]
+[('gagzavnili', 2), ('gamogzavnil', 1), ('gamogzavnili', 2), ('shemogzavnili', 1), ('mogzavnil', 1)]

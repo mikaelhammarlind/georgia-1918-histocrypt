@@ -1,0 +1,25 @@
+bas -4.549 tackning 0.200
+basta ensymbolbyten efter poang:
+  -4.413 tack 0.200 on: q->a  berlinitvrahetiivnimiaravimtanaravitarikelsaekrulobaardadvatasertilitkveniaravisitarasertilisnobebitavtavimdrozedhogvesitsertiliakmakhekargathidimtsaenkeli
+  -4.420 tack 0.200 dn: h->m  berlinitvrametiivnimiaravimtanaravitarikelsqekrulobaardadvatqsertilitkveniaravisitqrasertilisnobebitavtavimdrozedmogvesitsertiliakmakmekargatmidimtsqenkeli
+  -4.436 tack 0.232 on: q->i  berlinitvrahetiivnimiaravimtanaravitarikelsiekrulobaardadvatisertilitkveniaravisitirasertilisnobebitavtavimdrozedhogvesitsertiliakmakhekargathidimtsienkeli
+  -4.459 tack 0.200 dn: h->r  berlinitvraretiivnimiaravimtanaravitarikelsqekrulobaardadvatqsertilitkveniaravisitqrasertilisnobebitavtavimdrozedrogvesitsertiliakmakrekargatridimtsqenkeli
+  -4.462 tack 0.219 on: q->s  berlinitvrahetiivnimiaravimtanaravitarikelssekrulobaardadvatssertilitkveniaravisitsrasertilisnobebitavtavimdrozedhogvesitsertiliakmakhekargathidimtssenkeli
+  -4.471 tack 0.200 on: q->v  berlinitvrahetiivnimiaravimtanaravitarikelsvekrulobaardadvatvsertilitkveniaravisitvrasertilisnobebitavtavimdrozedhogvesitsertiliakmakhekargathidimtsvenkeli
+  -4.471 tack 0.323 ez: m->s  berlinitvrahetiivnisiaravistanaravitarikelsqekrulobaardadvatqsertilitkveniaravisitqrasertilisnobebitavtavisdrozedhogvesitsertiliaksakhekargathidistsqenkeli
+  -4.485 tack 0.232 dn: h->s  berlinitvrasetiivnimiaravimtanaravitarikelsqekrulobaardadvatqsertilitkveniaravisitqrasertilisnobebitavtavimdrozedsogvesitsertiliakmaksekargatsidimtsqenkeli
+  -4.485 tack 0.200 on: q->t  berlinitvrahetiivnimiaravimtanaravitarikelstekrulobaardadvattsertilitkveniaravisittrasertilisnobebitavtavimdrozedhogvesitsertiliakmakhekargathidimtstenkeli
+  -4.487 tack 0.168 dg: k->s  berlinitvrahetiivnimiaravimtanaravitariselsqesrulobaardadvatqsertilitsveniaravisitqrasertilisnobebitavtavimdrozedhogvesitsertiliasmashesargathidimtsqenseli
+basta ensymbolbyten efter ordtackning:
+  -4.471 tack 0.323 ez: m->s  berlinitvrahetiivnisiaravistanaravitarikelsqekrulobaardadvatqsertilitkveniaravisitqrasertilisnobebitavtavisdrozedhogvesitsertiliaksakhekargathidistsqenkeli
+  -4.538 tack 0.297 da: l->s  bersinitvrahetiivnimiaravimtanaravitarikessqekrusobaardadvatqsertisitkveniaravisitqrasertisisnobebitavtavimdrozedhogvesitsertisiakmakhekargathidimtsqenkesi
+  -4.670 tack 0.297 da: l->a  berainitvrahetiivnimiaravimtanaravitarikeasqekruaobaardadvatqsertiaitkveniaravisitqrasertiaisnobebitavtavimdrozedhogvesitsertiaiakmakhekargathidimtsqenkeai
+  -4.563 tack 0.271 ez: m->n  berlinitvrahetiivniniaravintanaravitarikelsqekrulobaardadvatqsertilitkveniaravisitqrasertilisnobebitavtavindrozedhogvesitsertiliaknakhekargathidintsqenkeli
+  -4.436 tack 0.232 on: q->i  berlinitvrahetiivnimiaravimtanaravitarikelsiekrulobaardadvatisertilitkveniaravisitirasertilisnobebitavtavimdrozedhogvesitsertiliakmakhekargathidimtsienkeli
+  -4.485 tack 0.232 dn: h->s  berlinitvrasetiivnimiaravimtanaravitarikelsqekrulobaardadvatqsertilitkveniaravisitqrasertilisnobebitavtavimdrozedsogvesitsertiliakmaksekargatsidimtsqenkeli
+  -4.536 tack 0.232 ez: m->t  berlinitvrahetiivnitiaravittanaravitarikelsqekrulobaardadvatqsertilitkveniaravisitqrasertilisnobebitavtavitdrozedhogvesitsertiliaktakhekargathidittsqenkeli
+  -4.586 tack 0.232 dn: h->g  berlinitvragetiivnimiaravimtanaravitarikelsqekrulobaardadvatqsertilitkveniaravisitqrasertilisnobebitavtavimdrozedgogvesitsertiliakmakgekargatgidimtsqenkeli
+  -4.661 tack 0.232 sa: b->l  lerlinitvrahetiivnimiaravimtanaravitarikelsqekrulolaardadvatqsertilitkveniaravisitqrasertilisnolelitavtavimdrozedhogvesitsertiliakmakhekargathidimtsqenkeli
+  -4.550 tack 0.226 ez: m->a  berlinitvrahetiivniaiaraviatanaravitarikelsqekrulobaardadvatqsertilitkveniaravisitqrasertilisnobebitavtaviadrozedhogvesitsertiliakaakhekargathidiatsqenkeli
+forskjuten parning, antal par 154 olika 23 exempel ['as', 'ie', 'nd', 'ao', 'zd', 'zo', 'ze', 'it', 'ne', 'ns']
+forskjutna par: forsta bokstav mangd aginz  andra deost

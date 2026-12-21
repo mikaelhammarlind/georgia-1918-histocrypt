@@ -1,0 +1,39 @@
+berlinit 0
+berlinidan 0
+berlini 0
+gzavnili 0
+gamogzavnili 2
+aravin 64
+araperi 68
+ara 528
+aravitari 5
+sertili 0
+tserili 2
+tserilit 0
+tkveni 100
+tkvens 35
+tsnobebit 0
+cnobebit 0
+cnobebi 0
+tavtavi 0
+mtavrobis 19
+droze 8
+tavdroze 0
+tavtavze 0
+tsertili 0
+tserili 2
+chkhenkeli 0
+chxenkeli 0
+chkhenkeli 0
+gh 12
+kr 3
+moxseneba 0
+mokhseneba 6
+pasukhi 41
+pasuxi 0
+[62, 86, 122] [121]
+   1 berlinitvrahetiivnimiaravimtana
+  32 ravitarikelsqekrulobaardadvatqs
+  63 ertilitkveniaravisitqrasertilis
+  94 nobebitavtavimdrozedhogvesitser
+ 125 tiliakmakhekargathidimtsqenkeli

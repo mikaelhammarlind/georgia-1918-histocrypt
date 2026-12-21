@@ -1,0 +1,32 @@
+oanvanda digram: ['ea', 'eg', 'og', 'oi', 'ta', 'tz']
+
+pos 44 q i kelsqe: digram on = q
+  bokstaver vars digram ligger 1 steg bort (ortogonalt): ['i', 'r', 's']
+  ... (aven diagonalt): ['d', 'e', 'i', 'r', 's', 't']
+  ... morseavstand <=2 pa digramniva: [('g', 2), ('i', 2), ('m', 2), ('u', 2), ('v', 2)]
+
+pos 61 q efter dadvat: digram on = q
+  bokstaver vars digram ligger 1 steg bort (ortogonalt): ['i', 'r', 's']
+  ... (aven diagonalt): ['d', 'e', 'i', 'r', 's', 't']
+  ... morseavstand <=2 pa digramniva: [('g', 2), ('i', 2), ('m', 2), ('u', 2), ('v', 2)]
+
+pos 74 sista i i tkveni: digram oz = i
+  bokstaver vars digram ligger 1 steg bort (ortogonalt): ['d', 'q', 's']
+  ... (aven diagonalt): ['d', 'q', 'r', 's']
+  ... morseavstand <=2 pa digramniva: [('n', 2), ('q', 2)]
+
+pos 81 i i itqra: digram oz = i
+  bokstaver vars digram ligger 1 steg bort (ortogonalt): ['d', 'q', 's']
+  ... (aven diagonalt): ['d', 'q', 'r', 's']
+  ... morseavstand <=2 pa digramniva: [('n', 2), ('q', 2)]
+  forvantad u ['tg']: ortogonalt avstand 5, med diagonal 3, morse 3, hamming i digram 2
+
+pos 141 t i kargat: digram ei = t
+  bokstaver vars digram ligger 1 steg bort (ortogonalt): ['o', 'r']
+  ... (aven diagonalt): ['k', 'm', 'o', 'q', 'r']
+  ... morseavstand <=2 pa digramniva: [('e', 2), ('o', 2), ('r', 1), ('s', 2), ('v', 2), ('z', 1)]
+  forvantad d ['sz']: ortogonalt avstand 4, med diagonal 2, morse 4, hamming i digram 2
+
+baslinje over alla (observerad bokstav, fel bokstav, digram)-tripplar: 323
+  ortogonalt 1 steg: 48 (0.149); med diagonal: 82 (0.254); morse <=2: 116 (0.359); en bokstav i digrammet skiljer: 112 (0.347)
+  frekvensviktat: ortogonalt 0.163, med diagonal 0.276, morse<=2 0.350

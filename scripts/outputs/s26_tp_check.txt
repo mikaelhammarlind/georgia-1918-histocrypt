@@ -1,0 +1,6 @@
+bredd 5 perm [3, 1, 4, 2, 0]
+w 5 -4.6530 perm 3 1 4 2 0 | nskhmadreulitikebisiulisaparvabunteobramvuselistsarbebadgunveladreulitkebisiashiarondaaghubatuleduskebisiistsumrtasaurteraedunelisnakhumarssagabedziulekebi
+  traffandel mot klartext 0.632 klartext nskhvadroebitikomisiebisaparlamentoumravlesobistsarmomadgenlobadroebitkomisiashi
+bredd 7 perm [3, 6, 4, 5, 1, 2, 0]
+w 7 -4.1409 perm 3 6 4 5 1 2 0 | kargebodakeristsinertidzveliunagiriegdonashuaghamevamdezedkulumburivitudzravadijdatsetskhlssaghitvalitchascherebodadatavisiukughmartisakmeebistabautshiiqot
+  traffandel mot klartext 1.000 klartext kargebodakeristsinertidzveliunagiriegdonashuaghamevamdezedkulumburivitudzravadij

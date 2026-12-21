@@ -1,0 +1,29 @@
+grupper 155 variant utan inskott 153
+0 Tiflis.
+1 N 36
+2 Monsieur le Président du Gouvernement de la
+3 République Géorgienne.1
+4 sa si en da oz dz oz ei tn en sg dn si ei
+5 oz oz tn dz oz ez oz sg en sg tn oz ez ei sg dz
+6 sg en sg tn oz ei sg en oz dg si da sn on si dg
+7 en tg da di sa sg sg en sz sg sz tn sg ei on sn
+8 si en ei oz da oz ei dg tn si dz oz sg en sg tn
+9 oz sn oz ei on en sg sn si en ei oz da oz sn dz
+10 di sa si sa oz ei sg tn ei sg tn oz ez sz en di
+11 ti si sz dn di oa tn si sn oz ei sn si en ei oz
+12 da oz sg dg2 ez sg dg dn si dg sg en oa sg ei dn oz sz
+13 oz ez ei sn on si dz dg si da oz.3
+rad 12: ['da', 'oz', 'sg', 'dg2', 'ez', 'sg', 'dg', 'dn', 'si', 'dg', 'sg', 'en', 'oa', 'sg', 'ei', 'dn', 'oz', 'sz'] antal 18 grupp 4 = dg2 grupp 14 = sg
+dg vid 130 ar grupp nr 130 dg ; sg vid 140: sg
+sn si en ei oz da oz [62, 86, 122]
+sg en sg tn oz [22, 31, 75]
+G_fr -5.012 ctrl medel -5.508 max -5.372
+G_de -5.186 ctrl medel -5.561 max -5.401
+G_en -4.924 ctrl medel -5.461 max -5.311
+G_ru_lat -4.694 ctrl medel -5.277 max -5.082
+G_ka_lat -4.549 ctrl medel -5.260 max -5.144
+V_fr -5.008 ctrl medel -5.547 max -5.450
+V_de -5.167 ctrl medel -5.577 max -5.450
+V_en -4.944 ctrl medel -5.467 max -5.259
+V_ru_lat -4.761 ctrl medel -5.267 max -5.184
+V_ka_lat -4.553 ctrl medel -5.282 max -5.084

@@ -1,0 +1,14 @@
+  1 sa si en da oz dz oz ei tn en sg dn si ei oz
+ 16 oz tn dz oz ez oz sg en sg tn oz ez ei sg dz
+ 31 sg en sg tn oz ei sg en oz dg si da sn on si
+ 46 dg en tg da di sa sg sg en sz sg sz tn sg ei
+ 61 on sn si en ei oz da oz ei dg tn si dz oz sg
+ 76 en sg tn oz sn oz ei on en sg sn si en ei oz
+ 91 da oz sn dz di sa si sa oz ei sg tn ei sg tn
+106 oz ez sz en di ti si sz dn di oa tn si sn oz
+121 ei sn si en ei oz da oz sg dg ez sg dg dn si
+136 dg sg en oa sg ei dn oz sz oz ez ei sn on si
+151 dz dg si da oz
+sn si en ei oz da oz [62, 86, 122]
+sg en sg tn oz [22, 31, 75]
+oz sg en sg tn [21, 74]

@@ -1,0 +1,4 @@
+sertili anagram: [('tserili', 2)]
+certili anagram: []
+tserili 2
+tsnobebi 4

@@ -1,0 +1,288 @@
+[
+ {
+  "name": "A nuvarande nyckel",
+  "changes": {},
+  "score": -4.548837184906006,
+  "cover": 0.2,
+  "hom": 0,
+  "pt": "berlinitvrahetiivnimiaravimtanaravitarikelsqekrulobaardadvatqsertilitkveniaravisitqrasertilisnobebitavtavimdrozedhogvesitsertiliakmakhekargathidimtsqenkeli",
+  "hits": [
+   [
+    31,
+    "aravitar"
+   ],
+   [
+    31,
+    "aravitari"
+   ],
+   [
+    34,
+    "vitar"
+   ],
+   [
+    34,
+    "vitari"
+   ],
+   [
+    69,
+    "tkven"
+   ],
+   [
+    69,
+    "tkveni"
+   ],
+   [
+    75,
+    "aravis"
+   ],
+   [
+    108,
+    "droze"
+   ],
+   [
+    136,
+    "karga"
+   ]
+  ]
+ },
+ {
+  "name": "B dn=m, ez=m (homofon)",
+  "changes": {
+   "dn": "m"
+  },
+  "score": -4.420289039611816,
+  "cover": 0.2,
+  "hom": 1,
+  "pt": "berlinitvrametiivnimiaravimtanaravitarikelsqekrulobaardadvatqsertilitkveniaravisitqrasertilisnobebitavtavimdrozedmogvesitsertiliakmakmekargatmidimtsqenkeli",
+  "hits": [
+   [
+    31,
+    "aravitar"
+   ],
+   [
+    31,
+    "aravitari"
+   ],
+   [
+    34,
+    "vitar"
+   ],
+   [
+    34,
+    "vitari"
+   ],
+   [
+    69,
+    "tkven"
+   ],
+   [
+    69,
+    "tkveni"
+   ],
+   [
+    75,
+    "aravis"
+   ],
+   [
+    108,
+    "droze"
+   ],
+   [
+    136,
+    "karga"
+   ]
+  ]
+ },
+ {
+  "name": "C dn=m, ez=s (homofon ez=sn=s)",
+  "changes": {
+   "dn": "m",
+   "ez": "s"
+  },
+  "score": -4.338987827301025,
+  "cover": 0.3548387096774194,
+  "hom": 1,
+  "pt": "berlinitvrametiivnisiaravistanaravitarikelsqekrulobaardadvatqsertilitkveniaravisitqrasertilisnobebitavtavisdrozedmogvesitsertiliaksakmekargatmidistsqenkeli",
+  "hits": [
+   [
+    22,
+    "aravis"
+   ],
+   [
+    25,
+    "vistan"
+   ],
+   [
+    31,
+    "aravitar"
+   ],
+   [
+    31,
+    "aravitari"
+   ],
+   [
+    34,
+    "vitar"
+   ],
+   [
+    34,
+    "vitari"
+   ],
+   [
+    69,
+    "tkven"
+   ],
+   [
+    69,
+    "tkveni"
+   ],
+   [
+    75,
+    "aravis"
+   ],
+   [
+    103,
+    "tavis"
+   ],
+   [
+    108,
+    "droze"
+   ],
+   [
+    131,
+    "sakme"
+   ],
+   [
+    136,
+    "karga"
+   ],
+   [
+    142,
+    "midis"
+   ]
+  ]
+ },
+ {
+  "name": "D dn=m, ez=s, on=i (homofoner)",
+  "changes": {
+   "dn": "m",
+   "ez": "s",
+   "on": "i"
+  },
+  "score": -4.227664947509766,
+  "cover": 0.3870967741935484,
+  "hom": 2,
+  "pt": "berlinitvrametiivnisiaravistanaravitarikelsiekrulobaardadvatisertilitkveniaravisitirasertilisnobebitavtavisdrozedmogvesitsertiliaksakmekargatmidistsienkeli",
+  "hits": [
+   [
+    22,
+    "aravis"
+   ],
+   [
+    25,
+    "vistan"
+   ],
+   [
+    31,
+    "aravitar"
+   ],
+   [
+    31,
+    "aravitari"
+   ],
+   [
+    34,
+    "vitar"
+   ],
+   [
+    34,
+    "vitari"
+   ],
+   [
+    69,
+    "tkven"
+   ],
+   [
+    69,
+    "tkveni"
+   ],
+   [
+    75,
+    "aravis"
+   ],
+   [
+    81,
+    "itira"
+   ],
+   [
+    103,
+    "tavis"
+   ],
+   [
+    108,
+    "droze"
+   ],
+   [
+    131,
+    "sakme"
+   ],
+   [
+    136,
+    "karga"
+   ],
+   [
+    142,
+    "midis"
+   ]
+  ]
+ },
+ {
+  "name": "E dn=m, ez=c (injektiv)",
+  "changes": {
+   "dn": "m",
+   "ez": "c"
+  },
+  "score": -4.780843734741211,
+  "cover": 0.2,
+  "hom": 0,
+  "pt": "berlinitvrametiivniciaravictanaravitarikelsqekrulobaardadvatqsertilitkveniaravisitqrasertilisnobebitavtavicdrozedmogvesitsertiliakcakmekargatmidictsqenkeli",
+  "hits": [
+   [
+    31,
+    "aravitar"
+   ],
+   [
+    31,
+    "aravitari"
+   ],
+   [
+    34,
+    "vitar"
+   ],
+   [
+    34,
+    "vitari"
+   ],
+   [
+    69,
+    "tkven"
+   ],
+   [
+    69,
+    "tkveni"
+   ],
+   [
+    75,
+    "aravis"
+   ],
+   [
+    108,
+    "droze"
+   ],
+   [
+    136,
+    "karga"
+   ]
+  ]
+ }
+]

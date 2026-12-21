@@ -1,0 +1,15 @@
+segment kelsqekruloba
+s=ს q=ყ k=კ: კელსყეკრულობა  avstand till ხელშეკრულება 4  till ხელშეკრულობა 3
+s=ს q=ყ k=ქ: ქელსყექრულობა  avstand till ხელშეკრულება 5  till ხელშეკრულობა 4
+s=ს q=ყ k=ხ: ხელსყეხრულობა  avstand till ხელშეკრულება 4  till ხელშეკრულობა 3
+s=ს q=ხ k=კ: კელსხეკრულობა  avstand till ხელშეკრულება 4  till ხელშეკრულობა 3
+s=ს q=ხ k=ქ: ქელსხექრულობა  avstand till ხელშეკრულება 5  till ხელშეკრულობა 4
+s=ს q=ხ k=ხ: ხელსხეხრულობა  avstand till ხელშეკრულება 4  till ხელშეკრულობა 3
+s=შ q=ყ k=კ: კელშყეკრულობა  avstand till ხელშეკრულება 3  till ხელშეკრულობა 2
+s=შ q=ყ k=ქ: ქელშყექრულობა  avstand till ხელშეკრულება 4  till ხელშეკრულობა 3
+s=შ q=ყ k=ხ: ხელშყეხრულობა  avstand till ხელშეკრულება 3  till ხელშეკრულობა 2
+s=შ q=ხ k=კ: კელშხეკრულობა  avstand till ხელშეკრულება 3  till ხელშეკრულობა 2
+s=შ q=ხ k=ქ: ქელშხექრულობა  avstand till ხელშეკრულება 4  till ხელშეკრულობა 3
+s=შ q=ხ k=ხ: ხელშხეხრულობა  avstand till ხელშეკრულება 3  till ხელშეკრულობა 2
+q borttaget, k= კ კელშეკრულობა avstand 2
+q borttaget, k= ხ ხელშეხრულობა avstand 2

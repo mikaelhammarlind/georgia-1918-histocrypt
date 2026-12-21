@@ -1,0 +1,11 @@
+1 1 14 1:sa 2:si 3:en 4:da 5:oz 6:dz 7:oz 8:ei 9:tn 10:en 11:sg 12:dn 13:si 14:ei
+2 15 30 15:oz 16:oz 17:tn 18:dz 19:oz 20:ez 21:oz 22:sg 23:en 24:sg 25:tn 26:oz 27:ez 28:ei 29:sg 30:dz
+3 31 46 31:sg 32:en 33:sg 34:tn 35:oz 36:ei 37:sg 38:en 39:oz 40:dg 41:si 42:da 43:sn 44:on 45:si 46:dg
+4 47 62 47:en 48:tg 49:da 50:di 51:sa 52:sg 53:sg 54:en 55:sz 56:sg 57:sz 58:tn 59:sg 60:ei 61:on 62:sn
+5 63 78 63:si 64:en 65:ei 66:oz 67:da 68:oz 69:ei 70:dg 71:tn 72:si 73:dz 74:oz 75:sg 76:en 77:sg 78:tn
+6 79 94 79:oz 80:sn 81:oz 82:ei 83:on 84:en 85:sg 86:sn 87:si 88:en 89:ei 90:oz 91:da 92:oz 93:sn 94:dz
+7 95 110 95:di 96:sa 97:si 98:sa 99:oz 100:ei 101:sg 102:tn 103:ei 104:sg 105:tn 106:oz 107:ez 108:sz 109:en 110:di
+8 111 126 111:ti 112:si 113:sz 114:dn 115:di 116:oa 117:tn 118:si 119:sn 120:oz 121:ei 122:sn 123:si 124:en 125:ei 126:oz
+9 127 144 127:da 128:oz 129:sg 130:dg[2] 131:ez 132:sg 133:dg 134:dn 135:si 136:dg 137:sg 138:en 139:oa 140:sg 141:ei 142:dn 143:oz 144:sz
+10 145 155 145:oz 146:ez 147:ei 148:sn 149:on 150:si 151:dz 152:dg 153:si 154:da 155:oz[2]
+summa 155

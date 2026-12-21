@@ -1,0 +1,452 @@
+[
+ {
+  "name": "C 1-7 berlini std",
+  "geo": "ბერლინი",
+  "en": "Berlin"
+ },
+ {
+  "name": "C 8-15 tvrameti std",
+  "geo": "თვრამეთი",
+  "en": "Tvrameti"
+ },
+ {
+  "name": "C 16-21 ivnisi std",
+  "geo": "ივნისი",
+  "en": "June"
+ },
+ {
+  "name": "C 16-21 ivnisi alt",
+  "geo": "ივნიში",
+  "en": "in June"
+ },
+ {
+  "name": "C 22-27 aravis std",
+  "geo": "არავის",
+  "en": "no one"
+ },
+ {
+  "name": "C 22-27 aravis alt",
+  "geo": "არავიშ",
+  "en": "Nothing"
+ },
+ {
+  "name": "C 28-30 tan std",
+  "geo": "თან",
+  "en": "along with"
+ },
+ {
+  "name": "31-39 aravitari std",
+  "geo": "არავითარი",
+  "en": "none"
+ },
+ {
+  "name": "40-52 kelsqekruloba std",
+  "geo": "ქელსყექრულობა",
+  "en": "beauty"
+ },
+ {
+  "name": "40-52 kelsqekruloba alt",
+  "geo": "ქელშხექრულობა",
+  "en": "Rock formation"
+ },
+ {
+  "name": "53-60 ardadvat std",
+  "geo": "არდადვათ",
+  "en": "Do not hesitate"
+ },
+ {
+  "name": "61 q std",
+  "geo": "ყ",
+  "en": "Q"
+ },
+ {
+  "name": "61 q alt",
+  "geo": "ხ",
+  "en": "Kh"
+ },
+ {
+  "name": "62-68 sertili std",
+  "geo": "სერთილი",
+  "en": "Sertil"
+ },
+ {
+  "name": "62-68 sertili alt",
+  "geo": "შერთილი",
+  "en": "connected"
+ },
+ {
+  "name": "69-74 tkveni std",
+  "geo": "თქვენი",
+  "en": "yours"
+ },
+ {
+  "name": "75-80 aravisi std",
+  "geo": "არავის",
+  "en": "no one"
+ },
+ {
+  "name": "75-80 aravisi alt",
+  "geo": "არავიშ",
+  "en": "Nothing"
+ },
+ {
+  "name": "81-85 itqra std",
+  "geo": "ითყრა",
+  "en": "threw up"
+ },
+ {
+  "name": "81-85 itqra alt",
+  "geo": "ითხრა",
+  "en": "said"
+ },
+ {
+  "name": "86-92 sertili std",
+  "geo": "სერთილი",
+  "en": "Sertil"
+ },
+ {
+  "name": "86-92 sertili alt",
+  "geo": "შერთილი",
+  "en": "connected"
+ },
+ {
+  "name": "93-100 snobebit std",
+  "geo": "სნობებით",
+  "en": "with snobs"
+ },
+ {
+  "name": "93-100 snobebit alt",
+  "geo": "შნობებით",
+  "en": "by marriage"
+ },
+ {
+  "name": "101-112 avtavisdroze std",
+  "geo": "ავთავისდროზე",
+  "en": "at the wrong time"
+ },
+ {
+  "name": "101-112 avtavisdroze alt",
+  "geo": "ავთავიშდროზე",
+  "en": "at the time of the accident"
+ },
+ {
+  "name": "113-121 dmogvesit std",
+  "geo": "დმოგვესით",
+  "en": "Let's go"
+ },
+ {
+  "name": "113-121 dmogvesit alt",
+  "geo": "დმოგვეშით",
+  "en": "with Dmogvesh"
+ },
+ {
+  "name": "122-128 sertili std",
+  "geo": "სერთილი",
+  "en": "Sertil"
+ },
+ {
+  "name": "122-128 sertili alt",
+  "geo": "შერთილი",
+  "en": "connected"
+ },
+ {
+  "name": "129-130 ak std",
+  "geo": "აქ",
+  "en": "here"
+ },
+ {
+  "name": "131-135 sakme std",
+  "geo": "საქმე",
+  "en": "case"
+ },
+ {
+  "name": "131-135 sakme alt",
+  "geo": "შაქმე",
+  "en": "Work"
+ },
+ {
+  "name": "136-141 kargat std",
+  "geo": "ქარგათ",
+  "en": "with embroidery"
+ },
+ {
+  "name": "142-146 midis std",
+  "geo": "მიდის",
+  "en": "is going"
+ },
+ {
+  "name": "142-146 midis alt",
+  "geo": "მიდიშ",
+  "en": "I'm going"
+ },
+ {
+  "name": "147-155 tsqenkeli std",
+  "geo": "ცყენქელი",
+  "en": "sad"
+ },
+ {
+  "name": "147-155 tsqenkeli alt",
+  "geo": "ჩხენქელი",
+  "en": "Chkhenkeli"
+ },
+ {
+  "name": "A 8-15 tvrahetii std",
+  "geo": "თვრაჰეთი",
+  "en": "Tvraheti"
+ },
+ {
+  "name": "A 8-15 tvrahetii alt",
+  "geo": "თვრახეთი",
+  "en": "Tvrakheti"
+ },
+ {
+  "name": "A 16-21 ivnimi std",
+  "geo": "ივნიმი",
+  "en": "June"
+ },
+ {
+  "name": "A 22-30 aravimtan std",
+  "geo": "არავიმთან",
+  "en": "with no one"
+ },
+ {
+  "name": "A 101-112 avtavimdroze std",
+  "geo": "ავთავიმდროზე",
+  "en": "At the time"
+ },
+ {
+  "name": "A 113-121 dhogvesit std",
+  "geo": "დჰოგვესით",
+  "en": "with dhogwes"
+ },
+ {
+  "name": "A 113-121 dhogvesit alt",
+  "geo": "დხოგვეშით",
+  "en": "with Dhogvesh"
+ },
+ {
+  "name": "A 131-135 makhe std",
+  "geo": "მახე",
+  "en": "trap"
+ },
+ {
+  "name": "A 142-146 hidim std",
+  "geo": "ჰიდიმ",
+  "en": "Hidim"
+ },
+ {
+  "name": "A 142-146 hidim alt",
+  "geo": "ხიდიმ",
+  "en": "the bridge"
+ },
+ {
+  "name": "C 1-30 std",
+  "geo": "ბერლინითვრამეთიივნისიარავისთან",
+  "en": "Berlin on the 4th of June"
+ },
+ {
+  "name": "C 1-30 alt",
+  "geo": "ბერლინითვრამეთიივნიშიარავიშთან",
+  "en": "near Berlin"
+ },
+ {
+  "name": "A 1-30 std",
+  "geo": "ბერლინითვრაჰეთიივნიმიარავიმთან",
+  "en": "near Berlinitvrahetiivnimiaravim"
+ },
+ {
+  "name": "A 1-30 alt",
+  "geo": "ბერლინითვრახეთიივნიმიარავიმთან",
+  "en": "near Berlinitvrakhetiivnimiaravim"
+ },
+ {
+  "name": "C 1-21 std",
+  "geo": "ბერლინითვრამეთიივნისი",
+  "en": "Berlin, June 4th"
+ },
+ {
+  "name": "C 1-21 alt",
+  "geo": "ბერლინითვრამეთიივნიში",
+  "en": "in Berlin"
+ },
+ {
+  "name": "ivnisi std",
+  "geo": "ივნისი",
+  "en": "June"
+ },
+ {
+  "name": "ivnisi alt",
+  "geo": "ივნიში",
+  "en": "in June"
+ },
+ {
+  "name": "aravistan std",
+  "geo": "არავისთან",
+  "en": "with no one"
+ },
+ {
+  "name": "aravistan alt",
+  "geo": "არავიშთან",
+  "en": "with no one"
+ },
+ {
+  "name": "tan std",
+  "geo": "თან",
+  "en": "along with"
+ },
+ {
+  "name": "C 61-100 std",
+  "geo": "ყსერთილითქვენიარავისითყრასერთილისნობებით",
+  "en": "Don't confuse yourself with anyone"
+ },
+ {
+  "name": "C 61-100 alt",
+  "geo": "ხშერთილითქვენიარავიშითხრაშერთილიშნობებით",
+  "en": "You are afraid of your relationships"
+ },
+ {
+  "name": "C 101-121 std",
+  "geo": "ავთავისდროზედმოგვესით",
+  "en": "from time to time"
+ },
+ {
+  "name": "C 101-121 alt",
+  "geo": "ავთავიშდროზედმოგვეშით",
+  "en": "Let's get rid of it"
+ },
+ {
+  "name": "C 122-155 std",
+  "geo": "ცერთილიაქსაქმექარგათმიდისცყენქელი",
+  "en": "Tsertiliakkshetkargetamidiskhekeli"
+ },
+ {
+  "name": "C 122-155 alt",
+  "geo": "ჩერთილიაქშაქმექარგათმიდიშჩხენქელი",
+  "en": "Chertiliakshakmekargatmidishchkhenkeli"
+ },
+ {
+  "name": "C 101-155 std",
+  "geo": "ავთავისდროზედმოგვესიცერთილიაქსაქმექარგათმიდისცყენქელი",
+  "en": "Sometimes we have to do a lot of work and get bored"
+ },
+ {
+  "name": "C 101-155 alt",
+  "geo": "ავთავიშდროზედმოგვეშიჩერთილიაქშაქმექარგათმიდიშჩხენქელი",
+  "en": "Avtavishdrozedmogweshichertiliakshakmekargatmidishchkhenkeli"
+ },
+ {
+  "name": "C 61-80 std",
+  "geo": "ყსერთილითქვენიარავისი",
+  "en": "Who are you?"
+ },
+ {
+  "name": "C 61-80 alt",
+  "geo": "ხშერთილითქვენიარავიში",
+  "en": "Where are you going?"
+ },
+ {
+  "name": "kandidat ივნისი",
+  "geo": "ივნისი",
+  "en": "June"
+ },
+ {
+  "name": "kandidat ივნისს",
+  "geo": "ივნისს",
+  "en": "in June"
+ },
+ {
+  "name": "kandidat ივნისში",
+  "geo": "ივნისში",
+  "en": "in June"
+ },
+ {
+  "name": "kandidat არავისთან",
+  "geo": "არავისთან",
+  "en": "with no one"
+ },
+ {
+  "name": "kandidat თვრამეტი",
+  "geo": "თვრამეტი",
+  "en": "eighteen"
+ },
+ {
+  "name": "kandidat მოგვესმა",
+  "geo": "მოგვესმა",
+  "en": "He heard us"
+ },
+ {
+  "name": "kandidat მოგვეცით",
+  "geo": "მოგვეცით",
+  "en": "give us"
+ },
+ {
+  "name": "kandidat ჩერთილი",
+  "geo": "ჩერთილი",
+  "en": "stuck"
+ },
+ {
+  "name": "kandidat შეერთილი",
+  "geo": "შეერთილი",
+  "en": "combined"
+ },
+ {
+  "name": "kandidat შეერთებული",
+  "geo": "შეერთებული",
+  "en": "United"
+ },
+ {
+  "name": "kandidat შერთვა",
+  "geo": "შერთვა",
+  "en": "turn on"
+ },
+ {
+  "name": "kandidat ერთობა",
+  "geo": "ერთობა",
+  "en": "Unity"
+ },
+ {
+  "name": "kandidat ხელშეკრულობა",
+  "geo": "ხელშეკრულობა",
+  "en": "contract"
+ },
+ {
+  "name": "kandidat ცნობებით",
+  "geo": "ცნობებით",
+  "en": "with references"
+ },
+ {
+  "name": "kandidat ცნობები",
+  "geo": "ცნობები",
+  "en": "References"
+ },
+ {
+  "name": "kandidat მიღებული",
+  "geo": "მიღებული",
+  "en": "accepted"
+ },
+ {
+  "name": "kandidat მიიღეს",
+  "geo": "მიიღეს",
+  "en": "received"
+ },
+ {
+  "name": "kandidat ჩხენკელმა",
+  "geo": "ჩხენკელმა",
+  "en": "Chkhenkel"
+ },
+ {
+  "name": "kandidat ჩხენკელის",
+  "geo": "ჩხენკელის",
+  "en": "of Chkhenkeli"
+ },
+ {
+  "name": "C hel text, ts=ჩ q=ხ, s=ს, k=ქ",
+  "geo": "ბერლინითვრამეთიივნისიარავისთანარავითარიქელსხექრულობაარდადვათხსერთილითქვენიარავისითხრასერთილისნობებითავთავისდროზედმოგვესიჩერთილიაქსაქმექარგათმიდისჩხენქელი",
+  "en": "Berlin on the 4th of June."
+ },
+ {
+  "name": "A hel text, ts=ჩ q=ხ, s=ს, k=ქ",
+  "geo": "ბერლინითვრაჰეთიივნიმიარავიმთანარავითარიქელსხექრულობაარდადვათხსერთილითქვენიარავისითხრასერთილისნობებითავთავიმდროზედჰოგვესიჩერთილიაქმახექარგათჰიდიმჩხენქელი",
+  "en": "I'm in Berlin."
+ }
+]

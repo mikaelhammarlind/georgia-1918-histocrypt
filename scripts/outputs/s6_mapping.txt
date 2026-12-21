@@ -1,0 +1,56 @@
+== G
+   1  sa  si  en  da  oz  dz  oz  ei  tn  en  sg  dn
+       b   e   r   l   i   n   i   t   v   r   a   h
+  13  si  ei  oz  oz  tn  dz  oz  ez  oz  sg  en  sg
+       e   t   i   i   v   n   i   m   i   a   r   a
+  25  tn  oz  ez  ei  sg  dz  sg  en  sg  tn  oz  ei
+       v   i   m   t   a   n   a   r   a   v   i   t
+  37  sg  en  oz  dg  si  da  sn  on  si  dg  en  tg
+       a   r   i   k   e   l   s   q   e   k   r   u
+  49  da  di  sa  sg  sg  en  sz  sg  sz  tn  sg  ei
+       l   o   b   a   a   r   d   a   d   v   a   t
+  61  on  sn  si  en  ei  oz  da  oz  ei  dg  tn  si
+       q   s   e   r   t   i   l   i   t   k   v   e
+  73  dz  oz  sg  en  sg  tn  oz  sn  oz  ei  on  en
+       n   i   a   r   a   v   i   s   i   t   q   r
+  85  sg  sn  si  en  ei  oz  da  oz  sn  dz  di  sa
+       a   s   e   r   t   i   l   i   s   n   o   b
+  97  si  sa  oz  ei  sg  tn  ei  sg  tn  oz  ez  sz
+       e   b   i   t   a   v   t   a   v   i   m   d
+ 109  en  di  ti  si  sz  dn  di  oa  tn  si  sn  oz
+       r   o   z   e   d   h   o   g   v   e   s   i
+ 121  ei  sn  si  en  ei  oz  da  oz  sg  dg  ez  sg
+       t   s   e   r   t   i   l   i   a   k   m   a
+ 133  dg  dn  si  dg  sg  en  oa  sg  ei  dn  oz  sz
+       k   h   e   k   a   r   g   a   t   h   i   d
+ 145  oz  ez  ei  sn  on  si  dz  dg  si  da  oz
+       i   m   t   s   q   e   n   k   e   l   i
+nyckel {'da': 'l', 'dg': 'k', 'di': 'o', 'dn': 'h', 'dz': 'n', 'ei': 't', 'en': 'r', 'ez': 'm', 'oa': 'g', 'on': 'q', 'oz': 'i', 'sa': 'b', 'sg': 'a', 'si': 'e', 'sn': 's', 'sz': 'd', 'tg': 'u', 'ti': 'z', 'tn': 'v'}
+== V
+   1  sa  si  en  da  oz  dz  oz  ei  tn  en  sg  dn
+       b   e   r   l   i   d   i   t   v   r   a   h
+  13  si  ei  oz  oz  tn  dz  oz  ez  oz  sg  en  sg
+       e   t   i   i   v   d   i   n   i   a   r   a
+  25  tn  oz  ez  ei  sg  dz  sg  en  sg  tn  oz  ei
+       v   i   n   t   a   d   a   r   a   v   i   t
+  37  sg  en  oz  dg  si  da  sn  on  si  dg  en  tg
+       a   r   i   k   e   l   s   m   e   k   r   u
+  49  da  di  sa  sg  sg  en  sz  sg  sz  tn  sg  ei
+       l   o   b   a   a   r   g   a   g   v   a   t
+  61  on  sn  si  en  ei  oz  da  oz  ei  dg  tn  si
+       m   s   e   r   t   i   l   i   t   k   v   e
+  73  dz  oz  sg  en  sg  tn  oz  sn  oz  ei  on  en
+       d   i   a   r   a   v   i   s   i   t   m   r
+  85  sg  sn  si  en  ei  oz  da  oz  sn  dz  di  sa
+       a   s   e   r   t   i   l   i   s   d   o   b
+  97  si  sa  oz  ei  sg  tn  ei  sg  tn  oz  ez  sz
+       e   b   i   t   a   v   t   a   v   i   n   g
+ 109  en  di  ti  si  sz  dn  di  oa  tn  si  sn  oz
+       r   o   z   e   g   h   o   q   v   e   s   i
+ 121  ei  sn  si  en  ei  oz  da  oz  sg  ez  sg  dg
+       t   s   e   r   t   i   l   i   a   n   a   k
+ 133  dn  si  dg  sg  en  oa  ei  dn  oz  sz  oz  ez
+       h   e   k   a   r   q   t   h   i   g   i   n
+ 145  ei  sn  on  si  dz  dg  si  da  oz
+       t   s   m   e   d   k   e   l   i
+nyckel {'da': 'l', 'dg': 'k', 'di': 'o', 'dn': 'h', 'dz': 'd', 'ei': 't', 'en': 'r', 'ez': 'n', 'oa': 'q', 'on': 'm', 'oz': 'i', 'sa': 'b', 'sg': 'a', 'si': 'e', 'sn': 's', 'sz': 'g', 'tg': 'u', 'ti': 'z', 'tn': 'v'}

@@ -1,0 +1,30 @@
+digram (grupper): 155  bokstaver: 310
+olika bokstaver: 10 adeginostz
+forsta position: {'d': 28, 'e': 34, 'o': 30, 's': 51, 't': 12}
+andra position: {'a': 13, 'g': 28, 'i': 34, 'n': 40, 'z': 40}
+udda positioner i bokstavsstrommen: deost  jamna: aginz
+digram med dubblerad bokstav: 0
+olika digram: 19 av 25 mojliga
+digramfrekvenser: [('oz', 24), ('sg', 20), ('ei', 15), ('si', 14), ('en', 14), ('tn', 10), ('sn', 8), ('da', 7), ('dg', 7), ('dz', 6), ('ez', 5), ('sz', 5), ('sa', 4), ('dn', 4), ('on', 4), ('di', 4), ('oa', 2), ('tg', 1), ('ti', 1)]
+rutnat rader ['d', 'e', 'o', 's', 't'] kolumner ['a', 'g', 'i', 'n', 'z']
+      a  g  i  n  z
+    d   7   7   4   4   6
+    e   0   0  15  14   5
+    o   2   0   0   4  24
+    s   4  20  14   8   5
+    t   0   1   1  10   0
+saknade kombinationer: ['ea', 'eg', 'og', 'oi', 'ta', 'tz']
+IC bokstaver: 0.1105  IC digram: 0.0778  slump digram 1/25=0.0400
+upprepade sekvenser langd 2 : 32 ['oz ei x6', 'sg en x6', 'da oz x5', 'en sg x5', 'sg tn x5', 'si en x4']
+upprepade sekvenser langd 3 : 16 ['sg tn oz x4', 'sg en sg x3', 'en sg tn x3', 'sn si en x3', 'si en ei x3', 'en ei oz x3']
+upprepade sekvenser langd 4 : 8 ['sg en sg tn x3', 'en sg tn oz x3', 'sn si en ei x3', 'si en ei oz x3', 'en ei oz da x3', 'ei oz da oz x3']
+upprepade sekvenser langd 5 : 5 ['sg en sg tn oz x3', 'sn si en ei oz x3', 'si en ei oz da x3', 'en ei oz da oz x3', 'oz sg en sg tn x2']
+upprepade sekvenser langd 6 : 3 ['sn si en ei oz da x3', 'si en ei oz da oz x3', 'oz sg en sg tn oz x2']
+upprepade sekvenser langd 7 : 1 ['sn si en ei oz da oz x3']
+upprepade sekvenser langd 8 : 0 []
+avstand upprepningar langd 3 : [3, 9, 9, 9, 24, 24, 24, 24, 24, 27, 36, 36, 36, 36, 36, 39, 44, 44, 44, 53, 53, 53, 53, 60, 60, 60, 60, 60, 64, 71, 80, 80, 105, 112, 119]
+avstand upprepningar langd 4 : [9, 9, 24, 24, 24, 24, 36, 36, 36, 36, 44, 44, 53, 53, 53, 60, 60, 60, 60, 80]
+avstand upprepningar langd 5 : [9, 24, 24, 24, 36, 36, 36, 44, 53, 53, 60, 60, 60]
+avstand upprepningar langd 6 : [24, 24, 36, 36, 53, 60, 60]
+digram upprepat direkt: [(15, 'oz'), (52, 'sg')]
+variant utan inskott: 153 grupper; da oz sg ez sg dg dn si dg sg en oa ei dn oz sz

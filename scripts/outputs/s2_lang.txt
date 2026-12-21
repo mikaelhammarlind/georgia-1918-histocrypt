@@ -1,0 +1,17 @@
+korpusstorlek (tecken): {'fr': 2479684, 'en': 3515448, 'de': 619942, 'ru_lat': 414386, 'ka_lat': 897142} ru_egen 388519 ka_egen 828714
+IC for chiffrets digramsekvens: 155 grupper 0.0778, 153 grupper 0.0777
+fr            alfabet 26  IC medel 0.0775 (5-95%: 0.0678-0.0902)  andel fonster med IC<=chiffrets 0.565   sorterad-avvikelse medel 3.272 median 2.914
+en            alfabet 26  IC medel 0.0666 (5-95%: 0.0584-0.0761)  andel fonster med IC<=chiffrets 0.965   sorterad-avvikelse medel 3.248 median 2.997
+de            alfabet 26  IC medel 0.0725 (5-95%: 0.0626-0.0844)  andel fonster med IC<=chiffrets 0.787   sorterad-avvikelse medel 2.720 median 2.497
+ru_lat        alfabet 26  IC medel 0.0645 (5-95%: 0.0576-0.0736)  andel fonster med IC<=chiffrets 0.988   sorterad-avvikelse medel 3.400 median 3.163
+ka_lat        alfabet 26  IC medel 0.0719 (5-95%: 0.0628-0.0841)  andel fonster med IC<=chiffrets 0.830   sorterad-avvikelse medel 3.040 median 2.664
+ru_cyr        alfabet 35  IC medel 0.0561 (5-95%: 0.0476-0.0657)  andel fonster med IC<=chiffrets 0.998   sorterad-avvikelse medel 5.522 median 5.161
+ka_mkhedruli  alfabet 38  IC medel 0.0712 (5-95%: 0.0606-0.0850)  andel fonster med IC<=chiffrets 0.810   sorterad-avvikelse medel 3.786 median 3.163
+fr            olika bokstaver i 155 tecken: medel 20.3, andel <= 19: 0.282
+en            olika bokstaver i 155 tecken: medel 21.6, andel <= 19: 0.033
+de            olika bokstaver i 155 tecken: medel 21.0, andel <= 19: 0.120
+ru_lat        olika bokstaver i 155 tecken: medel 20.9, andel <= 19: 0.055
+ka_lat        olika bokstaver i 155 tecken: medel 20.1, andel <= 19: 0.270
+ru_cyr        olika bokstaver i 155 tecken: medel 26.8, andel <= 19: 0.000
+ka_mkhedruli  olika bokstaver i 155 tecken: medel 25.4, andel <= 19: 0.000
+chiffret: olika digram 19

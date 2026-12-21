@@ -1,0 +1,18 @@
+# Ciphertext, Georgian delegation telegram No. 36, 18 June 1918.
+# Source transcription: https://www.ww1ciphers.com/message/paaa-rz201-7309-img289-unidentified
+# Archival reference: Politisches Archiv des Auswaertigen Amts (PAAA), RZ 201/7309, image 289 (leaf 000216).
+# Line divisions follow the source transcription (10 lines). Notation:
+#   {dg} = group inserted by hand (source note 2: fourth group of line 9, dg, position 130)
+#   {sg} = group inserted by hand (source note 2: fourteenth group of line 9, sg, position 140)
+#   The source footnote markers 1, 2, 3 are not part of the ciphertext.
+#   Transcription not checked against the archival image (image not available).
+001 | sa si en da oz dz oz ei tn en sg dn si ei
+002 | oz oz tn dz oz ez oz sg en sg tn oz ez ei sg dz
+003 | sg en sg tn oz ei sg en oz dg si da sn on si dg
+004 | en tg da di sa sg sg en sz sg sz tn sg ei on sn
+005 | si en ei oz da oz ei dg tn si dz oz sg en sg tn
+006 | oz sn oz ei on en sg sn si en ei oz da oz sn dz
+007 | di sa si sa oz ei sg tn ei sg tn oz ez sz en di
+008 | ti si sz dn di oa tn si sn oz ei sn si en ei oz
+009 | da oz sg {dg} ez sg dg dn si dg sg en oa {sg} ei dn oz sz
+010 | oz ez ei sn on si dz dg si da oz

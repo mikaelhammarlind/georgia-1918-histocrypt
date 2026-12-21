@@ -1,0 +1,44 @@
+131 ez m
+132 sg a
+133 dg k
+134 dn h
+135 si e
+136 dg k
+137 sg a
+138 en r
+139 oa g
+140 sg a
+141 ei t
+142 dn h
+143 oz i
+144 sz d
+145 oz i
+146 ez m
+147 ei t
+148 sn s
+149 on q
+150 si e
+151 dz n
+152 dg k
+153 si e
+154 da l
+155 oz i
+
+akakichkhenkeli start 141 grupper ei dn oz sz oz ez ei sn on si dz dg si da oz
+   interna konflikter: [('oz', 'a', 'i'), ('ei', 'a', 'h')]
+akakichxenkeli start 142 grupper dn oz sz oz ez ei sn on si dz dg si da oz
+   interna konflikter: [('oz', 'k', 'i')]
+akakitsqenkeli start 142 grupper dn oz sz oz ez ei sn on si dz dg si da oz
+   interna konflikter: [('oz', 'k', 'i')]
+chkhenkeli start 146 grupper ez ei sn on si dz dg si da oz
+   interna konflikter: []
+tsqenkeli start 147 grupper ei sn on si dz dg si da oz
+   interna konflikter: []
+akaki start 151 grupper dz dg si da oz
+   interna konflikter: []
+oz [5, 7, 15, 16, 19, 21, 26, 35, 39, 66, 68, 74, 79, 81, 90, 92, 99, 106, 120, 126, 128, 143, 145, 155]
+ez [20, 27, 107, 131, 146]
+dn [12, 114, 134, 142]
+sz [55, 57, 108, 113, 144]
+on [44, 61, 83, 149]
+dg [40, 46, 70, 130, 133, 136, 152]

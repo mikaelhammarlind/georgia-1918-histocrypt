@@ -1,0 +1,30 @@
+G fr: poang -5.012  blandade kontroller medel -5.508 max -5.372
+    vislepercsadireecpeueasaceurapasacerasetilmoitsblyvaasnancaromisrelertcipeasacemerosamisrelempyviveracraceunsyfindygcimermisreleatuatditasgardeneurmoiptile
+    nyckel da=l dg=t di=y dn=d dz=p ei=r en=s ez=u oa=g on=o oz=e sa=v sg=a si=i sn=m sz=n tg=b ti=f tn=c
+G de: poang -5.186  blandade kontroller medel -5.561 max -5.401
+    bandetergnikareegteheinigehritinigerinemadsoamnfdubiinlilgirosanredermgateinigeseronisanredestubaberigrigehlnuvalkuwgasersanredeimhimkaminwirkelehrsoatmade
+    nyckel da=d dg=m di=u dn=k dz=t ei=r en=n ez=h oa=w on=o oz=e sa=b sg=i si=a sn=s sz=l tg=f ti=v tn=g
+G en: poang -4.924  blandade kontroller medel -5.461 max -5.311
+    porfilitsremotiislinieresinteleresiteridofwhodrufapeergegsethwortifitdsolieresiwithrewortifiwlapopitestesingracogmaysowitwortifiednedmoderyetmigintwholdofi
+    nyckel da=f dg=d di=a dn=m dz=l ei=t en=r ez=n oa=y on=h oz=i sa=p sg=e si=o sn=w sz=g tg=u ti=c tn=s
+G ru_lat: poang -4.694  blandade kontroller medel -5.277 max -5.082
+    gaimorostiebasootrovoeietovsereietoseionamkhanizmugeeilelteshkaisomosntaroeietokoshiekaisomokrugagosetsetovliupalbudtakoskaisomoenvenbaneidesbolovskharnamo
+    nyckel da=m dg=n di=u dn=b dz=r ei=s en=i ez=v oa=d on=h oz=o sa=g sg=e si=a sn=k sz=l tg=z ti=p tn=t
+G ka_lat: poang -4.549  blandade kontroller medel -5.260 max -5.144
+    berlinitvrahetiivnimiaravimtanaravitarikelsqekrulobaardadvatqsertilitkveniaravisitqrasertilisnobebitavtavimdrozedhogvesitsertiliakmakhekargathidimtsqenkeli
+    nyckel da=l dg=k di=o dn=h dz=n ei=t en=r ez=m oa=g on=q oz=i sa=b sg=a si=e sn=s sz=d tg=u ti=z tn=v
+V fr: poang -5.008  blandade kontroller medel -5.547 max -5.450
+    vilmerespladiseeprenealapensaralapesaletimcoitlhmuvaalgagpasocilsemestpirealapecesolacilsemecruvivesapsapenglubigduypicescilsemeanatditalysdegenscoirtime
+    nyckel da=m dg=t di=u dn=d dz=r ei=s en=l ez=n oa=y on=o oz=e sa=v sg=a si=i sn=c sz=g tg=h ti=b tn=p
+V de: poang -5.167  blandade kontroller medel -5.577 max -5.450
+    warlitinsrekaniistihieresihneteresinerimalgdamrolzweerbebsendgarnilinmsatieresigindregarniligtzwawinesnesihbrzjabkzusagingarniliehemkamerunkibihngdatmali
+    nyckel da=l dg=m di=z dn=k dz=t ei=n en=r ez=h oa=u on=d oz=i sa=w sg=e si=a sn=g sz=b tg=o ti=j tn=s
+V en: poang -4.944  blandade kontroller medel -5.467 max -5.259
+    barlifitsreyatiisfinieresinteferesiterimalchamrglobeerdedsethcartilitmsafieresicithrecartilicfobabitestesindrowadyousacitcartilienemyamerutyidintchafmali
+    nyckel da=l dg=m di=o dn=y dz=f ei=t en=r ez=n oa=u on=h oz=i sa=b sg=e si=a sn=c sz=d tg=g ti=w tn=s
+V ru_lat: poang -4.761  blandade kontroller medel -5.267 max -5.184
+    mairodostiebasootdovoeietovsedeietoseionarkhanigrumeeilelteshkaisorosntadoeietokoshiekaisorokdumamosetsetovliupalbuztakoskaisoroevenbaneizsbolovskhadnaro
+    nyckel da=r dg=n di=u dn=b dz=d ei=s en=i ez=v oa=z on=h oz=o sa=m sg=e si=a sn=k sz=l tg=g ti=p tn=t
+V ka_lat: poang -4.553  blandade kontroller medel -5.282 max -5.084
+    berliditvrahetiivdiniaravintadaravitarikelsmekrulobaargagvatmsertilitkvediaravisitmrasertilisdobebitavtavingrozeghoqvesitsertilianakhekarqthigintsmedkeli
+    nyckel da=l dg=k di=o dn=h dz=d ei=t en=r ez=n oa=q on=m oz=i sa=b sg=a si=e sn=s sz=g tg=u ti=z tn=v

@@ -1,0 +1,20 @@
+G 155 -4.549 berlinitvrahetiivnimiaravimtanaravitarikelsqekrulobaardadvatqsertilitkveniaravisitqrasertilisnobebitavtavimdrozedhogvesitsertiliakmakhekargathidimtsqenkeli
+V 153 -4.553 berliditvrahetiivdiniaravintadaravitarikelsmekrulobaargagvatmsertilitkvediaravisitmrasertilisdobebitavtavingrozeghoqvesitsertilianakhekarqthigintsmedkeli
+stryk grupp 127 da -4.589 qvesitsertiiaknakhekarqathigintsmedkeli
+stryk grupp 128 oz -4.581 umekiskersivantangenaruasgiditskhelnevi
+stryk grupp 129 sg -4.578 umekiskersivintangenaruasgiditskhelnevi
+stryk grupp 130 dg -4.570 gvekitkertiliasaqmeqargatmidistkuenqeli
+stryk grupp 131 ez -4.580 qvekisketsiliadadmedatqasmiginskherdeli
+stryk grupp 132 sg -4.589 gvesitsertiliakmkhekargathidimtsqenkeli
+stryk grupp 133 dg -4.558 gvesitsertiliakmazekargatzidimtshenkeli
+stryk grupp 134 dn -4.539 gvesitsertiliakmakekargatqidimtshenkeli
+stryk grupp 135 si -4.567 gvesitsertiliakmakhkargathidimtsqenkeli
+stryk grupp 136 dg -4.577 ugekiskersiviantanmearuasmiditskhelnevi
+stryk grupp 137 sg -4.607 qvesitsertiliaknakhekrqathigintsmedkeli
+stryk grupp 138 en -4.575 gvekisketsilianmanzenagaszirimskhedneli
+stryk grupp 139 oa -4.512 qvesitsertiliaknakhekarathigintsmedkeli
+stryk grupp 140 sg -4.591 ugekiskersiviantanmenarusmiditskhelnevi
+stryk grupp 141 ei -4.551 gvesitsertiliakmakzekargazidimtshenkeli
+stryk grupp 142 dn -4.545 gvekiskersimiantanzenargasiditskhelnemi
+stryk grupp 143 oz -4.570 gvesitsertiliakmakhekargathdimtsqenkeli
+stryk grupp 144 sz -4.592 gvekisketsilianmanzenatgasziimskhedneli

@@ -1,0 +1,3 @@
+losningen: fonster 149 exakta ord 1 anagram men inte ord 14 ['aardadv', 'anaravi', 'aravimt', 'ardadva', 'asertil', 'ertilis', 'initvra', 'niaravi', 'ravimta', 'ravisit', 'sertili', 'tilisno']
+riktig georgiska, 300 fonster: exakta ord medel 3.24, anagram-icke-ord medel 11.61
+andel riktiga fonster med minst ett anagram-icke-ord: 1.000

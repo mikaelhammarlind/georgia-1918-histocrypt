@@ -1,0 +1,18 @@
+== tsqenkeli (nuvarande nyckel)
+   1 berlinitvrahetiivnimiaravimtana
+  32 ravitarikelsqekrulobaardadvatqs
+  63 ertilitkveniaravisitqrasertilis
+  94 nobebitavtavimdrozedhogvesitser
+ 125 tiliakmakhekargathidimtsqenkeli
+   ordtraffar: [('aravitari', 31), ('aravitar', 31), ('vitar', 34), ('vitari', 34), ('tkven', 69), ('tkveni', 69), ('aravis', 75), ('droze', 108), ('karga', 136)]
+== cqenkeli
+   1 berlinitvrametiivnisiaravistana
+  32 ravitarikelcqekrulobaardadvatqc
+  63 ertilitkveniaravicitqracertilic
+  94 nobebitavtavisdrozedmogvecitcer
+ 125 tiliaksakmekargatmidistcqenkeli
+   ordtraffar: [('aravis', 22), ('vistan', 25), ('aravitar', 31), ('aravitari', 31), ('vitari', 34), ('vitar', 34), ('tkven', 69), ('tkveni', 69), ('tavis', 103), ('droze', 108), ('sakme', 131), ('karga', 136), ('midis', 142)]
+andel c i korpus ka_lat: 0.0086 andel x 0.00015
+ord med c: [('chemi', 623), ('chems', 318), ('chemo', 204), ('chven', 178), ('chveni', 150), ('chvens', 83), ('chemtvis', 76), ('bicho', 74)]
+ცნობებ [('ცნობები', 4), ('მცნობებს', 1)]
+წერილ [('აღწერილობა', 34), ('დაწერილი', 12), ('დაწერილის', 1), ('წერილისა', 2), ('წერილ', 1), ('წერილმან', 1), ('წერილნი', 1), ('წერილთა', 2)]

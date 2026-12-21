@@ -1,0 +1,26 @@
+digram 155 pt matchar C True
+invers {'l': ['da'], 'k': ['dg'], 'o': ['di'], 'm': ['dn'], 'n': ['dz'], 't': ['ei'], 'r': ['en'], 's': ['ez', 'sn'], 'g': ['oa'], 'q': ['on'], 'i': ['oz'], 'b': ['sa'], 'a': ['sg'], 'e': ['si'], 'd': ['sz'], 'u': ['tg'], 'z': ['ti'], 'v': ['tn']}
+1 7 berlini berlini 1:sa=b 2:si=e 3:en=r 4:da=l 5:oz=i 6:dz=n 7:oz=i
+8 15 tvrameti tvrameti 8:ei=t 9:tn=v 10:en=r 11:sg=a 12:dn=m 13:si=e 14:ei=t 15:oz=i
+16 21 ivnisi ivnisi 16:oz=i 17:tn=v 18:dz=n 19:oz=i 20:ez=s 21:oz=i
+22 30 aravistan aravistan 22:sg=a 23:en=r 24:sg=a 25:tn=v 26:oz=i 27:ez=s 28:ei=t 29:sg=a 30:dz=n
+31 39 aravitari aravitari 31:sg=a 32:en=r 33:sg=a 34:tn=v 35:oz=i 36:ei=t 37:sg=a 38:en=r 39:oz=i
+40 52 kelsqekruloba kelsqekruloba 40:dg=k 41:si=e 42:da=l 43:sn=s 44:on=q 45:si=e 46:dg=k 47:en=r 48:tg=u 49:da=l 50:di=o 51:sa=b 52:sg=a
+53 60 ardadvat ardadvat 53:sg=a 54:en=r 55:sz=d 56:sg=a 57:sz=d 58:tn=v 59:sg=a 60:ei=t
+61 61 q q 61:on=q
+62 68 sertili sertili 62:sn=s 63:si=e 64:en=r 65:ei=t 66:oz=i 67:da=l 68:oz=i
+69 74 tkveni tkveni 69:ei=t 70:dg=k 71:tn=v 72:si=e 73:dz=n 74:oz=i
+75 80 aravisi aravis 75:sg=a 76:en=r 77:sg=a 78:tn=v 79:oz=i 80:sn=s
+81 81 i i 81:oz=i
+82 85 tqra tqra 82:ei=t 83:on=q 84:en=r 85:sg=a
+86 92 sertili sertili 86:sn=s 87:si=e 88:en=r 89:ei=t 90:oz=i 91:da=l 92:oz=i
+93 100 snobebit snobebit 93:sn=s 94:dz=n 95:di=o 96:sa=b 97:si=e 98:sa=b 99:oz=i 100:ei=t
+101 107 avtavis avtavis 101:sg=a 102:tn=v 103:ei=t 104:sg=a 105:tn=v 106:oz=i 107:ez=s
+108 113 drozed drozed 108:sz=d 109:en=r 110:di=o 111:ti=z 112:si=e 113:sz=d
+114 121 mogvesit mogvesit 114:dn=m 115:di=o 116:oa=g 117:tn=v 118:si=e 119:sn=s 120:oz=i 121:ei=t
+122 128 sertili sertili 122:sn=s 123:si=e 124:en=r 125:ei=t 126:oz=i 127:da=l 128:oz=i
+129 130 ak ak 129:sg=a 130:dg=k
+131 135 sakme sakme 131:ez=s 132:sg=a 133:dg=k 134:dn=m 135:si=e
+136 141 kargat kargat 136:dg=k 137:sg=a 138:en=r 139:oa=g 140:sg=a 141:ei=t
+142 146 midis midis 142:dn=m 143:oz=i 144:sz=d 145:oz=i 146:ez=s
+147 155 tsqenkeli tsqenkeli 147:ei=t 148:sn=s 149:on=q 150:si=e 151:dz=n 152:dg=k 153:si=e 154:da=l 155:oz=i

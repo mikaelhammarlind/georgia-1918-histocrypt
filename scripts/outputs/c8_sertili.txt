@@ -1,0 +1,18 @@
+pos 62 grupper fore: sg ei on  efter: ei dg tn si
+     vatq[sertili]tkve
+pos 86 grupper fore: on en sg  efter: sn dz di sa
+     tqra[sertili]snob
+pos 122 grupper fore: sn oz ei  efter: sg dg ez sg
+     esit[sertili]akma
+fore: ['on', 'sg', 'ei'] efter: ['ei', 'sn', 'sg']
+bas -4.549
+sn nu s | s -4.549 sertili a -4.682 aertili v -4.688 vertili m -4.738 mertili d -4.786 dertili
+si nu e | a -4.541 sartili e -4.549 sertili i -4.706 sirtili u -4.927 surtili o -4.928 sortili
+en nu r | r -4.549 sertili s -4.783 sestili m -4.783 semtili t -4.820 settili n -4.829 sentili
+ei nu t | t -4.549 sertili s -4.770 sersili a -4.960 seraili d -4.996 serdili k -5.006 serkili
+oz nu i | i -4.549 sertili a -4.598 sertala e -4.845 sertele s -5.121 sertsls o -5.151 sertolo
+da nu l | t -4.491 sertiti s -4.538 sertisi l -4.549 sertili n -4.571 sertini v -4.588 sertivi
+sertili inom avstand 1: []
+certili inom avstand 1: []
+tserili inom avstand 1: [('tserilis', 4), ('tserili', 2), ('tseril', 1), ('tserilni', 1)]
+serili inom avstand 1: [('tserili', 2)]

@@ -1,0 +1,55 @@
+digram med mer an en bokstav: []
+antal olika digram 19 olika bokstaver 18
+
+Latinsk bokstav -> georgisk bokstav enligt Claude:
+  a {'ა': 20}
+  b {'ბ': 4}
+  d {'დ': 5}
+  e {'ე': 14}
+  g {'გ': 2}
+  i {'ი': 23, 'უ': 1}
+  k {'ხ': 1, 'კ': 3, 'ქ': 3}
+  l {'ლ': 7}
+  m {'მ': 4}
+  n {'ნ': 6}
+  o {'ო': 4}
+  q {'(sq=შ)': 1, '[q?]': 1, 'ხ': 2}
+  r {'რ': 14}
+  s {'ს': 6, 'შ': 1, 'წ': 3, 'ც': 2, 'ჩ': 1}
+  t {'თ': 9, 'ტ': 4, 'დ': 1, '(ts=ჩ)': 1}
+  u {'უ': 1}
+  v {'ვ': 10}
+  z {'ზ': 1}
+
+s-positioner: pos, digram, georgisk bokstav, granne fore/efter
+   20 ez ს      ni[s]ia
+   27 ez ს      vi[s]ta
+   43 sn შ      el[s]qe
+   62 sn წ      tq[s]er
+   80 sn ს      vi[s]it
+   86 sn წ      ra[s]er
+   93 sn ც      li[s]no
+  107 ez ს      vi[s]dr
+  119 sn ც      ve[s]it
+  122 sn წ      it[s]er
+  131 ez ს      ak[s]ak
+  146 ez ს      di[s]ts
+  148 sn ჩ      st[s]qe
+
+q-positioner:
+   44 on (sq=შ)  ls[q]ek
+   61 on [q?]  at[q]se
+   83 on ხ  it[q]ra
+  149 on ხ  ts[q]en
+
+k-positioner:
+   40 dg ხ  ri[k]el
+   46 dg კ  qe[k]ru
+   70 dg ქ  it[k]ve
+  130 dg ქ  ia[k]sa
+  133 dg ქ  sa[k]me
+  136 dg კ  me[k]ar
+  152 dg კ  en[k]el
+
+t-positioner med georgisk bokstav:
+  Counter({'თ': 9, 'ტ': 4, 'დ': 1, '(ts=ჩ)': 1})

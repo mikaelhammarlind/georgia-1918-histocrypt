@@ -1,0 +1,9109 @@
+[
+ {
+  "crib": "chenkeli",
+  "start": 144,
+  "end": 151,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "e",
+    "ez",
+    "on"
+   ]
+  ]
+ },
+ {
+  "crib": "chenkeli",
+  "start": 145,
+  "end": 152,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "e",
+    "ei",
+    "si"
+   ]
+  ]
+ },
+ {
+  "crib": "chenkeli",
+  "start": 146,
+  "end": 153,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "e",
+    "sn",
+    "dz"
+   ],
+   [
+    "digram",
+    "si",
+    "k",
+    "i"
+   ]
+  ]
+ },
+ {
+  "crib": "chenkeli",
+  "start": 147,
+  "end": 154,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "e",
+    "on",
+    "dg"
+   ],
+   [
+    "digram",
+    "si",
+    "n",
+    "l"
+   ]
+  ]
+ },
+ {
+  "crib": "chenkeli",
+  "start": 148,
+  "end": 155,
+  "ok": true,
+  "diff": {
+   "sn": [
+    "s",
+    "c"
+   ],
+   "on": [
+    "q",
+    "h"
+   ]
+  },
+  "clash": {
+   "on": "h"
+  },
+  "ndiff": 2
+ },
+ {
+  "crib": "akakichenkeli",
+  "start": 139,
+  "end": 151,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "a",
+    "oa",
+    "ei"
+   ],
+   [
+    "bokstav",
+    "k",
+    "sg",
+    "dn"
+   ],
+   [
+    "digram",
+    "oz",
+    "i",
+    "h"
+   ],
+   [
+    "digram",
+    "ei",
+    "a",
+    "n"
+   ],
+   [
+    "bokstav",
+    "k",
+    "dn",
+    "sn"
+   ],
+   [
+    "bokstav",
+    "e",
+    "ez",
+    "on"
+   ],
+   [
+    "bokstav",
+    "i",
+    "oz",
+    "dz"
+   ]
+  ]
+ },
+ {
+  "crib": "akakichenkeli",
+  "start": 140,
+  "end": 152,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "a",
+    "sg",
+    "dn"
+   ],
+   [
+    "bokstav",
+    "k",
+    "ei",
+    "oz"
+   ],
+   [
+    "digram",
+    "oz",
+    "k",
+    "c"
+   ],
+   [
+    "digram",
+    "ei",
+    "k",
+    "e"
+   ],
+   [
+    "bokstav",
+    "k",
+    "oz",
+    "on"
+   ],
+   [
+    "bokstav",
+    "e",
+    "ei",
+    "si"
+   ],
+   [
+    "bokstav",
+    "i",
+    "sz",
+    "dg"
+   ]
+  ]
+ },
+ {
+  "crib": "akakichenkeli",
+  "start": 141,
+  "end": 153,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "a",
+    "ei",
+    "oz"
+   ],
+   [
+    "bokstav",
+    "k",
+    "dn",
+    "sz"
+   ],
+   [
+    "digram",
+    "oz",
+    "a",
+    "i"
+   ],
+   [
+    "digram",
+    "ei",
+    "a",
+    "h"
+   ],
+   [
+    "bokstav",
+    "k",
+    "sz",
+    "si"
+   ],
+   [
+    "bokstav",
+    "e",
+    "sn",
+    "dz"
+   ],
+   [
+    "digram",
+    "si",
+    "k",
+    "i"
+   ],
+   [
+    "bokstav",
+    "i",
+    "oz",
+    "si"
+   ]
+  ]
+ },
+ {
+  "crib": "akakichenkeli",
+  "start": 142,
+  "end": 154,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "a",
+    "dn",
+    "sz"
+   ],
+   [
+    "bokstav",
+    "k",
+    "oz",
+    "dz"
+   ],
+   [
+    "bokstav",
+    "e",
+    "on",
+    "dg"
+   ],
+   [
+    "digram",
+    "si",
+    "n",
+    "l"
+   ],
+   [
+    "bokstav",
+    "i",
+    "ez",
+    "da"
+   ]
+  ]
+ },
+ {
+  "crib": "akakichenkeli",
+  "start": 143,
+  "end": 155,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "k",
+    "sz",
+    "ez"
+   ],
+   [
+    "bokstav",
+    "k",
+    "ez",
+    "dg"
+   ],
+   [
+    "digram",
+    "oz",
+    "a",
+    "i"
+   ],
+   [
+    "bokstav",
+    "i",
+    "ei",
+    "oz"
+   ]
+  ]
+ },
+ {
+  "crib": "chhenkeli",
+  "start": 143,
+  "end": 151,
+  "ok": false,
+  "bad": [
+   [
+    "digram",
+    "oz",
+    "c",
+    "h"
+   ],
+   [
+    "bokstav",
+    "h",
+    "sz",
+    "oz"
+   ],
+   [
+    "bokstav",
+    "e",
+    "ez",
+    "on"
+   ]
+  ]
+ },
+ {
+  "crib": "chhenkeli",
+  "start": 144,
+  "end": 152,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "h",
+    "oz",
+    "ez"
+   ],
+   [
+    "bokstav",
+    "e",
+    "ei",
+    "si"
+   ]
+  ]
+ },
+ {
+  "crib": "chhenkeli",
+  "start": 145,
+  "end": 153,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "h",
+    "ez",
+    "ei"
+   ],
+   [
+    "bokstav",
+    "e",
+    "sn",
+    "dz"
+   ],
+   [
+    "digram",
+    "si",
+    "k",
+    "i"
+   ]
+  ]
+ },
+ {
+  "crib": "chhenkeli",
+  "start": 146,
+  "end": 154,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "h",
+    "ei",
+    "sn"
+   ],
+   [
+    "bokstav",
+    "e",
+    "on",
+    "dg"
+   ],
+   [
+    "digram",
+    "si",
+    "n",
+    "l"
+   ]
+  ]
+ },
+ {
+  "crib": "chhenkeli",
+  "start": 147,
+  "end": 155,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "h",
+    "sn",
+    "on"
+   ]
+  ]
+ },
+ {
+  "crib": "akakichhenkeli",
+  "start": 138,
+  "end": 151,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "a",
+    "en",
+    "sg"
+   ],
+   [
+    "bokstav",
+    "k",
+    "oa",
+    "ei"
+   ],
+   [
+    "digram",
+    "oz",
+    "c",
+    "h"
+   ],
+   [
+    "bokstav",
+    "h",
+    "sz",
+    "oz"
+   ],
+   [
+    "digram",
+    "ei",
+    "k",
+    "n"
+   ],
+   [
+    "bokstav",
+    "k",
+    "ei",
+    "sn"
+   ],
+   [
+    "bokstav",
+    "e",
+    "ez",
+    "on"
+   ],
+   [
+    "bokstav",
+    "i",
+    "dn",
+    "dz"
+   ]
+  ]
+ },
+ {
+  "crib": "akakichhenkeli",
+  "start": 139,
+  "end": 152,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "a",
+    "oa",
+    "ei"
+   ],
+   [
+    "bokstav",
+    "k",
+    "sg",
+    "dn"
+   ],
+   [
+    "digram",
+    "oz",
+    "i",
+    "h"
+   ],
+   [
+    "bokstav",
+    "h",
+    "oz",
+    "ez"
+   ],
+   [
+    "digram",
+    "ei",
+    "a",
+    "e"
+   ],
+   [
+    "bokstav",
+    "k",
+    "dn",
+    "on"
+   ],
+   [
+    "bokstav",
+    "e",
+    "ei",
+    "si"
+   ],
+   [
+    "bokstav",
+    "i",
+    "oz",
+    "dg"
+   ]
+  ]
+ },
+ {
+  "crib": "akakichhenkeli",
+  "start": 140,
+  "end": 153,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "a",
+    "sg",
+    "dn"
+   ],
+   [
+    "bokstav",
+    "k",
+    "ei",
+    "oz"
+   ],
+   [
+    "digram",
+    "oz",
+    "k",
+    "c"
+   ],
+   [
+    "digram",
+    "ei",
+    "k",
+    "h"
+   ],
+   [
+    "bokstav",
+    "h",
+    "ez",
+    "ei"
+   ],
+   [
+    "bokstav",
+    "k",
+    "oz",
+    "si"
+   ],
+   [
+    "bokstav",
+    "e",
+    "sn",
+    "dz"
+   ],
+   [
+    "digram",
+    "si",
+    "k",
+    "i"
+   ],
+   [
+    "bokstav",
+    "i",
+    "sz",
+    "si"
+   ]
+  ]
+ },
+ {
+  "crib": "akakichhenkeli",
+  "start": 141,
+  "end": 154,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "a",
+    "ei",
+    "oz"
+   ],
+   [
+    "bokstav",
+    "k",
+    "dn",
+    "sz"
+   ],
+   [
+    "digram",
+    "oz",
+    "a",
+    "i"
+   ],
+   [
+    "digram",
+    "ei",
+    "a",
+    "h"
+   ],
+   [
+    "bokstav",
+    "h",
+    "ei",
+    "sn"
+   ],
+   [
+    "bokstav",
+    "k",
+    "sz",
+    "dz"
+   ],
+   [
+    "bokstav",
+    "e",
+    "on",
+    "dg"
+   ],
+   [
+    "digram",
+    "si",
+    "n",
+    "l"
+   ],
+   [
+    "bokstav",
+    "i",
+    "oz",
+    "da"
+   ]
+  ]
+ },
+ {
+  "crib": "akakichhenkeli",
+  "start": 142,
+  "end": 155,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "a",
+    "dn",
+    "sz"
+   ],
+   [
+    "bokstav",
+    "h",
+    "sn",
+    "on"
+   ],
+   [
+    "bokstav",
+    "k",
+    "oz",
+    "dg"
+   ],
+   [
+    "digram",
+    "oz",
+    "k",
+    "i"
+   ],
+   [
+    "bokstav",
+    "i",
+    "ez",
+    "oz"
+   ]
+  ]
+ },
+ {
+  "crib": "chkhenkeli",
+  "start": 142,
+  "end": 151,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "k",
+    "sz",
+    "sn"
+   ],
+   [
+    "bokstav",
+    "e",
+    "ez",
+    "on"
+   ]
+  ]
+ },
+ {
+  "crib": "chkhenkeli",
+  "start": 143,
+  "end": 152,
+  "ok": false,
+  "bad": [
+   [
+    "digram",
+    "oz",
+    "c",
+    "k"
+   ],
+   [
+    "bokstav",
+    "h",
+    "sz",
+    "ez"
+   ],
+   [
+    "bokstav",
+    "k",
+    "oz",
+    "on"
+   ],
+   [
+    "bokstav",
+    "e",
+    "ei",
+    "si"
+   ]
+  ]
+ },
+ {
+  "crib": "chkhenkeli",
+  "start": 144,
+  "end": 153,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "h",
+    "oz",
+    "ei"
+   ],
+   [
+    "bokstav",
+    "k",
+    "ez",
+    "si"
+   ],
+   [
+    "bokstav",
+    "e",
+    "sn",
+    "dz"
+   ],
+   [
+    "digram",
+    "si",
+    "k",
+    "i"
+   ]
+  ]
+ },
+ {
+  "crib": "chkhenkeli",
+  "start": 145,
+  "end": 154,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "h",
+    "ez",
+    "sn"
+   ],
+   [
+    "bokstav",
+    "k",
+    "ei",
+    "dz"
+   ],
+   [
+    "bokstav",
+    "e",
+    "on",
+    "dg"
+   ],
+   [
+    "digram",
+    "si",
+    "n",
+    "l"
+   ]
+  ]
+ },
+ {
+  "crib": "chkhenkeli",
+  "start": 146,
+  "end": 155,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "h",
+    "ei",
+    "on"
+   ],
+   [
+    "bokstav",
+    "k",
+    "sn",
+    "dg"
+   ]
+  ]
+ },
+ {
+  "crib": "akakichkhenkeli",
+  "start": 137,
+  "end": 151,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "a",
+    "sg",
+    "oa"
+   ],
+   [
+    "digram",
+    "sg",
+    "a",
+    "k"
+   ],
+   [
+    "bokstav",
+    "k",
+    "en",
+    "sg"
+   ],
+   [
+    "bokstav",
+    "k",
+    "sg",
+    "sz"
+   ],
+   [
+    "digram",
+    "ei",
+    "i",
+    "n"
+   ],
+   [
+    "bokstav",
+    "k",
+    "sz",
+    "sn"
+   ],
+   [
+    "bokstav",
+    "e",
+    "ez",
+    "on"
+   ],
+   [
+    "bokstav",
+    "i",
+    "ei",
+    "dz"
+   ]
+  ]
+ },
+ {
+  "crib": "akakichkhenkeli",
+  "start": 138,
+  "end": 152,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "a",
+    "en",
+    "sg"
+   ],
+   [
+    "bokstav",
+    "k",
+    "oa",
+    "ei"
+   ],
+   [
+    "digram",
+    "oz",
+    "c",
+    "k"
+   ],
+   [
+    "bokstav",
+    "k",
+    "ei",
+    "oz"
+   ],
+   [
+    "bokstav",
+    "h",
+    "sz",
+    "ez"
+   ],
+   [
+    "digram",
+    "ei",
+    "k",
+    "e"
+   ],
+   [
+    "bokstav",
+    "k",
+    "oz",
+    "on"
+   ],
+   [
+    "bokstav",
+    "e",
+    "ei",
+    "si"
+   ],
+   [
+    "bokstav",
+    "i",
+    "dn",
+    "dg"
+   ]
+  ]
+ },
+ {
+  "crib": "akakichkhenkeli",
+  "start": 139,
+  "end": 153,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "a",
+    "oa",
+    "ei"
+   ],
+   [
+    "bokstav",
+    "k",
+    "sg",
+    "dn"
+   ],
+   [
+    "digram",
+    "oz",
+    "i",
+    "h"
+   ],
+   [
+    "bokstav",
+    "k",
+    "dn",
+    "ez"
+   ],
+   [
+    "digram",
+    "ei",
+    "a",
+    "h"
+   ],
+   [
+    "bokstav",
+    "h",
+    "oz",
+    "ei"
+   ],
+   [
+    "bokstav",
+    "k",
+    "ez",
+    "si"
+   ],
+   [
+    "bokstav",
+    "e",
+    "sn",
+    "dz"
+   ],
+   [
+    "digram",
+    "si",
+    "k",
+    "i"
+   ],
+   [
+    "bokstav",
+    "i",
+    "oz",
+    "si"
+   ]
+  ]
+ },
+ {
+  "crib": "akakichkhenkeli",
+  "start": 140,
+  "end": 154,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "a",
+    "sg",
+    "dn"
+   ],
+   [
+    "bokstav",
+    "k",
+    "ei",
+    "oz"
+   ],
+   [
+    "digram",
+    "oz",
+    "k",
+    "c"
+   ],
+   [
+    "bokstav",
+    "k",
+    "oz",
+    "ei"
+   ],
+   [
+    "bokstav",
+    "h",
+    "ez",
+    "sn"
+   ],
+   [
+    "bokstav",
+    "k",
+    "ei",
+    "dz"
+   ],
+   [
+    "bokstav",
+    "e",
+    "on",
+    "dg"
+   ],
+   [
+    "digram",
+    "si",
+    "n",
+    "l"
+   ],
+   [
+    "bokstav",
+    "i",
+    "sz",
+    "da"
+   ]
+  ]
+ },
+ {
+  "crib": "akakichkhenkeli",
+  "start": 141,
+  "end": 155,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "a",
+    "ei",
+    "oz"
+   ],
+   [
+    "bokstav",
+    "k",
+    "dn",
+    "sz"
+   ],
+   [
+    "digram",
+    "oz",
+    "a",
+    "i"
+   ],
+   [
+    "digram",
+    "ei",
+    "a",
+    "h"
+   ],
+   [
+    "bokstav",
+    "k",
+    "sz",
+    "sn"
+   ],
+   [
+    "bokstav",
+    "h",
+    "ei",
+    "on"
+   ],
+   [
+    "bokstav",
+    "k",
+    "sn",
+    "dg"
+   ]
+  ]
+ },
+ {
+  "crib": "chqenkeli",
+  "start": 143,
+  "end": 151,
+  "ok": false,
+  "bad": [
+   [
+    "digram",
+    "oz",
+    "c",
+    "q"
+   ],
+   [
+    "bokstav",
+    "e",
+    "ez",
+    "on"
+   ]
+  ]
+ },
+ {
+  "crib": "chqenkeli",
+  "start": 144,
+  "end": 152,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "e",
+    "ei",
+    "si"
+   ]
+  ]
+ },
+ {
+  "crib": "chqenkeli",
+  "start": 145,
+  "end": 153,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "e",
+    "sn",
+    "dz"
+   ],
+   [
+    "digram",
+    "si",
+    "k",
+    "i"
+   ]
+  ]
+ },
+ {
+  "crib": "chqenkeli",
+  "start": 146,
+  "end": 154,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "e",
+    "on",
+    "dg"
+   ],
+   [
+    "digram",
+    "si",
+    "n",
+    "l"
+   ]
+  ]
+ },
+ {
+  "crib": "chqenkeli",
+  "start": 147,
+  "end": 155,
+  "ok": true,
+  "diff": {
+   "ei": [
+    "t",
+    "c"
+   ],
+   "sn": [
+    "s",
+    "h"
+   ]
+  },
+  "clash": {
+   "sn": "h"
+  },
+  "ndiff": 2
+ },
+ {
+  "crib": "akakichqenkeli",
+  "start": 138,
+  "end": 151,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "a",
+    "en",
+    "sg"
+   ],
+   [
+    "bokstav",
+    "k",
+    "oa",
+    "ei"
+   ],
+   [
+    "digram",
+    "oz",
+    "c",
+    "q"
+   ],
+   [
+    "digram",
+    "ei",
+    "k",
+    "n"
+   ],
+   [
+    "bokstav",
+    "k",
+    "ei",
+    "sn"
+   ],
+   [
+    "bokstav",
+    "e",
+    "ez",
+    "on"
+   ],
+   [
+    "bokstav",
+    "i",
+    "dn",
+    "dz"
+   ]
+  ]
+ },
+ {
+  "crib": "akakichqenkeli",
+  "start": 139,
+  "end": 152,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "a",
+    "oa",
+    "ei"
+   ],
+   [
+    "bokstav",
+    "k",
+    "sg",
+    "dn"
+   ],
+   [
+    "digram",
+    "oz",
+    "i",
+    "h"
+   ],
+   [
+    "digram",
+    "ei",
+    "a",
+    "e"
+   ],
+   [
+    "bokstav",
+    "k",
+    "dn",
+    "on"
+   ],
+   [
+    "bokstav",
+    "e",
+    "ei",
+    "si"
+   ],
+   [
+    "bokstav",
+    "i",
+    "oz",
+    "dg"
+   ]
+  ]
+ },
+ {
+  "crib": "akakichqenkeli",
+  "start": 140,
+  "end": 153,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "a",
+    "sg",
+    "dn"
+   ],
+   [
+    "bokstav",
+    "k",
+    "ei",
+    "oz"
+   ],
+   [
+    "digram",
+    "oz",
+    "k",
+    "c"
+   ],
+   [
+    "digram",
+    "ei",
+    "k",
+    "q"
+   ],
+   [
+    "bokstav",
+    "k",
+    "oz",
+    "si"
+   ],
+   [
+    "bokstav",
+    "e",
+    "sn",
+    "dz"
+   ],
+   [
+    "digram",
+    "si",
+    "k",
+    "i"
+   ],
+   [
+    "bokstav",
+    "i",
+    "sz",
+    "si"
+   ]
+  ]
+ },
+ {
+  "crib": "akakichqenkeli",
+  "start": 141,
+  "end": 154,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "a",
+    "ei",
+    "oz"
+   ],
+   [
+    "bokstav",
+    "k",
+    "dn",
+    "sz"
+   ],
+   [
+    "digram",
+    "oz",
+    "a",
+    "i"
+   ],
+   [
+    "digram",
+    "ei",
+    "a",
+    "h"
+   ],
+   [
+    "bokstav",
+    "k",
+    "sz",
+    "dz"
+   ],
+   [
+    "bokstav",
+    "e",
+    "on",
+    "dg"
+   ],
+   [
+    "digram",
+    "si",
+    "n",
+    "l"
+   ],
+   [
+    "bokstav",
+    "i",
+    "oz",
+    "da"
+   ]
+  ]
+ },
+ {
+  "crib": "akakichqenkeli",
+  "start": 142,
+  "end": 155,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "a",
+    "dn",
+    "sz"
+   ],
+   [
+    "bokstav",
+    "k",
+    "oz",
+    "dg"
+   ],
+   [
+    "digram",
+    "oz",
+    "k",
+    "i"
+   ],
+   [
+    "bokstav",
+    "i",
+    "ez",
+    "oz"
+   ]
+  ]
+ },
+ {
+  "crib": "chxenkeli",
+  "start": 143,
+  "end": 151,
+  "ok": false,
+  "bad": [
+   [
+    "digram",
+    "oz",
+    "c",
+    "x"
+   ],
+   [
+    "bokstav",
+    "e",
+    "ez",
+    "on"
+   ]
+  ]
+ },
+ {
+  "crib": "chxenkeli",
+  "start": 144,
+  "end": 152,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "e",
+    "ei",
+    "si"
+   ]
+  ]
+ },
+ {
+  "crib": "chxenkeli",
+  "start": 145,
+  "end": 153,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "e",
+    "sn",
+    "dz"
+   ],
+   [
+    "digram",
+    "si",
+    "k",
+    "i"
+   ]
+  ]
+ },
+ {
+  "crib": "chxenkeli",
+  "start": 146,
+  "end": 154,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "e",
+    "on",
+    "dg"
+   ],
+   [
+    "digram",
+    "si",
+    "n",
+    "l"
+   ]
+  ]
+ },
+ {
+  "crib": "chxenkeli",
+  "start": 147,
+  "end": 155,
+  "ok": true,
+  "diff": {
+   "ei": [
+    "t",
+    "c"
+   ],
+   "sn": [
+    "s",
+    "h"
+   ],
+   "on": [
+    "q",
+    "x"
+   ]
+  },
+  "clash": {
+   "sn": "h"
+  },
+  "ndiff": 3
+ },
+ {
+  "crib": "akakichxenkeli",
+  "start": 138,
+  "end": 151,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "a",
+    "en",
+    "sg"
+   ],
+   [
+    "bokstav",
+    "k",
+    "oa",
+    "ei"
+   ],
+   [
+    "digram",
+    "oz",
+    "c",
+    "x"
+   ],
+   [
+    "digram",
+    "ei",
+    "k",
+    "n"
+   ],
+   [
+    "bokstav",
+    "k",
+    "ei",
+    "sn"
+   ],
+   [
+    "bokstav",
+    "e",
+    "ez",
+    "on"
+   ],
+   [
+    "bokstav",
+    "i",
+    "dn",
+    "dz"
+   ]
+  ]
+ },
+ {
+  "crib": "akakichxenkeli",
+  "start": 139,
+  "end": 152,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "a",
+    "oa",
+    "ei"
+   ],
+   [
+    "bokstav",
+    "k",
+    "sg",
+    "dn"
+   ],
+   [
+    "digram",
+    "oz",
+    "i",
+    "h"
+   ],
+   [
+    "digram",
+    "ei",
+    "a",
+    "e"
+   ],
+   [
+    "bokstav",
+    "k",
+    "dn",
+    "on"
+   ],
+   [
+    "bokstav",
+    "e",
+    "ei",
+    "si"
+   ],
+   [
+    "bokstav",
+    "i",
+    "oz",
+    "dg"
+   ]
+  ]
+ },
+ {
+  "crib": "akakichxenkeli",
+  "start": 140,
+  "end": 153,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "a",
+    "sg",
+    "dn"
+   ],
+   [
+    "bokstav",
+    "k",
+    "ei",
+    "oz"
+   ],
+   [
+    "digram",
+    "oz",
+    "k",
+    "c"
+   ],
+   [
+    "digram",
+    "ei",
+    "k",
+    "x"
+   ],
+   [
+    "bokstav",
+    "k",
+    "oz",
+    "si"
+   ],
+   [
+    "bokstav",
+    "e",
+    "sn",
+    "dz"
+   ],
+   [
+    "digram",
+    "si",
+    "k",
+    "i"
+   ],
+   [
+    "bokstav",
+    "i",
+    "sz",
+    "si"
+   ]
+  ]
+ },
+ {
+  "crib": "akakichxenkeli",
+  "start": 141,
+  "end": 154,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "a",
+    "ei",
+    "oz"
+   ],
+   [
+    "bokstav",
+    "k",
+    "dn",
+    "sz"
+   ],
+   [
+    "digram",
+    "oz",
+    "a",
+    "i"
+   ],
+   [
+    "digram",
+    "ei",
+    "a",
+    "h"
+   ],
+   [
+    "bokstav",
+    "k",
+    "sz",
+    "dz"
+   ],
+   [
+    "bokstav",
+    "e",
+    "on",
+    "dg"
+   ],
+   [
+    "digram",
+    "si",
+    "n",
+    "l"
+   ],
+   [
+    "bokstav",
+    "i",
+    "oz",
+    "da"
+   ]
+  ]
+ },
+ {
+  "crib": "akakichxenkeli",
+  "start": 142,
+  "end": 155,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "a",
+    "dn",
+    "sz"
+   ],
+   [
+    "bokstav",
+    "k",
+    "oz",
+    "dg"
+   ],
+   [
+    "digram",
+    "oz",
+    "k",
+    "i"
+   ],
+   [
+    "bokstav",
+    "i",
+    "ez",
+    "oz"
+   ]
+  ]
+ },
+ {
+  "crib": "ckhenkeli",
+  "start": 143,
+  "end": 151,
+  "ok": false,
+  "bad": [
+   [
+    "digram",
+    "oz",
+    "c",
+    "h"
+   ],
+   [
+    "bokstav",
+    "k",
+    "sz",
+    "sn"
+   ],
+   [
+    "bokstav",
+    "e",
+    "ez",
+    "on"
+   ]
+  ]
+ },
+ {
+  "crib": "ckhenkeli",
+  "start": 144,
+  "end": 152,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "k",
+    "oz",
+    "on"
+   ],
+   [
+    "bokstav",
+    "e",
+    "ei",
+    "si"
+   ]
+  ]
+ },
+ {
+  "crib": "ckhenkeli",
+  "start": 145,
+  "end": 153,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "k",
+    "ez",
+    "si"
+   ],
+   [
+    "bokstav",
+    "e",
+    "sn",
+    "dz"
+   ],
+   [
+    "digram",
+    "si",
+    "k",
+    "i"
+   ]
+  ]
+ },
+ {
+  "crib": "ckhenkeli",
+  "start": 146,
+  "end": 154,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "k",
+    "ei",
+    "dz"
+   ],
+   [
+    "bokstav",
+    "e",
+    "on",
+    "dg"
+   ],
+   [
+    "digram",
+    "si",
+    "n",
+    "l"
+   ]
+  ]
+ },
+ {
+  "crib": "ckhenkeli",
+  "start": 147,
+  "end": 155,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "k",
+    "sn",
+    "dg"
+   ]
+  ]
+ },
+ {
+  "crib": "akakickhenkeli",
+  "start": 138,
+  "end": 151,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "a",
+    "en",
+    "sg"
+   ],
+   [
+    "bokstav",
+    "k",
+    "oa",
+    "ei"
+   ],
+   [
+    "bokstav",
+    "k",
+    "ei",
+    "sz"
+   ],
+   [
+    "digram",
+    "oz",
+    "c",
+    "h"
+   ],
+   [
+    "digram",
+    "ei",
+    "k",
+    "n"
+   ],
+   [
+    "bokstav",
+    "k",
+    "sz",
+    "sn"
+   ],
+   [
+    "bokstav",
+    "e",
+    "ez",
+    "on"
+   ],
+   [
+    "bokstav",
+    "i",
+    "dn",
+    "dz"
+   ]
+  ]
+ },
+ {
+  "crib": "akakickhenkeli",
+  "start": 139,
+  "end": 152,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "a",
+    "oa",
+    "ei"
+   ],
+   [
+    "bokstav",
+    "k",
+    "sg",
+    "dn"
+   ],
+   [
+    "digram",
+    "oz",
+    "i",
+    "k"
+   ],
+   [
+    "bokstav",
+    "k",
+    "dn",
+    "oz"
+   ],
+   [
+    "digram",
+    "ei",
+    "a",
+    "e"
+   ],
+   [
+    "bokstav",
+    "k",
+    "oz",
+    "on"
+   ],
+   [
+    "bokstav",
+    "e",
+    "ei",
+    "si"
+   ],
+   [
+    "bokstav",
+    "i",
+    "oz",
+    "dg"
+   ]
+  ]
+ },
+ {
+  "crib": "akakickhenkeli",
+  "start": 140,
+  "end": 153,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "a",
+    "sg",
+    "dn"
+   ],
+   [
+    "bokstav",
+    "k",
+    "ei",
+    "oz"
+   ],
+   [
+    "digram",
+    "oz",
+    "k",
+    "c"
+   ],
+   [
+    "bokstav",
+    "k",
+    "oz",
+    "ez"
+   ],
+   [
+    "digram",
+    "ei",
+    "k",
+    "h"
+   ],
+   [
+    "bokstav",
+    "k",
+    "ez",
+    "si"
+   ],
+   [
+    "bokstav",
+    "e",
+    "sn",
+    "dz"
+   ],
+   [
+    "digram",
+    "si",
+    "k",
+    "i"
+   ],
+   [
+    "bokstav",
+    "i",
+    "sz",
+    "si"
+   ]
+  ]
+ },
+ {
+  "crib": "akakickhenkeli",
+  "start": 141,
+  "end": 154,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "a",
+    "ei",
+    "oz"
+   ],
+   [
+    "bokstav",
+    "k",
+    "dn",
+    "sz"
+   ],
+   [
+    "digram",
+    "oz",
+    "a",
+    "i"
+   ],
+   [
+    "digram",
+    "ei",
+    "a",
+    "k"
+   ],
+   [
+    "bokstav",
+    "k",
+    "sz",
+    "ei"
+   ],
+   [
+    "bokstav",
+    "k",
+    "ei",
+    "dz"
+   ],
+   [
+    "bokstav",
+    "e",
+    "on",
+    "dg"
+   ],
+   [
+    "digram",
+    "si",
+    "n",
+    "l"
+   ],
+   [
+    "bokstav",
+    "i",
+    "oz",
+    "da"
+   ]
+  ]
+ },
+ {
+  "crib": "akakickhenkeli",
+  "start": 142,
+  "end": 155,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "a",
+    "dn",
+    "sz"
+   ],
+   [
+    "bokstav",
+    "k",
+    "oz",
+    "sn"
+   ],
+   [
+    "bokstav",
+    "k",
+    "sn",
+    "dg"
+   ],
+   [
+    "digram",
+    "oz",
+    "k",
+    "i"
+   ],
+   [
+    "bokstav",
+    "i",
+    "ez",
+    "oz"
+   ]
+  ]
+ },
+ {
+  "crib": "cqenkeli",
+  "start": 144,
+  "end": 151,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "e",
+    "ez",
+    "on"
+   ]
+  ]
+ },
+ {
+  "crib": "cqenkeli",
+  "start": 145,
+  "end": 152,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "e",
+    "ei",
+    "si"
+   ]
+  ]
+ },
+ {
+  "crib": "cqenkeli",
+  "start": 146,
+  "end": 153,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "e",
+    "sn",
+    "dz"
+   ],
+   [
+    "digram",
+    "si",
+    "k",
+    "i"
+   ]
+  ]
+ },
+ {
+  "crib": "cqenkeli",
+  "start": 147,
+  "end": 154,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "e",
+    "on",
+    "dg"
+   ],
+   [
+    "digram",
+    "si",
+    "n",
+    "l"
+   ]
+  ]
+ },
+ {
+  "crib": "cqenkeli",
+  "start": 148,
+  "end": 155,
+  "ok": true,
+  "diff": {
+   "sn": [
+    "s",
+    "c"
+   ]
+  },
+  "clash": {},
+  "ndiff": 1
+ },
+ {
+  "crib": "akakicqenkeli",
+  "start": 139,
+  "end": 151,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "a",
+    "oa",
+    "ei"
+   ],
+   [
+    "bokstav",
+    "k",
+    "sg",
+    "dn"
+   ],
+   [
+    "digram",
+    "oz",
+    "i",
+    "q"
+   ],
+   [
+    "digram",
+    "ei",
+    "a",
+    "n"
+   ],
+   [
+    "bokstav",
+    "k",
+    "dn",
+    "sn"
+   ],
+   [
+    "bokstav",
+    "e",
+    "ez",
+    "on"
+   ],
+   [
+    "bokstav",
+    "i",
+    "oz",
+    "dz"
+   ]
+  ]
+ },
+ {
+  "crib": "akakicqenkeli",
+  "start": 140,
+  "end": 152,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "a",
+    "sg",
+    "dn"
+   ],
+   [
+    "bokstav",
+    "k",
+    "ei",
+    "oz"
+   ],
+   [
+    "digram",
+    "oz",
+    "k",
+    "c"
+   ],
+   [
+    "digram",
+    "ei",
+    "k",
+    "e"
+   ],
+   [
+    "bokstav",
+    "k",
+    "oz",
+    "on"
+   ],
+   [
+    "bokstav",
+    "e",
+    "ei",
+    "si"
+   ],
+   [
+    "bokstav",
+    "i",
+    "sz",
+    "dg"
+   ]
+  ]
+ },
+ {
+  "crib": "akakicqenkeli",
+  "start": 141,
+  "end": 153,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "a",
+    "ei",
+    "oz"
+   ],
+   [
+    "bokstav",
+    "k",
+    "dn",
+    "sz"
+   ],
+   [
+    "digram",
+    "oz",
+    "a",
+    "i"
+   ],
+   [
+    "digram",
+    "ei",
+    "a",
+    "q"
+   ],
+   [
+    "bokstav",
+    "k",
+    "sz",
+    "si"
+   ],
+   [
+    "bokstav",
+    "e",
+    "sn",
+    "dz"
+   ],
+   [
+    "digram",
+    "si",
+    "k",
+    "i"
+   ],
+   [
+    "bokstav",
+    "i",
+    "oz",
+    "si"
+   ]
+  ]
+ },
+ {
+  "crib": "akakicqenkeli",
+  "start": 142,
+  "end": 154,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "a",
+    "dn",
+    "sz"
+   ],
+   [
+    "bokstav",
+    "k",
+    "oz",
+    "dz"
+   ],
+   [
+    "bokstav",
+    "e",
+    "on",
+    "dg"
+   ],
+   [
+    "digram",
+    "si",
+    "n",
+    "l"
+   ],
+   [
+    "bokstav",
+    "i",
+    "ez",
+    "da"
+   ]
+  ]
+ },
+ {
+  "crib": "akakicqenkeli",
+  "start": 143,
+  "end": 155,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "k",
+    "sz",
+    "ez"
+   ],
+   [
+    "bokstav",
+    "k",
+    "ez",
+    "dg"
+   ],
+   [
+    "digram",
+    "oz",
+    "a",
+    "i"
+   ],
+   [
+    "bokstav",
+    "i",
+    "ei",
+    "oz"
+   ]
+  ]
+ },
+ {
+  "crib": "cxenkeli",
+  "start": 144,
+  "end": 151,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "e",
+    "ez",
+    "on"
+   ]
+  ]
+ },
+ {
+  "crib": "cxenkeli",
+  "start": 145,
+  "end": 152,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "e",
+    "ei",
+    "si"
+   ]
+  ]
+ },
+ {
+  "crib": "cxenkeli",
+  "start": 146,
+  "end": 153,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "e",
+    "sn",
+    "dz"
+   ],
+   [
+    "digram",
+    "si",
+    "k",
+    "i"
+   ]
+  ]
+ },
+ {
+  "crib": "cxenkeli",
+  "start": 147,
+  "end": 154,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "e",
+    "on",
+    "dg"
+   ],
+   [
+    "digram",
+    "si",
+    "n",
+    "l"
+   ]
+  ]
+ },
+ {
+  "crib": "cxenkeli",
+  "start": 148,
+  "end": 155,
+  "ok": true,
+  "diff": {
+   "sn": [
+    "s",
+    "c"
+   ],
+   "on": [
+    "q",
+    "x"
+   ]
+  },
+  "clash": {},
+  "ndiff": 2
+ },
+ {
+  "crib": "akakicxenkeli",
+  "start": 139,
+  "end": 151,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "a",
+    "oa",
+    "ei"
+   ],
+   [
+    "bokstav",
+    "k",
+    "sg",
+    "dn"
+   ],
+   [
+    "digram",
+    "oz",
+    "i",
+    "x"
+   ],
+   [
+    "digram",
+    "ei",
+    "a",
+    "n"
+   ],
+   [
+    "bokstav",
+    "k",
+    "dn",
+    "sn"
+   ],
+   [
+    "bokstav",
+    "e",
+    "ez",
+    "on"
+   ],
+   [
+    "bokstav",
+    "i",
+    "oz",
+    "dz"
+   ]
+  ]
+ },
+ {
+  "crib": "akakicxenkeli",
+  "start": 140,
+  "end": 152,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "a",
+    "sg",
+    "dn"
+   ],
+   [
+    "bokstav",
+    "k",
+    "ei",
+    "oz"
+   ],
+   [
+    "digram",
+    "oz",
+    "k",
+    "c"
+   ],
+   [
+    "digram",
+    "ei",
+    "k",
+    "e"
+   ],
+   [
+    "bokstav",
+    "k",
+    "oz",
+    "on"
+   ],
+   [
+    "bokstav",
+    "e",
+    "ei",
+    "si"
+   ],
+   [
+    "bokstav",
+    "i",
+    "sz",
+    "dg"
+   ]
+  ]
+ },
+ {
+  "crib": "akakicxenkeli",
+  "start": 141,
+  "end": 153,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "a",
+    "ei",
+    "oz"
+   ],
+   [
+    "bokstav",
+    "k",
+    "dn",
+    "sz"
+   ],
+   [
+    "digram",
+    "oz",
+    "a",
+    "i"
+   ],
+   [
+    "digram",
+    "ei",
+    "a",
+    "x"
+   ],
+   [
+    "bokstav",
+    "k",
+    "sz",
+    "si"
+   ],
+   [
+    "bokstav",
+    "e",
+    "sn",
+    "dz"
+   ],
+   [
+    "digram",
+    "si",
+    "k",
+    "i"
+   ],
+   [
+    "bokstav",
+    "i",
+    "oz",
+    "si"
+   ]
+  ]
+ },
+ {
+  "crib": "akakicxenkeli",
+  "start": 142,
+  "end": 154,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "a",
+    "dn",
+    "sz"
+   ],
+   [
+    "bokstav",
+    "k",
+    "oz",
+    "dz"
+   ],
+   [
+    "bokstav",
+    "e",
+    "on",
+    "dg"
+   ],
+   [
+    "digram",
+    "si",
+    "n",
+    "l"
+   ],
+   [
+    "bokstav",
+    "i",
+    "ez",
+    "da"
+   ]
+  ]
+ },
+ {
+  "crib": "akakicxenkeli",
+  "start": 143,
+  "end": 155,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "k",
+    "sz",
+    "ez"
+   ],
+   [
+    "bokstav",
+    "k",
+    "ez",
+    "dg"
+   ],
+   [
+    "digram",
+    "oz",
+    "a",
+    "i"
+   ],
+   [
+    "bokstav",
+    "i",
+    "ei",
+    "oz"
+   ]
+  ]
+ },
+ {
+  "crib": "tchhenkeli",
+  "start": 142,
+  "end": 151,
+  "ok": false,
+  "bad": [
+   [
+    "digram",
+    "oz",
+    "c",
+    "h"
+   ],
+   [
+    "bokstav",
+    "h",
+    "sz",
+    "oz"
+   ],
+   [
+    "bokstav",
+    "e",
+    "ez",
+    "on"
+   ]
+  ]
+ },
+ {
+  "crib": "tchhenkeli",
+  "start": 143,
+  "end": 152,
+  "ok": false,
+  "bad": [
+   [
+    "digram",
+    "oz",
+    "t",
+    "h"
+   ],
+   [
+    "bokstav",
+    "h",
+    "oz",
+    "ez"
+   ],
+   [
+    "bokstav",
+    "e",
+    "ei",
+    "si"
+   ]
+  ]
+ },
+ {
+  "crib": "tchhenkeli",
+  "start": 144,
+  "end": 153,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "h",
+    "ez",
+    "ei"
+   ],
+   [
+    "bokstav",
+    "e",
+    "sn",
+    "dz"
+   ],
+   [
+    "digram",
+    "si",
+    "k",
+    "i"
+   ]
+  ]
+ },
+ {
+  "crib": "tchhenkeli",
+  "start": 145,
+  "end": 154,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "h",
+    "ei",
+    "sn"
+   ],
+   [
+    "bokstav",
+    "e",
+    "on",
+    "dg"
+   ],
+   [
+    "digram",
+    "si",
+    "n",
+    "l"
+   ]
+  ]
+ },
+ {
+  "crib": "tchhenkeli",
+  "start": 146,
+  "end": 155,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "h",
+    "sn",
+    "on"
+   ]
+  ]
+ },
+ {
+  "crib": "akakitchhenkeli",
+  "start": 137,
+  "end": 151,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "a",
+    "sg",
+    "oa"
+   ],
+   [
+    "digram",
+    "sg",
+    "a",
+    "k"
+   ],
+   [
+    "bokstav",
+    "k",
+    "en",
+    "sg"
+   ],
+   [
+    "digram",
+    "oz",
+    "c",
+    "h"
+   ],
+   [
+    "bokstav",
+    "h",
+    "sz",
+    "oz"
+   ],
+   [
+    "digram",
+    "ei",
+    "i",
+    "n"
+   ],
+   [
+    "bokstav",
+    "k",
+    "sg",
+    "sn"
+   ],
+   [
+    "bokstav",
+    "e",
+    "ez",
+    "on"
+   ],
+   [
+    "bokstav",
+    "i",
+    "ei",
+    "dz"
+   ]
+  ]
+ },
+ {
+  "crib": "akakitchhenkeli",
+  "start": 138,
+  "end": 152,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "a",
+    "en",
+    "sg"
+   ],
+   [
+    "bokstav",
+    "k",
+    "oa",
+    "ei"
+   ],
+   [
+    "digram",
+    "oz",
+    "t",
+    "h"
+   ],
+   [
+    "bokstav",
+    "h",
+    "oz",
+    "ez"
+   ],
+   [
+    "digram",
+    "ei",
+    "k",
+    "e"
+   ],
+   [
+    "bokstav",
+    "k",
+    "ei",
+    "on"
+   ],
+   [
+    "bokstav",
+    "e",
+    "ei",
+    "si"
+   ],
+   [
+    "bokstav",
+    "i",
+    "dn",
+    "dg"
+   ]
+  ]
+ },
+ {
+  "crib": "akakitchhenkeli",
+  "start": 139,
+  "end": 153,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "a",
+    "oa",
+    "ei"
+   ],
+   [
+    "bokstav",
+    "k",
+    "sg",
+    "dn"
+   ],
+   [
+    "digram",
+    "oz",
+    "i",
+    "c"
+   ],
+   [
+    "digram",
+    "ei",
+    "a",
+    "h"
+   ],
+   [
+    "bokstav",
+    "h",
+    "ez",
+    "ei"
+   ],
+   [
+    "bokstav",
+    "k",
+    "dn",
+    "si"
+   ],
+   [
+    "bokstav",
+    "e",
+    "sn",
+    "dz"
+   ],
+   [
+    "digram",
+    "si",
+    "k",
+    "i"
+   ],
+   [
+    "bokstav",
+    "i",
+    "oz",
+    "si"
+   ]
+  ]
+ },
+ {
+  "crib": "akakitchhenkeli",
+  "start": 140,
+  "end": 154,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "a",
+    "sg",
+    "dn"
+   ],
+   [
+    "bokstav",
+    "k",
+    "ei",
+    "oz"
+   ],
+   [
+    "digram",
+    "oz",
+    "k",
+    "t"
+   ],
+   [
+    "digram",
+    "ei",
+    "k",
+    "h"
+   ],
+   [
+    "bokstav",
+    "h",
+    "ei",
+    "sn"
+   ],
+   [
+    "bokstav",
+    "k",
+    "oz",
+    "dz"
+   ],
+   [
+    "bokstav",
+    "e",
+    "on",
+    "dg"
+   ],
+   [
+    "digram",
+    "si",
+    "n",
+    "l"
+   ],
+   [
+    "bokstav",
+    "i",
+    "sz",
+    "da"
+   ]
+  ]
+ },
+ {
+  "crib": "akakitchhenkeli",
+  "start": 141,
+  "end": 155,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "a",
+    "ei",
+    "oz"
+   ],
+   [
+    "bokstav",
+    "k",
+    "dn",
+    "sz"
+   ],
+   [
+    "digram",
+    "oz",
+    "a",
+    "i"
+   ],
+   [
+    "digram",
+    "ei",
+    "a",
+    "c"
+   ],
+   [
+    "bokstav",
+    "h",
+    "sn",
+    "on"
+   ],
+   [
+    "bokstav",
+    "k",
+    "sz",
+    "dg"
+   ]
+  ]
+ },
+ {
+  "crib": "tchkhenkeli",
+  "start": 141,
+  "end": 151,
+  "ok": false,
+  "bad": [
+   [
+    "digram",
+    "ei",
+    "t",
+    "n"
+   ],
+   [
+    "bokstav",
+    "k",
+    "sz",
+    "sn"
+   ],
+   [
+    "bokstav",
+    "e",
+    "ez",
+    "on"
+   ]
+  ]
+ },
+ {
+  "crib": "tchkhenkeli",
+  "start": 142,
+  "end": 152,
+  "ok": false,
+  "bad": [
+   [
+    "digram",
+    "oz",
+    "c",
+    "k"
+   ],
+   [
+    "bokstav",
+    "h",
+    "sz",
+    "ez"
+   ],
+   [
+    "bokstav",
+    "k",
+    "oz",
+    "on"
+   ],
+   [
+    "bokstav",
+    "e",
+    "ei",
+    "si"
+   ]
+  ]
+ },
+ {
+  "crib": "tchkhenkeli",
+  "start": 143,
+  "end": 153,
+  "ok": false,
+  "bad": [
+   [
+    "digram",
+    "oz",
+    "t",
+    "h"
+   ],
+   [
+    "bokstav",
+    "h",
+    "oz",
+    "ei"
+   ],
+   [
+    "bokstav",
+    "k",
+    "ez",
+    "si"
+   ],
+   [
+    "bokstav",
+    "e",
+    "sn",
+    "dz"
+   ],
+   [
+    "digram",
+    "si",
+    "k",
+    "i"
+   ]
+  ]
+ },
+ {
+  "crib": "tchkhenkeli",
+  "start": 144,
+  "end": 154,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "h",
+    "ez",
+    "sn"
+   ],
+   [
+    "bokstav",
+    "k",
+    "ei",
+    "dz"
+   ],
+   [
+    "bokstav",
+    "e",
+    "on",
+    "dg"
+   ],
+   [
+    "digram",
+    "si",
+    "n",
+    "l"
+   ]
+  ]
+ },
+ {
+  "crib": "tchkhenkeli",
+  "start": 145,
+  "end": 155,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "h",
+    "ei",
+    "on"
+   ],
+   [
+    "bokstav",
+    "k",
+    "sn",
+    "dg"
+   ],
+   [
+    "digram",
+    "oz",
+    "t",
+    "i"
+   ]
+  ]
+ },
+ {
+  "crib": "akakitchkhenkeli",
+  "start": 136,
+  "end": 151,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "a",
+    "dg",
+    "en"
+   ],
+   [
+    "bokstav",
+    "k",
+    "sg",
+    "oa"
+   ],
+   [
+    "digram",
+    "sg",
+    "k",
+    "i"
+   ],
+   [
+    "bokstav",
+    "k",
+    "oa",
+    "sz"
+   ],
+   [
+    "digram",
+    "ei",
+    "t",
+    "n"
+   ],
+   [
+    "bokstav",
+    "k",
+    "sz",
+    "sn"
+   ],
+   [
+    "bokstav",
+    "e",
+    "ez",
+    "on"
+   ],
+   [
+    "bokstav",
+    "i",
+    "sg",
+    "dz"
+   ]
+  ]
+ },
+ {
+  "crib": "akakitchkhenkeli",
+  "start": 137,
+  "end": 152,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "a",
+    "sg",
+    "oa"
+   ],
+   [
+    "digram",
+    "sg",
+    "a",
+    "k"
+   ],
+   [
+    "bokstav",
+    "k",
+    "en",
+    "sg"
+   ],
+   [
+    "digram",
+    "oz",
+    "c",
+    "k"
+   ],
+   [
+    "bokstav",
+    "k",
+    "sg",
+    "oz"
+   ],
+   [
+    "bokstav",
+    "h",
+    "sz",
+    "ez"
+   ],
+   [
+    "digram",
+    "ei",
+    "i",
+    "e"
+   ],
+   [
+    "bokstav",
+    "k",
+    "oz",
+    "on"
+   ],
+   [
+    "bokstav",
+    "e",
+    "ei",
+    "si"
+   ],
+   [
+    "bokstav",
+    "i",
+    "ei",
+    "dg"
+   ]
+  ]
+ },
+ {
+  "crib": "akakitchkhenkeli",
+  "start": 138,
+  "end": 153,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "a",
+    "en",
+    "sg"
+   ],
+   [
+    "bokstav",
+    "k",
+    "oa",
+    "ei"
+   ],
+   [
+    "digram",
+    "oz",
+    "t",
+    "h"
+   ],
+   [
+    "bokstav",
+    "k",
+    "ei",
+    "ez"
+   ],
+   [
+    "digram",
+    "ei",
+    "k",
+    "h"
+   ],
+   [
+    "bokstav",
+    "h",
+    "oz",
+    "ei"
+   ],
+   [
+    "bokstav",
+    "k",
+    "ez",
+    "si"
+   ],
+   [
+    "bokstav",
+    "e",
+    "sn",
+    "dz"
+   ],
+   [
+    "digram",
+    "si",
+    "k",
+    "i"
+   ],
+   [
+    "bokstav",
+    "i",
+    "dn",
+    "si"
+   ]
+  ]
+ },
+ {
+  "crib": "akakitchkhenkeli",
+  "start": 139,
+  "end": 154,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "a",
+    "oa",
+    "ei"
+   ],
+   [
+    "bokstav",
+    "k",
+    "sg",
+    "dn"
+   ],
+   [
+    "digram",
+    "oz",
+    "i",
+    "c"
+   ],
+   [
+    "digram",
+    "ei",
+    "a",
+    "k"
+   ],
+   [
+    "bokstav",
+    "k",
+    "dn",
+    "ei"
+   ],
+   [
+    "bokstav",
+    "h",
+    "ez",
+    "sn"
+   ],
+   [
+    "bokstav",
+    "k",
+    "ei",
+    "dz"
+   ],
+   [
+    "bokstav",
+    "e",
+    "on",
+    "dg"
+   ],
+   [
+    "digram",
+    "si",
+    "n",
+    "l"
+   ],
+   [
+    "bokstav",
+    "i",
+    "oz",
+    "da"
+   ]
+  ]
+ },
+ {
+  "crib": "akakitchkhenkeli",
+  "start": 140,
+  "end": 155,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "a",
+    "sg",
+    "dn"
+   ],
+   [
+    "bokstav",
+    "k",
+    "ei",
+    "oz"
+   ],
+   [
+    "digram",
+    "oz",
+    "k",
+    "t"
+   ],
+   [
+    "digram",
+    "ei",
+    "k",
+    "h"
+   ],
+   [
+    "bokstav",
+    "k",
+    "oz",
+    "sn"
+   ],
+   [
+    "bokstav",
+    "h",
+    "ei",
+    "on"
+   ],
+   [
+    "bokstav",
+    "k",
+    "sn",
+    "dg"
+   ],
+   [
+    "digram",
+    "oz",
+    "t",
+    "i"
+   ],
+   [
+    "bokstav",
+    "i",
+    "sz",
+    "oz"
+   ]
+  ]
+ },
+ {
+  "crib": "tchqenkeli",
+  "start": 142,
+  "end": 151,
+  "ok": false,
+  "bad": [
+   [
+    "digram",
+    "oz",
+    "c",
+    "q"
+   ],
+   [
+    "bokstav",
+    "e",
+    "ez",
+    "on"
+   ]
+  ]
+ },
+ {
+  "crib": "tchqenkeli",
+  "start": 143,
+  "end": 152,
+  "ok": false,
+  "bad": [
+   [
+    "digram",
+    "oz",
+    "t",
+    "h"
+   ],
+   [
+    "bokstav",
+    "e",
+    "ei",
+    "si"
+   ]
+  ]
+ },
+ {
+  "crib": "tchqenkeli",
+  "start": 144,
+  "end": 153,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "e",
+    "sn",
+    "dz"
+   ],
+   [
+    "digram",
+    "si",
+    "k",
+    "i"
+   ]
+  ]
+ },
+ {
+  "crib": "tchqenkeli",
+  "start": 145,
+  "end": 154,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "e",
+    "on",
+    "dg"
+   ],
+   [
+    "digram",
+    "si",
+    "n",
+    "l"
+   ]
+  ]
+ },
+ {
+  "crib": "tchqenkeli",
+  "start": 146,
+  "end": 155,
+  "ok": true,
+  "diff": {
+   "ez": [
+    "m",
+    "t"
+   ],
+   "ei": [
+    "t",
+    "c"
+   ],
+   "sn": [
+    "s",
+    "h"
+   ]
+  },
+  "clash": {
+   "sn": "h"
+  },
+  "ndiff": 3
+ },
+ {
+  "crib": "akakitchqenkeli",
+  "start": 137,
+  "end": 151,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "a",
+    "sg",
+    "oa"
+   ],
+   [
+    "digram",
+    "sg",
+    "a",
+    "k"
+   ],
+   [
+    "bokstav",
+    "k",
+    "en",
+    "sg"
+   ],
+   [
+    "digram",
+    "oz",
+    "c",
+    "q"
+   ],
+   [
+    "digram",
+    "ei",
+    "i",
+    "n"
+   ],
+   [
+    "bokstav",
+    "k",
+    "sg",
+    "sn"
+   ],
+   [
+    "bokstav",
+    "e",
+    "ez",
+    "on"
+   ],
+   [
+    "bokstav",
+    "i",
+    "ei",
+    "dz"
+   ]
+  ]
+ },
+ {
+  "crib": "akakitchqenkeli",
+  "start": 138,
+  "end": 152,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "a",
+    "en",
+    "sg"
+   ],
+   [
+    "bokstav",
+    "k",
+    "oa",
+    "ei"
+   ],
+   [
+    "digram",
+    "oz",
+    "t",
+    "h"
+   ],
+   [
+    "digram",
+    "ei",
+    "k",
+    "e"
+   ],
+   [
+    "bokstav",
+    "k",
+    "ei",
+    "on"
+   ],
+   [
+    "bokstav",
+    "e",
+    "ei",
+    "si"
+   ],
+   [
+    "bokstav",
+    "i",
+    "dn",
+    "dg"
+   ]
+  ]
+ },
+ {
+  "crib": "akakitchqenkeli",
+  "start": 139,
+  "end": 153,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "a",
+    "oa",
+    "ei"
+   ],
+   [
+    "bokstav",
+    "k",
+    "sg",
+    "dn"
+   ],
+   [
+    "digram",
+    "oz",
+    "i",
+    "c"
+   ],
+   [
+    "digram",
+    "ei",
+    "a",
+    "q"
+   ],
+   [
+    "bokstav",
+    "k",
+    "dn",
+    "si"
+   ],
+   [
+    "bokstav",
+    "e",
+    "sn",
+    "dz"
+   ],
+   [
+    "digram",
+    "si",
+    "k",
+    "i"
+   ],
+   [
+    "bokstav",
+    "i",
+    "oz",
+    "si"
+   ]
+  ]
+ },
+ {
+  "crib": "akakitchqenkeli",
+  "start": 140,
+  "end": 154,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "a",
+    "sg",
+    "dn"
+   ],
+   [
+    "bokstav",
+    "k",
+    "ei",
+    "oz"
+   ],
+   [
+    "digram",
+    "oz",
+    "k",
+    "t"
+   ],
+   [
+    "digram",
+    "ei",
+    "k",
+    "h"
+   ],
+   [
+    "bokstav",
+    "k",
+    "oz",
+    "dz"
+   ],
+   [
+    "bokstav",
+    "e",
+    "on",
+    "dg"
+   ],
+   [
+    "digram",
+    "si",
+    "n",
+    "l"
+   ],
+   [
+    "bokstav",
+    "i",
+    "sz",
+    "da"
+   ]
+  ]
+ },
+ {
+  "crib": "akakitchqenkeli",
+  "start": 141,
+  "end": 155,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "a",
+    "ei",
+    "oz"
+   ],
+   [
+    "bokstav",
+    "k",
+    "dn",
+    "sz"
+   ],
+   [
+    "digram",
+    "oz",
+    "a",
+    "i"
+   ],
+   [
+    "digram",
+    "ei",
+    "a",
+    "c"
+   ],
+   [
+    "bokstav",
+    "k",
+    "sz",
+    "dg"
+   ]
+  ]
+ },
+ {
+  "crib": "tchxenkeli",
+  "start": 142,
+  "end": 151,
+  "ok": false,
+  "bad": [
+   [
+    "digram",
+    "oz",
+    "c",
+    "x"
+   ],
+   [
+    "bokstav",
+    "e",
+    "ez",
+    "on"
+   ]
+  ]
+ },
+ {
+  "crib": "tchxenkeli",
+  "start": 143,
+  "end": 152,
+  "ok": false,
+  "bad": [
+   [
+    "digram",
+    "oz",
+    "t",
+    "h"
+   ],
+   [
+    "bokstav",
+    "e",
+    "ei",
+    "si"
+   ]
+  ]
+ },
+ {
+  "crib": "tchxenkeli",
+  "start": 144,
+  "end": 153,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "e",
+    "sn",
+    "dz"
+   ],
+   [
+    "digram",
+    "si",
+    "k",
+    "i"
+   ]
+  ]
+ },
+ {
+  "crib": "tchxenkeli",
+  "start": 145,
+  "end": 154,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "e",
+    "on",
+    "dg"
+   ],
+   [
+    "digram",
+    "si",
+    "n",
+    "l"
+   ]
+  ]
+ },
+ {
+  "crib": "tchxenkeli",
+  "start": 146,
+  "end": 155,
+  "ok": true,
+  "diff": {
+   "ez": [
+    "m",
+    "t"
+   ],
+   "ei": [
+    "t",
+    "c"
+   ],
+   "sn": [
+    "s",
+    "h"
+   ],
+   "on": [
+    "q",
+    "x"
+   ]
+  },
+  "clash": {
+   "sn": "h"
+  },
+  "ndiff": 4
+ },
+ {
+  "crib": "akakitchxenkeli",
+  "start": 137,
+  "end": 151,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "a",
+    "sg",
+    "oa"
+   ],
+   [
+    "digram",
+    "sg",
+    "a",
+    "k"
+   ],
+   [
+    "bokstav",
+    "k",
+    "en",
+    "sg"
+   ],
+   [
+    "digram",
+    "oz",
+    "c",
+    "x"
+   ],
+   [
+    "digram",
+    "ei",
+    "i",
+    "n"
+   ],
+   [
+    "bokstav",
+    "k",
+    "sg",
+    "sn"
+   ],
+   [
+    "bokstav",
+    "e",
+    "ez",
+    "on"
+   ],
+   [
+    "bokstav",
+    "i",
+    "ei",
+    "dz"
+   ]
+  ]
+ },
+ {
+  "crib": "akakitchxenkeli",
+  "start": 138,
+  "end": 152,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "a",
+    "en",
+    "sg"
+   ],
+   [
+    "bokstav",
+    "k",
+    "oa",
+    "ei"
+   ],
+   [
+    "digram",
+    "oz",
+    "t",
+    "h"
+   ],
+   [
+    "digram",
+    "ei",
+    "k",
+    "e"
+   ],
+   [
+    "bokstav",
+    "k",
+    "ei",
+    "on"
+   ],
+   [
+    "bokstav",
+    "e",
+    "ei",
+    "si"
+   ],
+   [
+    "bokstav",
+    "i",
+    "dn",
+    "dg"
+   ]
+  ]
+ },
+ {
+  "crib": "akakitchxenkeli",
+  "start": 139,
+  "end": 153,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "a",
+    "oa",
+    "ei"
+   ],
+   [
+    "bokstav",
+    "k",
+    "sg",
+    "dn"
+   ],
+   [
+    "digram",
+    "oz",
+    "i",
+    "c"
+   ],
+   [
+    "digram",
+    "ei",
+    "a",
+    "x"
+   ],
+   [
+    "bokstav",
+    "k",
+    "dn",
+    "si"
+   ],
+   [
+    "bokstav",
+    "e",
+    "sn",
+    "dz"
+   ],
+   [
+    "digram",
+    "si",
+    "k",
+    "i"
+   ],
+   [
+    "bokstav",
+    "i",
+    "oz",
+    "si"
+   ]
+  ]
+ },
+ {
+  "crib": "akakitchxenkeli",
+  "start": 140,
+  "end": 154,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "a",
+    "sg",
+    "dn"
+   ],
+   [
+    "bokstav",
+    "k",
+    "ei",
+    "oz"
+   ],
+   [
+    "digram",
+    "oz",
+    "k",
+    "t"
+   ],
+   [
+    "digram",
+    "ei",
+    "k",
+    "h"
+   ],
+   [
+    "bokstav",
+    "k",
+    "oz",
+    "dz"
+   ],
+   [
+    "bokstav",
+    "e",
+    "on",
+    "dg"
+   ],
+   [
+    "digram",
+    "si",
+    "n",
+    "l"
+   ],
+   [
+    "bokstav",
+    "i",
+    "sz",
+    "da"
+   ]
+  ]
+ },
+ {
+  "crib": "akakitchxenkeli",
+  "start": 141,
+  "end": 155,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "a",
+    "ei",
+    "oz"
+   ],
+   [
+    "bokstav",
+    "k",
+    "dn",
+    "sz"
+   ],
+   [
+    "digram",
+    "oz",
+    "a",
+    "i"
+   ],
+   [
+    "digram",
+    "ei",
+    "a",
+    "c"
+   ],
+   [
+    "bokstav",
+    "k",
+    "sz",
+    "dg"
+   ]
+  ]
+ },
+ {
+  "crib": "tschhenkeli",
+  "start": 141,
+  "end": 151,
+  "ok": false,
+  "bad": [
+   [
+    "digram",
+    "oz",
+    "c",
+    "h"
+   ],
+   [
+    "bokstav",
+    "h",
+    "sz",
+    "oz"
+   ],
+   [
+    "digram",
+    "ei",
+    "t",
+    "n"
+   ],
+   [
+    "bokstav",
+    "e",
+    "ez",
+    "on"
+   ]
+  ]
+ },
+ {
+  "crib": "tschhenkeli",
+  "start": 142,
+  "end": 152,
+  "ok": false,
+  "bad": [
+   [
+    "digram",
+    "oz",
+    "s",
+    "h"
+   ],
+   [
+    "bokstav",
+    "h",
+    "oz",
+    "ez"
+   ],
+   [
+    "bokstav",
+    "e",
+    "ei",
+    "si"
+   ]
+  ]
+ },
+ {
+  "crib": "tschhenkeli",
+  "start": 143,
+  "end": 153,
+  "ok": false,
+  "bad": [
+   [
+    "digram",
+    "oz",
+    "t",
+    "c"
+   ],
+   [
+    "bokstav",
+    "h",
+    "ez",
+    "ei"
+   ],
+   [
+    "bokstav",
+    "e",
+    "sn",
+    "dz"
+   ],
+   [
+    "digram",
+    "si",
+    "k",
+    "i"
+   ]
+  ]
+ },
+ {
+  "crib": "tschhenkeli",
+  "start": 144,
+  "end": 154,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "h",
+    "ei",
+    "sn"
+   ],
+   [
+    "bokstav",
+    "e",
+    "on",
+    "dg"
+   ],
+   [
+    "digram",
+    "si",
+    "n",
+    "l"
+   ]
+  ]
+ },
+ {
+  "crib": "tschhenkeli",
+  "start": 145,
+  "end": 155,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "h",
+    "sn",
+    "on"
+   ],
+   [
+    "digram",
+    "oz",
+    "t",
+    "i"
+   ]
+  ]
+ },
+ {
+  "crib": "akakitschhenkeli",
+  "start": 136,
+  "end": 151,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "a",
+    "dg",
+    "en"
+   ],
+   [
+    "bokstav",
+    "k",
+    "sg",
+    "oa"
+   ],
+   [
+    "digram",
+    "sg",
+    "k",
+    "i"
+   ],
+   [
+    "digram",
+    "oz",
+    "c",
+    "h"
+   ],
+   [
+    "bokstav",
+    "h",
+    "sz",
+    "oz"
+   ],
+   [
+    "digram",
+    "ei",
+    "t",
+    "n"
+   ],
+   [
+    "bokstav",
+    "k",
+    "oa",
+    "sn"
+   ],
+   [
+    "bokstav",
+    "e",
+    "ez",
+    "on"
+   ],
+   [
+    "bokstav",
+    "i",
+    "sg",
+    "dz"
+   ]
+  ]
+ },
+ {
+  "crib": "akakitschhenkeli",
+  "start": 137,
+  "end": 152,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "a",
+    "sg",
+    "oa"
+   ],
+   [
+    "digram",
+    "sg",
+    "a",
+    "k"
+   ],
+   [
+    "bokstav",
+    "k",
+    "en",
+    "sg"
+   ],
+   [
+    "digram",
+    "oz",
+    "s",
+    "h"
+   ],
+   [
+    "bokstav",
+    "h",
+    "oz",
+    "ez"
+   ],
+   [
+    "digram",
+    "ei",
+    "i",
+    "e"
+   ],
+   [
+    "bokstav",
+    "k",
+    "sg",
+    "on"
+   ],
+   [
+    "bokstav",
+    "e",
+    "ei",
+    "si"
+   ],
+   [
+    "bokstav",
+    "i",
+    "ei",
+    "dg"
+   ]
+  ]
+ },
+ {
+  "crib": "akakitschhenkeli",
+  "start": 138,
+  "end": 153,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "a",
+    "en",
+    "sg"
+   ],
+   [
+    "bokstav",
+    "k",
+    "oa",
+    "ei"
+   ],
+   [
+    "digram",
+    "oz",
+    "t",
+    "c"
+   ],
+   [
+    "digram",
+    "ei",
+    "k",
+    "h"
+   ],
+   [
+    "bokstav",
+    "h",
+    "ez",
+    "ei"
+   ],
+   [
+    "bokstav",
+    "k",
+    "ei",
+    "si"
+   ],
+   [
+    "bokstav",
+    "e",
+    "sn",
+    "dz"
+   ],
+   [
+    "digram",
+    "si",
+    "k",
+    "i"
+   ],
+   [
+    "bokstav",
+    "i",
+    "dn",
+    "si"
+   ]
+  ]
+ },
+ {
+  "crib": "akakitschhenkeli",
+  "start": 139,
+  "end": 154,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "a",
+    "oa",
+    "ei"
+   ],
+   [
+    "bokstav",
+    "k",
+    "sg",
+    "dn"
+   ],
+   [
+    "digram",
+    "oz",
+    "i",
+    "s"
+   ],
+   [
+    "digram",
+    "ei",
+    "a",
+    "h"
+   ],
+   [
+    "bokstav",
+    "h",
+    "ei",
+    "sn"
+   ],
+   [
+    "bokstav",
+    "k",
+    "dn",
+    "dz"
+   ],
+   [
+    "bokstav",
+    "e",
+    "on",
+    "dg"
+   ],
+   [
+    "digram",
+    "si",
+    "n",
+    "l"
+   ],
+   [
+    "bokstav",
+    "i",
+    "oz",
+    "da"
+   ]
+  ]
+ },
+ {
+  "crib": "akakitschhenkeli",
+  "start": 140,
+  "end": 155,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "a",
+    "sg",
+    "dn"
+   ],
+   [
+    "bokstav",
+    "k",
+    "ei",
+    "oz"
+   ],
+   [
+    "digram",
+    "oz",
+    "k",
+    "t"
+   ],
+   [
+    "digram",
+    "ei",
+    "k",
+    "c"
+   ],
+   [
+    "bokstav",
+    "h",
+    "sn",
+    "on"
+   ],
+   [
+    "bokstav",
+    "k",
+    "oz",
+    "dg"
+   ],
+   [
+    "digram",
+    "oz",
+    "t",
+    "i"
+   ],
+   [
+    "bokstav",
+    "i",
+    "sz",
+    "oz"
+   ]
+  ]
+ },
+ {
+  "crib": "tschkhenkeli",
+  "start": 140,
+  "end": 151,
+  "ok": false,
+  "bad": [
+   [
+    "digram",
+    "ei",
+    "s",
+    "n"
+   ],
+   [
+    "bokstav",
+    "k",
+    "sz",
+    "sn"
+   ],
+   [
+    "bokstav",
+    "e",
+    "ez",
+    "on"
+   ]
+  ]
+ },
+ {
+  "crib": "tschkhenkeli",
+  "start": 141,
+  "end": 152,
+  "ok": false,
+  "bad": [
+   [
+    "digram",
+    "oz",
+    "c",
+    "k"
+   ],
+   [
+    "bokstav",
+    "h",
+    "sz",
+    "ez"
+   ],
+   [
+    "digram",
+    "ei",
+    "t",
+    "e"
+   ],
+   [
+    "bokstav",
+    "k",
+    "oz",
+    "on"
+   ],
+   [
+    "bokstav",
+    "e",
+    "ei",
+    "si"
+   ]
+  ]
+ },
+ {
+  "crib": "tschkhenkeli",
+  "start": 142,
+  "end": 153,
+  "ok": false,
+  "bad": [
+   [
+    "digram",
+    "oz",
+    "s",
+    "h"
+   ],
+   [
+    "bokstav",
+    "h",
+    "oz",
+    "ei"
+   ],
+   [
+    "bokstav",
+    "k",
+    "ez",
+    "si"
+   ],
+   [
+    "bokstav",
+    "e",
+    "sn",
+    "dz"
+   ],
+   [
+    "digram",
+    "si",
+    "k",
+    "i"
+   ]
+  ]
+ },
+ {
+  "crib": "tschkhenkeli",
+  "start": 143,
+  "end": 154,
+  "ok": false,
+  "bad": [
+   [
+    "digram",
+    "oz",
+    "t",
+    "c"
+   ],
+   [
+    "bokstav",
+    "h",
+    "ez",
+    "sn"
+   ],
+   [
+    "bokstav",
+    "k",
+    "ei",
+    "dz"
+   ],
+   [
+    "bokstav",
+    "e",
+    "on",
+    "dg"
+   ],
+   [
+    "digram",
+    "si",
+    "n",
+    "l"
+   ]
+  ]
+ },
+ {
+  "crib": "tschkhenkeli",
+  "start": 144,
+  "end": 155,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "h",
+    "ei",
+    "on"
+   ],
+   [
+    "bokstav",
+    "k",
+    "sn",
+    "dg"
+   ],
+   [
+    "digram",
+    "oz",
+    "s",
+    "i"
+   ]
+  ]
+ },
+ {
+  "crib": "akakitschkhenkeli",
+  "start": 135,
+  "end": 151,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "a",
+    "si",
+    "sg"
+   ],
+   [
+    "bokstav",
+    "k",
+    "dg",
+    "en"
+   ],
+   [
+    "digram",
+    "sg",
+    "a",
+    "t"
+   ],
+   [
+    "bokstav",
+    "k",
+    "en",
+    "sz"
+   ],
+   [
+    "digram",
+    "ei",
+    "s",
+    "n"
+   ],
+   [
+    "bokstav",
+    "k",
+    "sz",
+    "sn"
+   ],
+   [
+    "bokstav",
+    "e",
+    "ez",
+    "on"
+   ],
+   [
+    "digram",
+    "si",
+    "a",
+    "l"
+   ],
+   [
+    "bokstav",
+    "i",
+    "oa",
+    "dz"
+   ]
+  ]
+ },
+ {
+  "crib": "akakitschkhenkeli",
+  "start": 136,
+  "end": 152,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "a",
+    "dg",
+    "en"
+   ],
+   [
+    "bokstav",
+    "k",
+    "sg",
+    "oa"
+   ],
+   [
+    "digram",
+    "sg",
+    "k",
+    "i"
+   ],
+   [
+    "digram",
+    "oz",
+    "c",
+    "k"
+   ],
+   [
+    "bokstav",
+    "k",
+    "oa",
+    "oz"
+   ],
+   [
+    "bokstav",
+    "h",
+    "sz",
+    "ez"
+   ],
+   [
+    "digram",
+    "ei",
+    "t",
+    "e"
+   ],
+   [
+    "bokstav",
+    "k",
+    "oz",
+    "on"
+   ],
+   [
+    "bokstav",
+    "e",
+    "ei",
+    "si"
+   ],
+   [
+    "digram",
+    "dg",
+    "a",
+    "i"
+   ],
+   [
+    "bokstav",
+    "i",
+    "sg",
+    "dg"
+   ]
+  ]
+ },
+ {
+  "crib": "akakitschkhenkeli",
+  "start": 137,
+  "end": 153,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "a",
+    "sg",
+    "oa"
+   ],
+   [
+    "digram",
+    "sg",
+    "a",
+    "k"
+   ],
+   [
+    "bokstav",
+    "k",
+    "en",
+    "sg"
+   ],
+   [
+    "digram",
+    "oz",
+    "s",
+    "h"
+   ],
+   [
+    "bokstav",
+    "k",
+    "sg",
+    "ez"
+   ],
+   [
+    "digram",
+    "ei",
+    "i",
+    "h"
+   ],
+   [
+    "bokstav",
+    "h",
+    "oz",
+    "ei"
+   ],
+   [
+    "bokstav",
+    "k",
+    "ez",
+    "si"
+   ],
+   [
+    "bokstav",
+    "e",
+    "sn",
+    "dz"
+   ],
+   [
+    "digram",
+    "si",
+    "k",
+    "i"
+   ],
+   [
+    "bokstav",
+    "i",
+    "ei",
+    "si"
+   ]
+  ]
+ },
+ {
+  "crib": "akakitschkhenkeli",
+  "start": 138,
+  "end": 154,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "a",
+    "en",
+    "sg"
+   ],
+   [
+    "bokstav",
+    "k",
+    "oa",
+    "ei"
+   ],
+   [
+    "digram",
+    "oz",
+    "t",
+    "c"
+   ],
+   [
+    "bokstav",
+    "h",
+    "ez",
+    "sn"
+   ],
+   [
+    "bokstav",
+    "k",
+    "ei",
+    "dz"
+   ],
+   [
+    "bokstav",
+    "e",
+    "on",
+    "dg"
+   ],
+   [
+    "digram",
+    "si",
+    "n",
+    "l"
+   ],
+   [
+    "bokstav",
+    "i",
+    "dn",
+    "da"
+   ]
+  ]
+ },
+ {
+  "crib": "akakitschkhenkeli",
+  "start": 139,
+  "end": 155,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "a",
+    "oa",
+    "ei"
+   ],
+   [
+    "bokstav",
+    "k",
+    "sg",
+    "dn"
+   ],
+   [
+    "digram",
+    "oz",
+    "i",
+    "s"
+   ],
+   [
+    "digram",
+    "ei",
+    "a",
+    "h"
+   ],
+   [
+    "bokstav",
+    "k",
+    "dn",
+    "sn"
+   ],
+   [
+    "bokstav",
+    "h",
+    "ei",
+    "on"
+   ],
+   [
+    "bokstav",
+    "k",
+    "sn",
+    "dg"
+   ],
+   [
+    "digram",
+    "oz",
+    "s",
+    "i"
+   ]
+  ]
+ },
+ {
+  "crib": "tschqenkeli",
+  "start": 141,
+  "end": 151,
+  "ok": false,
+  "bad": [
+   [
+    "digram",
+    "oz",
+    "c",
+    "q"
+   ],
+   [
+    "digram",
+    "ei",
+    "t",
+    "n"
+   ],
+   [
+    "bokstav",
+    "e",
+    "ez",
+    "on"
+   ]
+  ]
+ },
+ {
+  "crib": "tschqenkeli",
+  "start": 142,
+  "end": 152,
+  "ok": false,
+  "bad": [
+   [
+    "digram",
+    "oz",
+    "s",
+    "h"
+   ],
+   [
+    "bokstav",
+    "e",
+    "ei",
+    "si"
+   ]
+  ]
+ },
+ {
+  "crib": "tschqenkeli",
+  "start": 143,
+  "end": 153,
+  "ok": false,
+  "bad": [
+   [
+    "digram",
+    "oz",
+    "t",
+    "c"
+   ],
+   [
+    "bokstav",
+    "e",
+    "sn",
+    "dz"
+   ],
+   [
+    "digram",
+    "si",
+    "k",
+    "i"
+   ]
+  ]
+ },
+ {
+  "crib": "tschqenkeli",
+  "start": 144,
+  "end": 154,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "e",
+    "on",
+    "dg"
+   ],
+   [
+    "digram",
+    "si",
+    "n",
+    "l"
+   ]
+  ]
+ },
+ {
+  "crib": "tschqenkeli",
+  "start": 145,
+  "end": 155,
+  "ok": false,
+  "bad": [
+   [
+    "digram",
+    "oz",
+    "t",
+    "i"
+   ]
+  ]
+ },
+ {
+  "crib": "akakitschqenkeli",
+  "start": 136,
+  "end": 151,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "a",
+    "dg",
+    "en"
+   ],
+   [
+    "bokstav",
+    "k",
+    "sg",
+    "oa"
+   ],
+   [
+    "digram",
+    "sg",
+    "k",
+    "i"
+   ],
+   [
+    "digram",
+    "oz",
+    "c",
+    "q"
+   ],
+   [
+    "digram",
+    "ei",
+    "t",
+    "n"
+   ],
+   [
+    "bokstav",
+    "k",
+    "oa",
+    "sn"
+   ],
+   [
+    "bokstav",
+    "e",
+    "ez",
+    "on"
+   ],
+   [
+    "bokstav",
+    "i",
+    "sg",
+    "dz"
+   ]
+  ]
+ },
+ {
+  "crib": "akakitschqenkeli",
+  "start": 137,
+  "end": 152,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "a",
+    "sg",
+    "oa"
+   ],
+   [
+    "digram",
+    "sg",
+    "a",
+    "k"
+   ],
+   [
+    "bokstav",
+    "k",
+    "en",
+    "sg"
+   ],
+   [
+    "digram",
+    "oz",
+    "s",
+    "h"
+   ],
+   [
+    "digram",
+    "ei",
+    "i",
+    "e"
+   ],
+   [
+    "bokstav",
+    "k",
+    "sg",
+    "on"
+   ],
+   [
+    "bokstav",
+    "e",
+    "ei",
+    "si"
+   ],
+   [
+    "bokstav",
+    "i",
+    "ei",
+    "dg"
+   ]
+  ]
+ },
+ {
+  "crib": "akakitschqenkeli",
+  "start": 138,
+  "end": 153,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "a",
+    "en",
+    "sg"
+   ],
+   [
+    "bokstav",
+    "k",
+    "oa",
+    "ei"
+   ],
+   [
+    "digram",
+    "oz",
+    "t",
+    "c"
+   ],
+   [
+    "digram",
+    "ei",
+    "k",
+    "q"
+   ],
+   [
+    "bokstav",
+    "k",
+    "ei",
+    "si"
+   ],
+   [
+    "bokstav",
+    "e",
+    "sn",
+    "dz"
+   ],
+   [
+    "digram",
+    "si",
+    "k",
+    "i"
+   ],
+   [
+    "bokstav",
+    "i",
+    "dn",
+    "si"
+   ]
+  ]
+ },
+ {
+  "crib": "akakitschqenkeli",
+  "start": 139,
+  "end": 154,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "a",
+    "oa",
+    "ei"
+   ],
+   [
+    "bokstav",
+    "k",
+    "sg",
+    "dn"
+   ],
+   [
+    "digram",
+    "oz",
+    "i",
+    "s"
+   ],
+   [
+    "digram",
+    "ei",
+    "a",
+    "h"
+   ],
+   [
+    "bokstav",
+    "k",
+    "dn",
+    "dz"
+   ],
+   [
+    "bokstav",
+    "e",
+    "on",
+    "dg"
+   ],
+   [
+    "digram",
+    "si",
+    "n",
+    "l"
+   ],
+   [
+    "bokstav",
+    "i",
+    "oz",
+    "da"
+   ]
+  ]
+ },
+ {
+  "crib": "akakitschqenkeli",
+  "start": 140,
+  "end": 155,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "a",
+    "sg",
+    "dn"
+   ],
+   [
+    "bokstav",
+    "k",
+    "ei",
+    "oz"
+   ],
+   [
+    "digram",
+    "oz",
+    "k",
+    "t"
+   ],
+   [
+    "digram",
+    "ei",
+    "k",
+    "c"
+   ],
+   [
+    "bokstav",
+    "k",
+    "oz",
+    "dg"
+   ],
+   [
+    "digram",
+    "oz",
+    "t",
+    "i"
+   ],
+   [
+    "bokstav",
+    "i",
+    "sz",
+    "oz"
+   ]
+  ]
+ },
+ {
+  "crib": "tschxenkeli",
+  "start": 141,
+  "end": 151,
+  "ok": false,
+  "bad": [
+   [
+    "digram",
+    "oz",
+    "c",
+    "x"
+   ],
+   [
+    "digram",
+    "ei",
+    "t",
+    "n"
+   ],
+   [
+    "bokstav",
+    "e",
+    "ez",
+    "on"
+   ]
+  ]
+ },
+ {
+  "crib": "tschxenkeli",
+  "start": 142,
+  "end": 152,
+  "ok": false,
+  "bad": [
+   [
+    "digram",
+    "oz",
+    "s",
+    "h"
+   ],
+   [
+    "bokstav",
+    "e",
+    "ei",
+    "si"
+   ]
+  ]
+ },
+ {
+  "crib": "tschxenkeli",
+  "start": 143,
+  "end": 153,
+  "ok": false,
+  "bad": [
+   [
+    "digram",
+    "oz",
+    "t",
+    "c"
+   ],
+   [
+    "bokstav",
+    "e",
+    "sn",
+    "dz"
+   ],
+   [
+    "digram",
+    "si",
+    "k",
+    "i"
+   ]
+  ]
+ },
+ {
+  "crib": "tschxenkeli",
+  "start": 144,
+  "end": 154,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "e",
+    "on",
+    "dg"
+   ],
+   [
+    "digram",
+    "si",
+    "n",
+    "l"
+   ]
+  ]
+ },
+ {
+  "crib": "tschxenkeli",
+  "start": 145,
+  "end": 155,
+  "ok": false,
+  "bad": [
+   [
+    "digram",
+    "oz",
+    "t",
+    "i"
+   ]
+  ]
+ },
+ {
+  "crib": "akakitschxenkeli",
+  "start": 136,
+  "end": 151,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "a",
+    "dg",
+    "en"
+   ],
+   [
+    "bokstav",
+    "k",
+    "sg",
+    "oa"
+   ],
+   [
+    "digram",
+    "sg",
+    "k",
+    "i"
+   ],
+   [
+    "digram",
+    "oz",
+    "c",
+    "x"
+   ],
+   [
+    "digram",
+    "ei",
+    "t",
+    "n"
+   ],
+   [
+    "bokstav",
+    "k",
+    "oa",
+    "sn"
+   ],
+   [
+    "bokstav",
+    "e",
+    "ez",
+    "on"
+   ],
+   [
+    "bokstav",
+    "i",
+    "sg",
+    "dz"
+   ]
+  ]
+ },
+ {
+  "crib": "akakitschxenkeli",
+  "start": 137,
+  "end": 152,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "a",
+    "sg",
+    "oa"
+   ],
+   [
+    "digram",
+    "sg",
+    "a",
+    "k"
+   ],
+   [
+    "bokstav",
+    "k",
+    "en",
+    "sg"
+   ],
+   [
+    "digram",
+    "oz",
+    "s",
+    "h"
+   ],
+   [
+    "digram",
+    "ei",
+    "i",
+    "e"
+   ],
+   [
+    "bokstav",
+    "k",
+    "sg",
+    "on"
+   ],
+   [
+    "bokstav",
+    "e",
+    "ei",
+    "si"
+   ],
+   [
+    "bokstav",
+    "i",
+    "ei",
+    "dg"
+   ]
+  ]
+ },
+ {
+  "crib": "akakitschxenkeli",
+  "start": 138,
+  "end": 153,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "a",
+    "en",
+    "sg"
+   ],
+   [
+    "bokstav",
+    "k",
+    "oa",
+    "ei"
+   ],
+   [
+    "digram",
+    "oz",
+    "t",
+    "c"
+   ],
+   [
+    "digram",
+    "ei",
+    "k",
+    "x"
+   ],
+   [
+    "bokstav",
+    "k",
+    "ei",
+    "si"
+   ],
+   [
+    "bokstav",
+    "e",
+    "sn",
+    "dz"
+   ],
+   [
+    "digram",
+    "si",
+    "k",
+    "i"
+   ],
+   [
+    "bokstav",
+    "i",
+    "dn",
+    "si"
+   ]
+  ]
+ },
+ {
+  "crib": "akakitschxenkeli",
+  "start": 139,
+  "end": 154,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "a",
+    "oa",
+    "ei"
+   ],
+   [
+    "bokstav",
+    "k",
+    "sg",
+    "dn"
+   ],
+   [
+    "digram",
+    "oz",
+    "i",
+    "s"
+   ],
+   [
+    "digram",
+    "ei",
+    "a",
+    "h"
+   ],
+   [
+    "bokstav",
+    "k",
+    "dn",
+    "dz"
+   ],
+   [
+    "bokstav",
+    "e",
+    "on",
+    "dg"
+   ],
+   [
+    "digram",
+    "si",
+    "n",
+    "l"
+   ],
+   [
+    "bokstav",
+    "i",
+    "oz",
+    "da"
+   ]
+  ]
+ },
+ {
+  "crib": "akakitschxenkeli",
+  "start": 140,
+  "end": 155,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "a",
+    "sg",
+    "dn"
+   ],
+   [
+    "bokstav",
+    "k",
+    "ei",
+    "oz"
+   ],
+   [
+    "digram",
+    "oz",
+    "k",
+    "t"
+   ],
+   [
+    "digram",
+    "ei",
+    "k",
+    "c"
+   ],
+   [
+    "bokstav",
+    "k",
+    "oz",
+    "dg"
+   ],
+   [
+    "digram",
+    "oz",
+    "t",
+    "i"
+   ],
+   [
+    "bokstav",
+    "i",
+    "sz",
+    "oz"
+   ]
+  ]
+ },
+ {
+  "crib": "tshenkeli",
+  "start": 143,
+  "end": 151,
+  "ok": false,
+  "bad": [
+   [
+    "digram",
+    "oz",
+    "t",
+    "h"
+   ],
+   [
+    "bokstav",
+    "e",
+    "ez",
+    "on"
+   ]
+  ]
+ },
+ {
+  "crib": "tshenkeli",
+  "start": 144,
+  "end": 152,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "e",
+    "ei",
+    "si"
+   ]
+  ]
+ },
+ {
+  "crib": "tshenkeli",
+  "start": 145,
+  "end": 153,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "e",
+    "sn",
+    "dz"
+   ],
+   [
+    "digram",
+    "si",
+    "k",
+    "i"
+   ]
+  ]
+ },
+ {
+  "crib": "tshenkeli",
+  "start": 146,
+  "end": 154,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "e",
+    "on",
+    "dg"
+   ],
+   [
+    "digram",
+    "si",
+    "n",
+    "l"
+   ]
+  ]
+ },
+ {
+  "crib": "tshenkeli",
+  "start": 147,
+  "end": 155,
+  "ok": true,
+  "diff": {
+   "on": [
+    "q",
+    "h"
+   ]
+  },
+  "clash": {
+   "on": "h"
+  },
+  "ndiff": 1
+ },
+ {
+  "crib": "akakitshenkeli",
+  "start": 138,
+  "end": 151,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "a",
+    "en",
+    "sg"
+   ],
+   [
+    "bokstav",
+    "k",
+    "oa",
+    "ei"
+   ],
+   [
+    "digram",
+    "oz",
+    "t",
+    "h"
+   ],
+   [
+    "digram",
+    "ei",
+    "k",
+    "n"
+   ],
+   [
+    "bokstav",
+    "k",
+    "ei",
+    "sn"
+   ],
+   [
+    "bokstav",
+    "e",
+    "ez",
+    "on"
+   ],
+   [
+    "bokstav",
+    "i",
+    "dn",
+    "dz"
+   ]
+  ]
+ },
+ {
+  "crib": "akakitshenkeli",
+  "start": 139,
+  "end": 152,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "a",
+    "oa",
+    "ei"
+   ],
+   [
+    "bokstav",
+    "k",
+    "sg",
+    "dn"
+   ],
+   [
+    "digram",
+    "oz",
+    "i",
+    "s"
+   ],
+   [
+    "digram",
+    "ei",
+    "a",
+    "e"
+   ],
+   [
+    "bokstav",
+    "k",
+    "dn",
+    "on"
+   ],
+   [
+    "bokstav",
+    "e",
+    "ei",
+    "si"
+   ],
+   [
+    "bokstav",
+    "i",
+    "oz",
+    "dg"
+   ]
+  ]
+ },
+ {
+  "crib": "akakitshenkeli",
+  "start": 140,
+  "end": 153,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "a",
+    "sg",
+    "dn"
+   ],
+   [
+    "bokstav",
+    "k",
+    "ei",
+    "oz"
+   ],
+   [
+    "digram",
+    "oz",
+    "k",
+    "t"
+   ],
+   [
+    "digram",
+    "ei",
+    "k",
+    "h"
+   ],
+   [
+    "bokstav",
+    "k",
+    "oz",
+    "si"
+   ],
+   [
+    "bokstav",
+    "e",
+    "sn",
+    "dz"
+   ],
+   [
+    "digram",
+    "si",
+    "k",
+    "i"
+   ],
+   [
+    "bokstav",
+    "i",
+    "sz",
+    "si"
+   ]
+  ]
+ },
+ {
+  "crib": "akakitshenkeli",
+  "start": 141,
+  "end": 154,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "a",
+    "ei",
+    "oz"
+   ],
+   [
+    "bokstav",
+    "k",
+    "dn",
+    "sz"
+   ],
+   [
+    "digram",
+    "oz",
+    "a",
+    "i"
+   ],
+   [
+    "digram",
+    "ei",
+    "a",
+    "s"
+   ],
+   [
+    "bokstav",
+    "k",
+    "sz",
+    "dz"
+   ],
+   [
+    "bokstav",
+    "e",
+    "on",
+    "dg"
+   ],
+   [
+    "digram",
+    "si",
+    "n",
+    "l"
+   ],
+   [
+    "bokstav",
+    "i",
+    "oz",
+    "da"
+   ]
+  ]
+ },
+ {
+  "crib": "akakitshenkeli",
+  "start": 142,
+  "end": 155,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "a",
+    "dn",
+    "sz"
+   ],
+   [
+    "bokstav",
+    "k",
+    "oz",
+    "dg"
+   ],
+   [
+    "digram",
+    "oz",
+    "k",
+    "i"
+   ],
+   [
+    "bokstav",
+    "i",
+    "ez",
+    "oz"
+   ]
+  ]
+ },
+ {
+  "crib": "tshhenkeli",
+  "start": 142,
+  "end": 151,
+  "ok": false,
+  "bad": [
+   [
+    "digram",
+    "oz",
+    "s",
+    "h"
+   ],
+   [
+    "bokstav",
+    "h",
+    "sz",
+    "oz"
+   ],
+   [
+    "bokstav",
+    "e",
+    "ez",
+    "on"
+   ]
+  ]
+ },
+ {
+  "crib": "tshhenkeli",
+  "start": 143,
+  "end": 152,
+  "ok": false,
+  "bad": [
+   [
+    "digram",
+    "oz",
+    "t",
+    "h"
+   ],
+   [
+    "bokstav",
+    "h",
+    "oz",
+    "ez"
+   ],
+   [
+    "bokstav",
+    "e",
+    "ei",
+    "si"
+   ]
+  ]
+ },
+ {
+  "crib": "tshhenkeli",
+  "start": 144,
+  "end": 153,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "h",
+    "ez",
+    "ei"
+   ],
+   [
+    "bokstav",
+    "e",
+    "sn",
+    "dz"
+   ],
+   [
+    "digram",
+    "si",
+    "k",
+    "i"
+   ]
+  ]
+ },
+ {
+  "crib": "tshhenkeli",
+  "start": 145,
+  "end": 154,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "h",
+    "ei",
+    "sn"
+   ],
+   [
+    "bokstav",
+    "e",
+    "on",
+    "dg"
+   ],
+   [
+    "digram",
+    "si",
+    "n",
+    "l"
+   ]
+  ]
+ },
+ {
+  "crib": "tshhenkeli",
+  "start": 146,
+  "end": 155,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "h",
+    "sn",
+    "on"
+   ]
+  ]
+ },
+ {
+  "crib": "akakitshhenkeli",
+  "start": 137,
+  "end": 151,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "a",
+    "sg",
+    "oa"
+   ],
+   [
+    "digram",
+    "sg",
+    "a",
+    "k"
+   ],
+   [
+    "bokstav",
+    "k",
+    "en",
+    "sg"
+   ],
+   [
+    "digram",
+    "oz",
+    "s",
+    "h"
+   ],
+   [
+    "bokstav",
+    "h",
+    "sz",
+    "oz"
+   ],
+   [
+    "digram",
+    "ei",
+    "i",
+    "n"
+   ],
+   [
+    "bokstav",
+    "k",
+    "sg",
+    "sn"
+   ],
+   [
+    "bokstav",
+    "e",
+    "ez",
+    "on"
+   ],
+   [
+    "bokstav",
+    "i",
+    "ei",
+    "dz"
+   ]
+  ]
+ },
+ {
+  "crib": "akakitshhenkeli",
+  "start": 138,
+  "end": 152,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "a",
+    "en",
+    "sg"
+   ],
+   [
+    "bokstav",
+    "k",
+    "oa",
+    "ei"
+   ],
+   [
+    "digram",
+    "oz",
+    "t",
+    "h"
+   ],
+   [
+    "bokstav",
+    "h",
+    "oz",
+    "ez"
+   ],
+   [
+    "digram",
+    "ei",
+    "k",
+    "e"
+   ],
+   [
+    "bokstav",
+    "k",
+    "ei",
+    "on"
+   ],
+   [
+    "bokstav",
+    "e",
+    "ei",
+    "si"
+   ],
+   [
+    "bokstav",
+    "i",
+    "dn",
+    "dg"
+   ]
+  ]
+ },
+ {
+  "crib": "akakitshhenkeli",
+  "start": 139,
+  "end": 153,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "a",
+    "oa",
+    "ei"
+   ],
+   [
+    "bokstav",
+    "k",
+    "sg",
+    "dn"
+   ],
+   [
+    "digram",
+    "oz",
+    "i",
+    "s"
+   ],
+   [
+    "digram",
+    "ei",
+    "a",
+    "h"
+   ],
+   [
+    "bokstav",
+    "h",
+    "ez",
+    "ei"
+   ],
+   [
+    "bokstav",
+    "k",
+    "dn",
+    "si"
+   ],
+   [
+    "bokstav",
+    "e",
+    "sn",
+    "dz"
+   ],
+   [
+    "digram",
+    "si",
+    "k",
+    "i"
+   ],
+   [
+    "bokstav",
+    "i",
+    "oz",
+    "si"
+   ]
+  ]
+ },
+ {
+  "crib": "akakitshhenkeli",
+  "start": 140,
+  "end": 154,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "a",
+    "sg",
+    "dn"
+   ],
+   [
+    "bokstav",
+    "k",
+    "ei",
+    "oz"
+   ],
+   [
+    "digram",
+    "oz",
+    "k",
+    "t"
+   ],
+   [
+    "digram",
+    "ei",
+    "k",
+    "h"
+   ],
+   [
+    "bokstav",
+    "h",
+    "ei",
+    "sn"
+   ],
+   [
+    "bokstav",
+    "k",
+    "oz",
+    "dz"
+   ],
+   [
+    "bokstav",
+    "e",
+    "on",
+    "dg"
+   ],
+   [
+    "digram",
+    "si",
+    "n",
+    "l"
+   ],
+   [
+    "bokstav",
+    "i",
+    "sz",
+    "da"
+   ]
+  ]
+ },
+ {
+  "crib": "akakitshhenkeli",
+  "start": 141,
+  "end": 155,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "a",
+    "ei",
+    "oz"
+   ],
+   [
+    "bokstav",
+    "k",
+    "dn",
+    "sz"
+   ],
+   [
+    "digram",
+    "oz",
+    "a",
+    "i"
+   ],
+   [
+    "digram",
+    "ei",
+    "a",
+    "s"
+   ],
+   [
+    "bokstav",
+    "h",
+    "sn",
+    "on"
+   ],
+   [
+    "bokstav",
+    "k",
+    "sz",
+    "dg"
+   ]
+  ]
+ },
+ {
+  "crib": "tshkhenkeli",
+  "start": 141,
+  "end": 151,
+  "ok": false,
+  "bad": [
+   [
+    "digram",
+    "ei",
+    "t",
+    "n"
+   ],
+   [
+    "bokstav",
+    "k",
+    "sz",
+    "sn"
+   ],
+   [
+    "bokstav",
+    "e",
+    "ez",
+    "on"
+   ]
+  ]
+ },
+ {
+  "crib": "tshkhenkeli",
+  "start": 142,
+  "end": 152,
+  "ok": false,
+  "bad": [
+   [
+    "digram",
+    "oz",
+    "s",
+    "k"
+   ],
+   [
+    "bokstav",
+    "h",
+    "sz",
+    "ez"
+   ],
+   [
+    "bokstav",
+    "k",
+    "oz",
+    "on"
+   ],
+   [
+    "bokstav",
+    "e",
+    "ei",
+    "si"
+   ]
+  ]
+ },
+ {
+  "crib": "tshkhenkeli",
+  "start": 143,
+  "end": 153,
+  "ok": false,
+  "bad": [
+   [
+    "digram",
+    "oz",
+    "t",
+    "h"
+   ],
+   [
+    "bokstav",
+    "h",
+    "oz",
+    "ei"
+   ],
+   [
+    "bokstav",
+    "k",
+    "ez",
+    "si"
+   ],
+   [
+    "bokstav",
+    "e",
+    "sn",
+    "dz"
+   ],
+   [
+    "digram",
+    "si",
+    "k",
+    "i"
+   ]
+  ]
+ },
+ {
+  "crib": "tshkhenkeli",
+  "start": 144,
+  "end": 154,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "h",
+    "ez",
+    "sn"
+   ],
+   [
+    "bokstav",
+    "k",
+    "ei",
+    "dz"
+   ],
+   [
+    "bokstav",
+    "e",
+    "on",
+    "dg"
+   ],
+   [
+    "digram",
+    "si",
+    "n",
+    "l"
+   ]
+  ]
+ },
+ {
+  "crib": "tshkhenkeli",
+  "start": 145,
+  "end": 155,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "h",
+    "ei",
+    "on"
+   ],
+   [
+    "bokstav",
+    "k",
+    "sn",
+    "dg"
+   ],
+   [
+    "digram",
+    "oz",
+    "t",
+    "i"
+   ]
+  ]
+ },
+ {
+  "crib": "akakitshkhenkeli",
+  "start": 136,
+  "end": 151,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "a",
+    "dg",
+    "en"
+   ],
+   [
+    "bokstav",
+    "k",
+    "sg",
+    "oa"
+   ],
+   [
+    "digram",
+    "sg",
+    "k",
+    "i"
+   ],
+   [
+    "bokstav",
+    "k",
+    "oa",
+    "sz"
+   ],
+   [
+    "digram",
+    "ei",
+    "t",
+    "n"
+   ],
+   [
+    "bokstav",
+    "k",
+    "sz",
+    "sn"
+   ],
+   [
+    "bokstav",
+    "e",
+    "ez",
+    "on"
+   ],
+   [
+    "bokstav",
+    "i",
+    "sg",
+    "dz"
+   ]
+  ]
+ },
+ {
+  "crib": "akakitshkhenkeli",
+  "start": 137,
+  "end": 152,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "a",
+    "sg",
+    "oa"
+   ],
+   [
+    "digram",
+    "sg",
+    "a",
+    "k"
+   ],
+   [
+    "bokstav",
+    "k",
+    "en",
+    "sg"
+   ],
+   [
+    "digram",
+    "oz",
+    "s",
+    "k"
+   ],
+   [
+    "bokstav",
+    "k",
+    "sg",
+    "oz"
+   ],
+   [
+    "bokstav",
+    "h",
+    "sz",
+    "ez"
+   ],
+   [
+    "digram",
+    "ei",
+    "i",
+    "e"
+   ],
+   [
+    "bokstav",
+    "k",
+    "oz",
+    "on"
+   ],
+   [
+    "bokstav",
+    "e",
+    "ei",
+    "si"
+   ],
+   [
+    "bokstav",
+    "i",
+    "ei",
+    "dg"
+   ]
+  ]
+ },
+ {
+  "crib": "akakitshkhenkeli",
+  "start": 138,
+  "end": 153,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "a",
+    "en",
+    "sg"
+   ],
+   [
+    "bokstav",
+    "k",
+    "oa",
+    "ei"
+   ],
+   [
+    "digram",
+    "oz",
+    "t",
+    "h"
+   ],
+   [
+    "bokstav",
+    "k",
+    "ei",
+    "ez"
+   ],
+   [
+    "digram",
+    "ei",
+    "k",
+    "h"
+   ],
+   [
+    "bokstav",
+    "h",
+    "oz",
+    "ei"
+   ],
+   [
+    "bokstav",
+    "k",
+    "ez",
+    "si"
+   ],
+   [
+    "bokstav",
+    "e",
+    "sn",
+    "dz"
+   ],
+   [
+    "digram",
+    "si",
+    "k",
+    "i"
+   ],
+   [
+    "bokstav",
+    "i",
+    "dn",
+    "si"
+   ]
+  ]
+ },
+ {
+  "crib": "akakitshkhenkeli",
+  "start": 139,
+  "end": 154,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "a",
+    "oa",
+    "ei"
+   ],
+   [
+    "bokstav",
+    "k",
+    "sg",
+    "dn"
+   ],
+   [
+    "digram",
+    "oz",
+    "i",
+    "s"
+   ],
+   [
+    "digram",
+    "ei",
+    "a",
+    "k"
+   ],
+   [
+    "bokstav",
+    "k",
+    "dn",
+    "ei"
+   ],
+   [
+    "bokstav",
+    "h",
+    "ez",
+    "sn"
+   ],
+   [
+    "bokstav",
+    "k",
+    "ei",
+    "dz"
+   ],
+   [
+    "bokstav",
+    "e",
+    "on",
+    "dg"
+   ],
+   [
+    "digram",
+    "si",
+    "n",
+    "l"
+   ],
+   [
+    "bokstav",
+    "i",
+    "oz",
+    "da"
+   ]
+  ]
+ },
+ {
+  "crib": "akakitshkhenkeli",
+  "start": 140,
+  "end": 155,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "a",
+    "sg",
+    "dn"
+   ],
+   [
+    "bokstav",
+    "k",
+    "ei",
+    "oz"
+   ],
+   [
+    "digram",
+    "oz",
+    "k",
+    "t"
+   ],
+   [
+    "digram",
+    "ei",
+    "k",
+    "h"
+   ],
+   [
+    "bokstav",
+    "k",
+    "oz",
+    "sn"
+   ],
+   [
+    "bokstav",
+    "h",
+    "ei",
+    "on"
+   ],
+   [
+    "bokstav",
+    "k",
+    "sn",
+    "dg"
+   ],
+   [
+    "digram",
+    "oz",
+    "t",
+    "i"
+   ],
+   [
+    "bokstav",
+    "i",
+    "sz",
+    "oz"
+   ]
+  ]
+ },
+ {
+  "crib": "tshqenkeli",
+  "start": 142,
+  "end": 151,
+  "ok": false,
+  "bad": [
+   [
+    "digram",
+    "oz",
+    "s",
+    "q"
+   ],
+   [
+    "bokstav",
+    "e",
+    "ez",
+    "on"
+   ]
+  ]
+ },
+ {
+  "crib": "tshqenkeli",
+  "start": 143,
+  "end": 152,
+  "ok": false,
+  "bad": [
+   [
+    "digram",
+    "oz",
+    "t",
+    "h"
+   ],
+   [
+    "bokstav",
+    "e",
+    "ei",
+    "si"
+   ]
+  ]
+ },
+ {
+  "crib": "tshqenkeli",
+  "start": 144,
+  "end": 153,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "e",
+    "sn",
+    "dz"
+   ],
+   [
+    "digram",
+    "si",
+    "k",
+    "i"
+   ]
+  ]
+ },
+ {
+  "crib": "tshqenkeli",
+  "start": 145,
+  "end": 154,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "e",
+    "on",
+    "dg"
+   ],
+   [
+    "digram",
+    "si",
+    "n",
+    "l"
+   ]
+  ]
+ },
+ {
+  "crib": "tshqenkeli",
+  "start": 146,
+  "end": 155,
+  "ok": true,
+  "diff": {
+   "ez": [
+    "m",
+    "t"
+   ],
+   "ei": [
+    "t",
+    "s"
+   ],
+   "sn": [
+    "s",
+    "h"
+   ]
+  },
+  "clash": {
+   "sn": "h"
+  },
+  "ndiff": 3
+ },
+ {
+  "crib": "akakitshqenkeli",
+  "start": 137,
+  "end": 151,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "a",
+    "sg",
+    "oa"
+   ],
+   [
+    "digram",
+    "sg",
+    "a",
+    "k"
+   ],
+   [
+    "bokstav",
+    "k",
+    "en",
+    "sg"
+   ],
+   [
+    "digram",
+    "oz",
+    "s",
+    "q"
+   ],
+   [
+    "digram",
+    "ei",
+    "i",
+    "n"
+   ],
+   [
+    "bokstav",
+    "k",
+    "sg",
+    "sn"
+   ],
+   [
+    "bokstav",
+    "e",
+    "ez",
+    "on"
+   ],
+   [
+    "bokstav",
+    "i",
+    "ei",
+    "dz"
+   ]
+  ]
+ },
+ {
+  "crib": "akakitshqenkeli",
+  "start": 138,
+  "end": 152,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "a",
+    "en",
+    "sg"
+   ],
+   [
+    "bokstav",
+    "k",
+    "oa",
+    "ei"
+   ],
+   [
+    "digram",
+    "oz",
+    "t",
+    "h"
+   ],
+   [
+    "digram",
+    "ei",
+    "k",
+    "e"
+   ],
+   [
+    "bokstav",
+    "k",
+    "ei",
+    "on"
+   ],
+   [
+    "bokstav",
+    "e",
+    "ei",
+    "si"
+   ],
+   [
+    "bokstav",
+    "i",
+    "dn",
+    "dg"
+   ]
+  ]
+ },
+ {
+  "crib": "akakitshqenkeli",
+  "start": 139,
+  "end": 153,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "a",
+    "oa",
+    "ei"
+   ],
+   [
+    "bokstav",
+    "k",
+    "sg",
+    "dn"
+   ],
+   [
+    "digram",
+    "oz",
+    "i",
+    "s"
+   ],
+   [
+    "digram",
+    "ei",
+    "a",
+    "q"
+   ],
+   [
+    "bokstav",
+    "k",
+    "dn",
+    "si"
+   ],
+   [
+    "bokstav",
+    "e",
+    "sn",
+    "dz"
+   ],
+   [
+    "digram",
+    "si",
+    "k",
+    "i"
+   ],
+   [
+    "bokstav",
+    "i",
+    "oz",
+    "si"
+   ]
+  ]
+ },
+ {
+  "crib": "akakitshqenkeli",
+  "start": 140,
+  "end": 154,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "a",
+    "sg",
+    "dn"
+   ],
+   [
+    "bokstav",
+    "k",
+    "ei",
+    "oz"
+   ],
+   [
+    "digram",
+    "oz",
+    "k",
+    "t"
+   ],
+   [
+    "digram",
+    "ei",
+    "k",
+    "h"
+   ],
+   [
+    "bokstav",
+    "k",
+    "oz",
+    "dz"
+   ],
+   [
+    "bokstav",
+    "e",
+    "on",
+    "dg"
+   ],
+   [
+    "digram",
+    "si",
+    "n",
+    "l"
+   ],
+   [
+    "bokstav",
+    "i",
+    "sz",
+    "da"
+   ]
+  ]
+ },
+ {
+  "crib": "akakitshqenkeli",
+  "start": 141,
+  "end": 155,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "a",
+    "ei",
+    "oz"
+   ],
+   [
+    "bokstav",
+    "k",
+    "dn",
+    "sz"
+   ],
+   [
+    "digram",
+    "oz",
+    "a",
+    "i"
+   ],
+   [
+    "digram",
+    "ei",
+    "a",
+    "s"
+   ],
+   [
+    "bokstav",
+    "k",
+    "sz",
+    "dg"
+   ]
+  ]
+ },
+ {
+  "crib": "tshxenkeli",
+  "start": 142,
+  "end": 151,
+  "ok": false,
+  "bad": [
+   [
+    "digram",
+    "oz",
+    "s",
+    "x"
+   ],
+   [
+    "bokstav",
+    "e",
+    "ez",
+    "on"
+   ]
+  ]
+ },
+ {
+  "crib": "tshxenkeli",
+  "start": 143,
+  "end": 152,
+  "ok": false,
+  "bad": [
+   [
+    "digram",
+    "oz",
+    "t",
+    "h"
+   ],
+   [
+    "bokstav",
+    "e",
+    "ei",
+    "si"
+   ]
+  ]
+ },
+ {
+  "crib": "tshxenkeli",
+  "start": 144,
+  "end": 153,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "e",
+    "sn",
+    "dz"
+   ],
+   [
+    "digram",
+    "si",
+    "k",
+    "i"
+   ]
+  ]
+ },
+ {
+  "crib": "tshxenkeli",
+  "start": 145,
+  "end": 154,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "e",
+    "on",
+    "dg"
+   ],
+   [
+    "digram",
+    "si",
+    "n",
+    "l"
+   ]
+  ]
+ },
+ {
+  "crib": "tshxenkeli",
+  "start": 146,
+  "end": 155,
+  "ok": true,
+  "diff": {
+   "ez": [
+    "m",
+    "t"
+   ],
+   "ei": [
+    "t",
+    "s"
+   ],
+   "sn": [
+    "s",
+    "h"
+   ],
+   "on": [
+    "q",
+    "x"
+   ]
+  },
+  "clash": {
+   "sn": "h"
+  },
+  "ndiff": 4
+ },
+ {
+  "crib": "akakitshxenkeli",
+  "start": 137,
+  "end": 151,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "a",
+    "sg",
+    "oa"
+   ],
+   [
+    "digram",
+    "sg",
+    "a",
+    "k"
+   ],
+   [
+    "bokstav",
+    "k",
+    "en",
+    "sg"
+   ],
+   [
+    "digram",
+    "oz",
+    "s",
+    "x"
+   ],
+   [
+    "digram",
+    "ei",
+    "i",
+    "n"
+   ],
+   [
+    "bokstav",
+    "k",
+    "sg",
+    "sn"
+   ],
+   [
+    "bokstav",
+    "e",
+    "ez",
+    "on"
+   ],
+   [
+    "bokstav",
+    "i",
+    "ei",
+    "dz"
+   ]
+  ]
+ },
+ {
+  "crib": "akakitshxenkeli",
+  "start": 138,
+  "end": 152,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "a",
+    "en",
+    "sg"
+   ],
+   [
+    "bokstav",
+    "k",
+    "oa",
+    "ei"
+   ],
+   [
+    "digram",
+    "oz",
+    "t",
+    "h"
+   ],
+   [
+    "digram",
+    "ei",
+    "k",
+    "e"
+   ],
+   [
+    "bokstav",
+    "k",
+    "ei",
+    "on"
+   ],
+   [
+    "bokstav",
+    "e",
+    "ei",
+    "si"
+   ],
+   [
+    "bokstav",
+    "i",
+    "dn",
+    "dg"
+   ]
+  ]
+ },
+ {
+  "crib": "akakitshxenkeli",
+  "start": 139,
+  "end": 153,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "a",
+    "oa",
+    "ei"
+   ],
+   [
+    "bokstav",
+    "k",
+    "sg",
+    "dn"
+   ],
+   [
+    "digram",
+    "oz",
+    "i",
+    "s"
+   ],
+   [
+    "digram",
+    "ei",
+    "a",
+    "x"
+   ],
+   [
+    "bokstav",
+    "k",
+    "dn",
+    "si"
+   ],
+   [
+    "bokstav",
+    "e",
+    "sn",
+    "dz"
+   ],
+   [
+    "digram",
+    "si",
+    "k",
+    "i"
+   ],
+   [
+    "bokstav",
+    "i",
+    "oz",
+    "si"
+   ]
+  ]
+ },
+ {
+  "crib": "akakitshxenkeli",
+  "start": 140,
+  "end": 154,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "a",
+    "sg",
+    "dn"
+   ],
+   [
+    "bokstav",
+    "k",
+    "ei",
+    "oz"
+   ],
+   [
+    "digram",
+    "oz",
+    "k",
+    "t"
+   ],
+   [
+    "digram",
+    "ei",
+    "k",
+    "h"
+   ],
+   [
+    "bokstav",
+    "k",
+    "oz",
+    "dz"
+   ],
+   [
+    "bokstav",
+    "e",
+    "on",
+    "dg"
+   ],
+   [
+    "digram",
+    "si",
+    "n",
+    "l"
+   ],
+   [
+    "bokstav",
+    "i",
+    "sz",
+    "da"
+   ]
+  ]
+ },
+ {
+  "crib": "akakitshxenkeli",
+  "start": 141,
+  "end": 155,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "a",
+    "ei",
+    "oz"
+   ],
+   [
+    "bokstav",
+    "k",
+    "dn",
+    "sz"
+   ],
+   [
+    "digram",
+    "oz",
+    "a",
+    "i"
+   ],
+   [
+    "digram",
+    "ei",
+    "a",
+    "s"
+   ],
+   [
+    "bokstav",
+    "k",
+    "sz",
+    "dg"
+   ]
+  ]
+ },
+ {
+  "crib": "tskhenkeli",
+  "start": 142,
+  "end": 151,
+  "ok": false,
+  "bad": [
+   [
+    "digram",
+    "oz",
+    "s",
+    "h"
+   ],
+   [
+    "bokstav",
+    "k",
+    "sz",
+    "sn"
+   ],
+   [
+    "bokstav",
+    "e",
+    "ez",
+    "on"
+   ]
+  ]
+ },
+ {
+  "crib": "tskhenkeli",
+  "start": 143,
+  "end": 152,
+  "ok": false,
+  "bad": [
+   [
+    "digram",
+    "oz",
+    "t",
+    "k"
+   ],
+   [
+    "bokstav",
+    "k",
+    "oz",
+    "on"
+   ],
+   [
+    "bokstav",
+    "e",
+    "ei",
+    "si"
+   ]
+  ]
+ },
+ {
+  "crib": "tskhenkeli",
+  "start": 144,
+  "end": 153,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "k",
+    "ez",
+    "si"
+   ],
+   [
+    "bokstav",
+    "e",
+    "sn",
+    "dz"
+   ],
+   [
+    "digram",
+    "si",
+    "k",
+    "i"
+   ]
+  ]
+ },
+ {
+  "crib": "tskhenkeli",
+  "start": 145,
+  "end": 154,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "k",
+    "ei",
+    "dz"
+   ],
+   [
+    "bokstav",
+    "e",
+    "on",
+    "dg"
+   ],
+   [
+    "digram",
+    "si",
+    "n",
+    "l"
+   ]
+  ]
+ },
+ {
+  "crib": "tskhenkeli",
+  "start": 146,
+  "end": 155,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "k",
+    "sn",
+    "dg"
+   ]
+  ]
+ },
+ {
+  "crib": "akakitskhenkeli",
+  "start": 137,
+  "end": 151,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "a",
+    "sg",
+    "oa"
+   ],
+   [
+    "digram",
+    "sg",
+    "a",
+    "k"
+   ],
+   [
+    "bokstav",
+    "k",
+    "en",
+    "sg"
+   ],
+   [
+    "bokstav",
+    "k",
+    "sg",
+    "sz"
+   ],
+   [
+    "digram",
+    "oz",
+    "s",
+    "h"
+   ],
+   [
+    "digram",
+    "ei",
+    "i",
+    "n"
+   ],
+   [
+    "bokstav",
+    "k",
+    "sz",
+    "sn"
+   ],
+   [
+    "bokstav",
+    "e",
+    "ez",
+    "on"
+   ],
+   [
+    "bokstav",
+    "i",
+    "ei",
+    "dz"
+   ]
+  ]
+ },
+ {
+  "crib": "akakitskhenkeli",
+  "start": 138,
+  "end": 152,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "a",
+    "en",
+    "sg"
+   ],
+   [
+    "bokstav",
+    "k",
+    "oa",
+    "ei"
+   ],
+   [
+    "digram",
+    "oz",
+    "t",
+    "k"
+   ],
+   [
+    "bokstav",
+    "k",
+    "ei",
+    "oz"
+   ],
+   [
+    "digram",
+    "ei",
+    "k",
+    "e"
+   ],
+   [
+    "bokstav",
+    "k",
+    "oz",
+    "on"
+   ],
+   [
+    "bokstav",
+    "e",
+    "ei",
+    "si"
+   ],
+   [
+    "bokstav",
+    "i",
+    "dn",
+    "dg"
+   ]
+  ]
+ },
+ {
+  "crib": "akakitskhenkeli",
+  "start": 139,
+  "end": 153,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "a",
+    "oa",
+    "ei"
+   ],
+   [
+    "bokstav",
+    "k",
+    "sg",
+    "dn"
+   ],
+   [
+    "digram",
+    "oz",
+    "i",
+    "s"
+   ],
+   [
+    "bokstav",
+    "k",
+    "dn",
+    "ez"
+   ],
+   [
+    "digram",
+    "ei",
+    "a",
+    "h"
+   ],
+   [
+    "bokstav",
+    "k",
+    "ez",
+    "si"
+   ],
+   [
+    "bokstav",
+    "e",
+    "sn",
+    "dz"
+   ],
+   [
+    "digram",
+    "si",
+    "k",
+    "i"
+   ],
+   [
+    "bokstav",
+    "i",
+    "oz",
+    "si"
+   ]
+  ]
+ },
+ {
+  "crib": "akakitskhenkeli",
+  "start": 140,
+  "end": 154,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "a",
+    "sg",
+    "dn"
+   ],
+   [
+    "bokstav",
+    "k",
+    "ei",
+    "oz"
+   ],
+   [
+    "digram",
+    "oz",
+    "k",
+    "t"
+   ],
+   [
+    "bokstav",
+    "k",
+    "oz",
+    "ei"
+   ],
+   [
+    "bokstav",
+    "k",
+    "ei",
+    "dz"
+   ],
+   [
+    "bokstav",
+    "e",
+    "on",
+    "dg"
+   ],
+   [
+    "digram",
+    "si",
+    "n",
+    "l"
+   ],
+   [
+    "bokstav",
+    "i",
+    "sz",
+    "da"
+   ]
+  ]
+ },
+ {
+  "crib": "akakitskhenkeli",
+  "start": 141,
+  "end": 155,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "a",
+    "ei",
+    "oz"
+   ],
+   [
+    "bokstav",
+    "k",
+    "dn",
+    "sz"
+   ],
+   [
+    "digram",
+    "oz",
+    "a",
+    "i"
+   ],
+   [
+    "digram",
+    "ei",
+    "a",
+    "s"
+   ],
+   [
+    "bokstav",
+    "k",
+    "sz",
+    "sn"
+   ],
+   [
+    "bokstav",
+    "k",
+    "sn",
+    "dg"
+   ]
+  ]
+ },
+ {
+  "crib": "tsqenkeli",
+  "start": 143,
+  "end": 151,
+  "ok": false,
+  "bad": [
+   [
+    "digram",
+    "oz",
+    "t",
+    "q"
+   ],
+   [
+    "bokstav",
+    "e",
+    "ez",
+    "on"
+   ]
+  ]
+ },
+ {
+  "crib": "tsqenkeli",
+  "start": 144,
+  "end": 152,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "e",
+    "ei",
+    "si"
+   ]
+  ]
+ },
+ {
+  "crib": "tsqenkeli",
+  "start": 145,
+  "end": 153,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "e",
+    "sn",
+    "dz"
+   ],
+   [
+    "digram",
+    "si",
+    "k",
+    "i"
+   ]
+  ]
+ },
+ {
+  "crib": "tsqenkeli",
+  "start": 146,
+  "end": 154,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "e",
+    "on",
+    "dg"
+   ],
+   [
+    "digram",
+    "si",
+    "n",
+    "l"
+   ]
+  ]
+ },
+ {
+  "crib": "tsqenkeli",
+  "start": 147,
+  "end": 155,
+  "ok": true,
+  "diff": {},
+  "clash": {},
+  "ndiff": 0
+ },
+ {
+  "crib": "akakitsqenkeli",
+  "start": 138,
+  "end": 151,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "a",
+    "en",
+    "sg"
+   ],
+   [
+    "bokstav",
+    "k",
+    "oa",
+    "ei"
+   ],
+   [
+    "digram",
+    "oz",
+    "t",
+    "q"
+   ],
+   [
+    "digram",
+    "ei",
+    "k",
+    "n"
+   ],
+   [
+    "bokstav",
+    "k",
+    "ei",
+    "sn"
+   ],
+   [
+    "bokstav",
+    "e",
+    "ez",
+    "on"
+   ],
+   [
+    "bokstav",
+    "i",
+    "dn",
+    "dz"
+   ]
+  ]
+ },
+ {
+  "crib": "akakitsqenkeli",
+  "start": 139,
+  "end": 152,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "a",
+    "oa",
+    "ei"
+   ],
+   [
+    "bokstav",
+    "k",
+    "sg",
+    "dn"
+   ],
+   [
+    "digram",
+    "oz",
+    "i",
+    "s"
+   ],
+   [
+    "digram",
+    "ei",
+    "a",
+    "e"
+   ],
+   [
+    "bokstav",
+    "k",
+    "dn",
+    "on"
+   ],
+   [
+    "bokstav",
+    "e",
+    "ei",
+    "si"
+   ],
+   [
+    "bokstav",
+    "i",
+    "oz",
+    "dg"
+   ]
+  ]
+ },
+ {
+  "crib": "akakitsqenkeli",
+  "start": 140,
+  "end": 153,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "a",
+    "sg",
+    "dn"
+   ],
+   [
+    "bokstav",
+    "k",
+    "ei",
+    "oz"
+   ],
+   [
+    "digram",
+    "oz",
+    "k",
+    "t"
+   ],
+   [
+    "digram",
+    "ei",
+    "k",
+    "q"
+   ],
+   [
+    "bokstav",
+    "k",
+    "oz",
+    "si"
+   ],
+   [
+    "bokstav",
+    "e",
+    "sn",
+    "dz"
+   ],
+   [
+    "digram",
+    "si",
+    "k",
+    "i"
+   ],
+   [
+    "bokstav",
+    "i",
+    "sz",
+    "si"
+   ]
+  ]
+ },
+ {
+  "crib": "akakitsqenkeli",
+  "start": 141,
+  "end": 154,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "a",
+    "ei",
+    "oz"
+   ],
+   [
+    "bokstav",
+    "k",
+    "dn",
+    "sz"
+   ],
+   [
+    "digram",
+    "oz",
+    "a",
+    "i"
+   ],
+   [
+    "digram",
+    "ei",
+    "a",
+    "s"
+   ],
+   [
+    "bokstav",
+    "k",
+    "sz",
+    "dz"
+   ],
+   [
+    "bokstav",
+    "e",
+    "on",
+    "dg"
+   ],
+   [
+    "digram",
+    "si",
+    "n",
+    "l"
+   ],
+   [
+    "bokstav",
+    "i",
+    "oz",
+    "da"
+   ]
+  ]
+ },
+ {
+  "crib": "akakitsqenkeli",
+  "start": 142,
+  "end": 155,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "a",
+    "dn",
+    "sz"
+   ],
+   [
+    "bokstav",
+    "k",
+    "oz",
+    "dg"
+   ],
+   [
+    "digram",
+    "oz",
+    "k",
+    "i"
+   ],
+   [
+    "bokstav",
+    "i",
+    "ez",
+    "oz"
+   ]
+  ]
+ },
+ {
+  "crib": "tsxenkeli",
+  "start": 143,
+  "end": 151,
+  "ok": false,
+  "bad": [
+   [
+    "digram",
+    "oz",
+    "t",
+    "x"
+   ],
+   [
+    "bokstav",
+    "e",
+    "ez",
+    "on"
+   ]
+  ]
+ },
+ {
+  "crib": "tsxenkeli",
+  "start": 144,
+  "end": 152,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "e",
+    "ei",
+    "si"
+   ]
+  ]
+ },
+ {
+  "crib": "tsxenkeli",
+  "start": 145,
+  "end": 153,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "e",
+    "sn",
+    "dz"
+   ],
+   [
+    "digram",
+    "si",
+    "k",
+    "i"
+   ]
+  ]
+ },
+ {
+  "crib": "tsxenkeli",
+  "start": 146,
+  "end": 154,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "e",
+    "on",
+    "dg"
+   ],
+   [
+    "digram",
+    "si",
+    "n",
+    "l"
+   ]
+  ]
+ },
+ {
+  "crib": "tsxenkeli",
+  "start": 147,
+  "end": 155,
+  "ok": true,
+  "diff": {
+   "on": [
+    "q",
+    "x"
+   ]
+  },
+  "clash": {},
+  "ndiff": 1
+ },
+ {
+  "crib": "akakitsxenkeli",
+  "start": 138,
+  "end": 151,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "a",
+    "en",
+    "sg"
+   ],
+   [
+    "bokstav",
+    "k",
+    "oa",
+    "ei"
+   ],
+   [
+    "digram",
+    "oz",
+    "t",
+    "x"
+   ],
+   [
+    "digram",
+    "ei",
+    "k",
+    "n"
+   ],
+   [
+    "bokstav",
+    "k",
+    "ei",
+    "sn"
+   ],
+   [
+    "bokstav",
+    "e",
+    "ez",
+    "on"
+   ],
+   [
+    "bokstav",
+    "i",
+    "dn",
+    "dz"
+   ]
+  ]
+ },
+ {
+  "crib": "akakitsxenkeli",
+  "start": 139,
+  "end": 152,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "a",
+    "oa",
+    "ei"
+   ],
+   [
+    "bokstav",
+    "k",
+    "sg",
+    "dn"
+   ],
+   [
+    "digram",
+    "oz",
+    "i",
+    "s"
+   ],
+   [
+    "digram",
+    "ei",
+    "a",
+    "e"
+   ],
+   [
+    "bokstav",
+    "k",
+    "dn",
+    "on"
+   ],
+   [
+    "bokstav",
+    "e",
+    "ei",
+    "si"
+   ],
+   [
+    "bokstav",
+    "i",
+    "oz",
+    "dg"
+   ]
+  ]
+ },
+ {
+  "crib": "akakitsxenkeli",
+  "start": 140,
+  "end": 153,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "a",
+    "sg",
+    "dn"
+   ],
+   [
+    "bokstav",
+    "k",
+    "ei",
+    "oz"
+   ],
+   [
+    "digram",
+    "oz",
+    "k",
+    "t"
+   ],
+   [
+    "digram",
+    "ei",
+    "k",
+    "x"
+   ],
+   [
+    "bokstav",
+    "k",
+    "oz",
+    "si"
+   ],
+   [
+    "bokstav",
+    "e",
+    "sn",
+    "dz"
+   ],
+   [
+    "digram",
+    "si",
+    "k",
+    "i"
+   ],
+   [
+    "bokstav",
+    "i",
+    "sz",
+    "si"
+   ]
+  ]
+ },
+ {
+  "crib": "akakitsxenkeli",
+  "start": 141,
+  "end": 154,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "a",
+    "ei",
+    "oz"
+   ],
+   [
+    "bokstav",
+    "k",
+    "dn",
+    "sz"
+   ],
+   [
+    "digram",
+    "oz",
+    "a",
+    "i"
+   ],
+   [
+    "digram",
+    "ei",
+    "a",
+    "s"
+   ],
+   [
+    "bokstav",
+    "k",
+    "sz",
+    "dz"
+   ],
+   [
+    "bokstav",
+    "e",
+    "on",
+    "dg"
+   ],
+   [
+    "digram",
+    "si",
+    "n",
+    "l"
+   ],
+   [
+    "bokstav",
+    "i",
+    "oz",
+    "da"
+   ]
+  ]
+ },
+ {
+  "crib": "akakitsxenkeli",
+  "start": 142,
+  "end": 155,
+  "ok": false,
+  "bad": [
+   [
+    "bokstav",
+    "a",
+    "dn",
+    "sz"
+   ],
+   [
+    "bokstav",
+    "k",
+    "oz",
+    "dg"
+   ],
+   [
+    "digram",
+    "oz",
+    "k",
+    "i"
+   ],
+   [
+    "bokstav",
+    "i",
+    "ez",
+    "oz"
+   ]
+  ]
+ }
+]

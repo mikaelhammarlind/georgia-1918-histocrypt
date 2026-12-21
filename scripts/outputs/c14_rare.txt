@@ -1,0 +1,32 @@
+utan lasning: -4.5488 berlinitvrahetiivnimiaravimtanaravitarikelsqekrulobaardadvatqsertilitkveniaravisitqrasertilisnobebitavtavimdrozedhogvesitsertiliakmakhekargathidimtsqenkeli
+tsqenkeli (nuvarande nyckel): poang -4.549 tackning 0.200
+    berlinitvrahetiivnimiaravimtanaravitarikelsqekrulobaardadvatqsertilitkveniaravisitqrasertilisnobebitavtavimdrozedhogvesitsertiliakmakhekargathidimtsqenkeli
+    da=l dg=k di=o dn=h dz=n ei=t en=r ez=m oa=g on=q oz=i sa=b sg=a si=e sn=s sz=d tg=u ti=z tn=v
+cqenkeli: poang -4.963 tackning 0.316
+    berlinitvrametiivnisiaravistanaravitarikelcqekrulobaardadvatqcertilitkveniaravicitqracertilicnobebitavtavisdrozedmogvecitcertiliaksakmekargatmidistcqenkeli
+    da=l dg=k di=o dn=m dz=n ei=t en=r ez=s oa=g on=q oz=i sa=b sg=a si=e sn=c sz=d tg=u ti=z tn=v
+tsxenkeli: poang -4.772 tackning 0.200
+    berlinitvrahetiivnimiaravimtanaravitarikelsxekrulobaardadvatxsertilitkveniaravisitxrasertilisnobebitavtavimdrozedhogvesitsertiliakmakhekargathidimtsxenkeli
+    da=l dg=k di=o dn=h dz=n ei=t en=r ez=m oa=g on=x oz=i sa=b sg=a si=e sn=s sz=d tg=u ti=z tn=v
+cxenkeli: poang -5.028 tackning 0.316
+    berlinitvrametiivnisiaravistanaravitarikelcxekrulobaardadvatxcertilitkveniaravicitxracertilicnobebitavtavisdrozedmogvecitcertiliaksakmekargatmidistcxenkeli
+    da=l dg=k di=o dn=m dz=n ei=t en=r ez=s oa=g on=x oz=i sa=b sg=a si=e sn=c sz=d tg=u ti=z tn=v
+tshenkeli: poang -4.575 tackning 0.200
+    berlinitvrametiivniuiaraviutanaravitarikelshekrplobaardadvathsertilitkveniaravisithrasertilisnobebitavtaviudrozedmogvesitsertiliakuakmekargatmidiutshenkeli
+    da=l dg=k di=o dn=m dz=n ei=t en=r ez=u oa=g on=h oz=i sa=b sg=a si=e sn=s sz=d tg=p ti=z tn=v
+ez nu m positioner [20, 27, 107, 131, 146]
+   efter poang: s -4.471/0.323 t -4.536/0.232 m -4.549/0.200 a -4.550/0.226 n -4.563/0.271
+   efter tackning: s -4.471/0.323 n -4.563/0.271 t -4.536/0.232 a -4.550/0.226 b -4.785/0.200
+dn nu h positioner [12, 114, 134, 142]
+   efter poang: m -4.420/0.200 r -4.459/0.200 s -4.485/0.232 l -4.489/0.200 v -4.490/0.200
+   efter tackning: g -4.586/0.232 s -4.485/0.232 a -4.516/0.200 b -4.554/0.200 c -4.753/0.200
+on nu q positioner [44, 61, 83, 149]
+   efter poang: a -4.413/0.200 i -4.436/0.232 s -4.462/0.219 v -4.471/0.200 t -4.485/0.200
+   efter tackning: i -4.436/0.232 s -4.462/0.219 a -4.413/0.200 b -4.596/0.200 c -4.726/0.200
+dg nu k positioner [40, 46, 70, 130, 133, 136, 152]
+   efter poang: s -4.487/0.168 k -4.549/0.200 t -4.623/0.129 g -4.629/0.129 a -4.633/0.129
+   efter tackning: k -4.549/0.200 s -4.487/0.168 v -4.688/0.161 a -4.633/0.129 b -4.748/0.129
+kombinationer ez/dn/on/dg (injektiva):
+  -4.549 tack 0.200 mhqk berlinitvrahetiivnimiaravimtanaravitarikelsqekrulobaardadvatqsertilitkveniaravisitqrasertilisnobebitavtavimdrozedhogvesitsertiliakmakhekargathidimtsqenkeli
+sorterat efter tackning:
+  -4.549 tack 0.200 mhqk berlinitvrahetiivnimiaravimtanaravitarikelsqekrulobaardadvatqsertilitkveniaravisitqrasertilisnobebitavtavimdrozedhogvesitsertiliakmakhekargathidimtsqenkeli

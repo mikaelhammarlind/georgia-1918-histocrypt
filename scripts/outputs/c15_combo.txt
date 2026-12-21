@@ -1,0 +1,59 @@
+utan lasning: -4.5488 berlinitvrahetiivnimiaravimtanaravitarikelsqekrulobaardadvatqsertilitkveniaravisitqrasertilisnobebitavtavimdrozedhogvesitsertiliakmakhekargathidimtsqenkeli
+tsqenkeli (nuvarande nyckel): poang -4.549 tackning 0.200
+    berlinitvrahetiivnimiaravimtanaravitarikelsqekrulobaardadvatqsertilitkveniaravisitqrasertilisnobebitavtavimdrozedhogvesitsertiliakmakhekargathidimtsqenkeli
+    da=l dg=k di=o dn=h dz=n ei=t en=r ez=m oa=g on=q oz=i sa=b sg=a si=e sn=s sz=d tg=u ti=z tn=v
+cqenkeli: poang -4.963 tackning 0.316
+    berlinitvrametiivnisiaravistanaravitarikelcqekrulobaardadvatqcertilitkveniaravicitqracertilicnobebitavtavisdrozedmogvecitcertiliaksakmekargatmidistcqenkeli
+    da=l dg=k di=o dn=m dz=n ei=t en=r ez=s oa=g on=q oz=i sa=b sg=a si=e sn=c sz=d tg=u ti=z tn=v
+tsxenkeli: poang -4.772 tackning 0.200
+    berlinitvrahetiivnimiaravimtanaravitarikelsxekrulobaardadvatxsertilitkveniaravisitxrasertilisnobebitavtavimdrozedhogvesitsertiliakmakhekargathidimtsxenkeli
+    da=l dg=k di=o dn=h dz=n ei=t en=r ez=m oa=g on=x oz=i sa=b sg=a si=e sn=s sz=d tg=u ti=z tn=v
+cxenkeli: poang -5.028 tackning 0.316
+    berlinitvrametiivnisiaravistanaravitarikelcxekrulobaardadvatxcertilitkveniaravicitxracertilicnobebitavtavisdrozedmogvecitcertiliaksakmekargatmidistcxenkeli
+    da=l dg=k di=o dn=m dz=n ei=t en=r ez=s oa=g on=x oz=i sa=b sg=a si=e sn=c sz=d tg=u ti=z tn=v
+tshenkeli: poang -4.575 tackning 0.200
+    berlinitvrametiivniuiaraviutanaravitarikelshekrplobaardadvathsertilitkveniaravisithrasertilisnobebitavtaviudrozedmogvesitsertiliakuakmekargatmidiutshenkeli
+    da=l dg=k di=o dn=m dz=n ei=t en=r ez=u oa=g on=h oz=i sa=b sg=a si=e sn=s sz=d tg=p ti=z tn=v
+antal kombinationer 630
+efter poang:
+  -4.164 tack 0.290 smas homofonoverskott 3 3
+  -4.192 tack 0.258 sras homofonoverskott 4 4
+  -4.198 tack 0.323 smis homofonoverskott 3 3
+  -4.202 tack 0.355 smak homofonoverskott 2 2
+  -4.210 tack 0.252 smat homofonoverskott 3 3
+  -4.217 tack 0.252 ssat homofonoverskott 4 4
+  -4.220 tack 0.290 smts homofonoverskott 3 3
+  -4.224 tack 0.290 smvs homofonoverskott 3 3
+  -4.226 tack 0.290 sris homofonoverskott 4 4
+  -4.228 tack 0.387 smik homofonoverskott 2 2
+      berlinitvrametiivnisiaravistanaravitariselsaesrulobaardadvatasertilitsveniaravisitarasertilisnobebitavtavisdrozedmogvesitsertiliassasmesargatmidistsaenseli
+      berlinitvraretiivnisiaravistanaravitariselsaesrulobaardadvatasertilitsveniaravisitarasertilisnobebitavtavisdrozedrogvesitsertiliassasresargatridistsaenseli
+      berlinitvrametiivnisiaravistanaravitariselsiesrulobaardadvatisertilitsveniaravisitirasertilisnobebitavtavisdrozedmogvesitsertiliassasmesargatmidistsienseli
+      berlinitvrametiivnisiaravistanaravitarikelsaekrulobaardadvatasertilitkveniaravisitarasertilisnobebitavtavisdrozedmogvesitsertiliaksakmekargatmidistsaenkeli
+      berlinitvrametiivnisiaravistanaravitaritelsaetrulobaardadvatasertilittveniaravisitarasertilisnobebitavtavisdrozedmogvesitsertiliatsatmetargatmidistsaenteli
+      berlinitvrasetiivnisiaravistanaravitaritelsaetrulobaardadvatasertilittveniaravisitarasertilisnobebitavtavisdrozedsogvesitsertiliatsatsetargatsidistsaenteli
+      berlinitvrametiivnisiaravistanaravitariselstesrulobaardadvattsertilitsveniaravisittrasertilisnobebitavtavisdrozedmogvesitsertiliassasmesargatmidiststenseli
+      berlinitvrametiivnisiaravistanaravitariselsvesrulobaardadvatvsertilitsveniaravisitvrasertilisnobebitavtavisdrozedmogvesitsertiliassasmesargatmidistsvenseli
+      berlinitvraretiivnisiaravistanaravitariselsiesrulobaardadvatisertilitsveniaravisitirasertilisnobebitavtavisdrozedrogvesitsertiliassasresargatridistsienseli
+      berlinitvrametiivnisiaravistanaravitarikelsiekrulobaardadvatisertilitkveniaravisitirasertilisnobebitavtavisdrozedmogvesitsertiliaksakmekargatmidistsienkeli
+efter tackning:
+  -4.228 tack 0.387 smik homofonoverskott 2
+      berlinitvrametiivnisiaravistanaravitarikelsiekrulobaardadvatisertilitkveniaravisitirasertilisnobebitavtavisdrozedmogvesitsertiliaksakmekargatmidistsienkeli
+  -4.253 tack 0.374 smsk homofonoverskott 2
+      berlinitvrametiivnisiaravistanaravitarikelssekrulobaardadvatssertilitkveniaravisitsrasertilisnobebitavtavisdrozedmogvesitsertiliaksakmekargatmidistssenkeli
+  -4.202 tack 0.355 smak homofonoverskott 2
+      berlinitvrametiivnisiaravistanaravitarikelsaekrulobaardadvatasertilitkveniaravisitarasertilisnobebitavtavisdrozedmogvesitsertiliaksakmekargatmidistsaenkeli
+  -4.264 tack 0.355 smvk homofonoverskott 2
+      berlinitvrametiivnisiaravistanaravitarikelsvekrulobaardadvatvsertilitkveniaravisitvrasertilisnobebitavtavisdrozedmogvesitsertiliaksakmekargatmidistsvenkeli
+  -4.273 tack 0.355 smtk homofonoverskott 2
+      berlinitvrametiivnisiaravistanaravitarikelstekrulobaardadvattsertilitkveniaravisittrasertilisnobebitavtavisdrozedmogvesitsertiliaksakmekargatmidiststenkeli
+  -4.305 tack 0.355 ssik homofonoverskott 3
+      berlinitvrasetiivnisiaravistanaravitarikelsiekrulobaardadvatisertilitkveniaravisitirasertilisnobebitavtavisdrozedsogvesitsertiliaksaksekargatsidistsienkeli
+  -4.339 tack 0.355 smqk homofonoverskott 1
+      berlinitvrametiivnisiaravistanaravitarikelsqekrulobaardadvatqsertilitkveniaravisitqrasertilisnobebitavtavisdrozedmogvesitsertiliaksakmekargatmidistsqenkeli
+  -4.360 tack 0.355 shik homofonoverskott 2
+      berlinitvrahetiivnisiaravistanaravitarikelsiekrulobaardadvatisertilitkveniaravisitirasertilisnobebitavtavisdrozedhogvesitsertiliaksakhekargathidistsienkeli
+  -4.403 tack 0.355 sgik homofonoverskott 3
+      berlinitvragetiivnisiaravistanaravitarikelsiekrulobaardadvatisertilitkveniaravisitirasertilisnobebitavtavisdrozedgogvesitsertiliaksakgekargatgidistsienkeli
+  -4.330 tack 0.342 sssk homofonoverskott 3
+      berlinitvrasetiivnisiaravistanaravitarikelssekrulobaardadvatssertilitkveniaravisitsrasertilisnobebitavtavisdrozedsogvesitsertiliaksaksekargatsidistssenkeli

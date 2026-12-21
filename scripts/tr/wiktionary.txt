@@ -1,0 +1,38 @@
+ბერლინი | ['# {{place|ka|caplc|c/Germany|t1=Berlin}}', '# {{place|ka|state|c/Germany|containing the capital city|t1=Berlin}}']
+თვრამეტი | ['# {{cln|ka|cardinal numbers}} [[eighteen]] (18)']
+ივნისი | ['# [[June]]']
+არავის | 'parse'
+თან | ['# [[with]], [[alongside]] (mostly the listener)']
+არავისთან | 'parse'
+არავითარი | ['# [[no]] [[kind]] of, [[not]] [[any]] [[kind]] of, no ... [[whatsoever]]']
+თქვენი | ['# {{lb|ka|formal|or plural}} [[your]], [[yours]]']
+არავისი | 'parse'
+სიტყვა | ['# [[word]]', '# [[talk]], [[conversation]]', '# what is to be said', '# [[speech]]']
+წერილი | ['# [[letter]] {{gloss|message}}']
+ცნობები | 'parse'
+ცნობებით | 'parse'
+თავის | ['# {{inflection of|ka|თავი||gen|s}}', '# {{inflection of|ka|თავისი||dat|s}}']
+დროზე | ['# [[on time]]', '# [[now]]']
+საქმე | ['# [[affair]]', '# [[business]]', '# [[matter]], [[case]]']
+კარგად | ['# [[well]]', '# [[bye]]']
+კარგათ | 'parse'
+მიდის | ['# {{lb|ka|intransitive|with preverb {{l|ka|მი-}}}} to [[go]]', '# {{lb|ka|intransitive|with preverb {{l|ka|წა-}}}} to [[leave]] for; to [[go]]']
+ჩხენკელი | 'parse'
+შერთილი | 'parse'
+ჩერთილი | 'parse'
+ხელშეკრულება | ['# [[contract]], [[covenant]], [[treaty]]']
+ხელშეკრულობა | 'parse'
+ჰოგვესი | 'parse'
+მოგვესმა | 'parse'
+არდადვა | 'parse'
+ითხრა | 'parse'
+თხრა | ['# [[digging]], [[excavation]], [[hollowing out]]', '# {{verbal noun of|ka|თხრის|t=to dig, to excavate}}', '# {{verbal noun of|ka|ითხრის|t=to dig for oneself}}', '# {{verbal noun of|ka|უთხრის|t=to dig for someone}}', '# {{verbal noun of|ka|ითხრება|t=to be dug, to be excavated}}', '# {{verbal noun of|ka|ეთხრება|t=to be dug for someone}}']
+ერთობა | ['# [[unity]], [[oneness]]', '# {{lb|ka|archaic}} [[similarity]]', '# {{lb|ka|archaic}} [[relation]], [[connectedness]]']
+შეერთებული | ['# {{past participle of|ka|შეერთდება}}']
+მიიღეს | 'parse'
+მიღებული | ['# [[received]], [[got]]', '# {{lb|ka|figurative}} [[approved]]']
+აქ | ['# [[here]]', '# {{lb|ka|colloquial|informal}} {{nonstandard form of|ka|აქვს}}', '# {{lb|ka|colloquial|informal}} {{nonstandard form of|ka|აქვთ}}']
+სნობ | 'parse'
+ცნობა | ['# [[information]], [[notice]], [[news]]', '# [[certificate]], official [[statement]], [[reference]] {{q|documentary proof}}', '# [[consciousness]], [[awareness]], [[wits]] {{q|archaic or literary}}', '# {{verbal noun of|ka|ცნობს|t=to recognize, acknowledge, identify}}', '# {{verbal noun of|ka|იცნობს|t=to know, be acquainted with}}', '# {{verbal noun of|ka|ეცნობა|t=to get acquainted with, familiarize oneself with}}']
+მოგვესი | 'parse'
+დადვა | 'parse'

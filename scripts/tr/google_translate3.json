@@ -1,0 +1,82 @@
+[
+ {
+  "name": "kargat std k=კ",
+  "geo": "კარგათ",
+  "en": "good"
+ },
+ {
+  "name": "40-52 kelsqekruloba std k=კ",
+  "geo": "კელსყეკრულობა",
+  "en": "spine"
+ },
+ {
+  "name": "40-52 kelsqekruloba alt k=კ",
+  "geo": "კელშხეკრულობა",
+  "en": "squeamishness"
+ },
+ {
+  "name": "147-155 tsqenkeli std k=კ",
+  "geo": "ცყენკელი",
+  "en": "sad"
+ },
+ {
+  "name": "147-155 tsqenkeli alt k=კ",
+  "geo": "ჩხენკელი",
+  "en": "Chkhenkeli"
+ },
+ {
+  "name": "129-135 aksakme std k=კ",
+  "geo": "აკსაკმე",
+  "en": "Aksakme"
+ },
+ {
+  "name": "129-135 aksakme alt k=კ",
+  "geo": "აკშაკმე",
+  "en": "Akshakme"
+ },
+ {
+  "name": "C 122-155 std k=კ",
+  "geo": "სერთილიაკსაკმეკარგათმიდისცყენკელი",
+  "en": "Sertilyaksakmekargathmidiskankeli"
+ },
+ {
+  "name": "C 122-155 alt k=კ",
+  "geo": "შერთილიაკშაკმეკარგათმიდიშჩხენკელი",
+  "en": "Shertiliakshakmekargathmidishchkhenkeli"
+ },
+ {
+  "name": "C hel text std k=კ",
+  "geo": "ბერლინითვრამეთიივნისიარავისთანარავითარიკელსყეკრულობაარდადვათყსერთილითკვენიარავისითყრასერთილისნობებითავთავისდროზედმოგვესიცერთილიაკსაკმეკარგათმიდისცყენკელი",
+  "en": "Berlin on the 4th of June"
+ },
+ {
+  "name": "C hel text alt k=კ",
+  "geo": "ბერლინითვრამეთიივნიშიარავიშთანარავითარიკელშხეკრულობაარდადვათხშერთილითკვენიარავიშითხრაშერთილიშნობებითავთავიშდროზედმოგვეშიჩერთილიაკშაკმეკარგათმიდიშჩხენკელი",
+  "en": "Berlin with us in June, with no history, with no history, with no worries, with no fear, with our connections, with each other, with each other"
+ },
+ {
+  "name": "A hel text std k=კ",
+  "geo": "ბერლინითვრაჰეთიივნიმიარავიმთანარავითარიკელსყეკრულობაარდადვათყსერთილითკვენიარავისითყრასერთილისნობებითავთავიმდროზედჰოგვესიცერთილიაკმახეკარგათჰიდიმცყენკელი",
+  "en": "In Berlin, in the summer, everyone is sad."
+ },
+ {
+  "name": "A hel text alt k=კ",
+  "geo": "ბერლინითვრახეთიივნიმიარავიმთანარავითარიკელშხეკრულობაარდადვათხშერთილითკვენიარავიშითხრაშერთილიშნობებითავთავიმდროზედხოგვეშიჩერთილიაკმახეკარგათხიდიმჩხენკელი",
+  "en": "Berlin, Tvrakheti, June, all of us, all of us, all of us, all of us, all of us, all of us, all of us, all of us, all of us, all of us, all of us, all of us, all of us, all of us, all of us, all of us, all of us, all of us."
+ },
+ {
+  "name": "69-74 tkveni std k=კ",
+  "geo": "თკვენი",
+  "en": "you"
+ },
+ {
+  "name": "tkveni თქვენი",
+  "geo": "თქვენი",
+  "en": "yours"
+ },
+ {
+  "name": "sakme საქმე",
+  "geo": "საქმე",
+  "en": "case"
+ }
+]

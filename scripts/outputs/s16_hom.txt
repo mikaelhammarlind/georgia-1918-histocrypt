@@ -1,0 +1,12 @@
+lambda 0.0 poang(inkl straff) -3.6846 homofon-overskott 14
+   dasdaratssasataasrasaasasastarasasatasatadsaatsadadaastatsatasastadattsaraasasasatasasastadasradadatastasastsadatsatsasatsastadaatsatsatastatsatastsaartada
+   da=d dg=t di=a dn=s dz=r ei=t en=s ez=s oa=t on=a oz=a sa=d sg=a si=a sn=s sz=t tg=a ti=d tn=s
+lambda 0.01 poang(inkl straff) -3.8175 homofon-overskott 12
+   dasdaratssasataasrasaasasastarasasatasatadsaatsodadaastatsatasastadattsaraasasasatasasastadasradadatastasastsamatsatsasatsastadaatsatsatastatsatastsaartada
+   da=d dg=t di=a dn=s dz=r ei=t en=s ez=s oa=t on=a oz=a sa=d sg=a si=a sn=s sz=t tg=o ti=m tn=s
+lambda 0.02 poang(inkl straff) -3.9283 homofon-overskott 11
+   dasdaratssasataasrasaasasastarasasatasatadsiatsodadaastatsatisastadattsaraasasasatisasastadasradadatastasastsamatsatsasatsastadaatsatsatastatsatastsiartada
+   da=d dg=t di=a dn=s dz=r ei=t en=s ez=s oa=t on=i oz=a sa=d sg=a si=a sn=s sz=t tg=o ti=m tn=s
+lambda 0.04 poang(inkl straff) -4.1055 homofon-overskott 8
+   basdaratssasataasrasaasasastarasasatasatadsiatsodebaastatsatisastadattsaraasasasatisasastadasrebabatastasastsevatsemsasatsastadaatsatsatasmatsatastsiartada
+   da=d dg=t di=e dn=s dz=r ei=t en=s ez=s oa=m on=i oz=a sa=b sg=a si=a sn=s sz=t tg=o ti=v tn=s

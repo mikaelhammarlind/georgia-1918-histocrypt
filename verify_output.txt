@@ -1,0 +1,24 @@
+ciphertext: 155 groups in 10 lines
+PASS 155 groups
+PASS square and mapping in key.json agree
+PASS 19 digrams map to 19 distinct Latin letters
+PASS every ciphertext group is in the key
+PASS deciphered text equals plaintext_latin.txt (ignoring spaces)
+plaintext: berlini tvrameti ivnisi aravistan aravitari kelchekruloba ar dadvath certili tkveni ara vicith ra certili cnobebi tavtavis drozed mogvecit certili ak sakme kargat midis tchenkeli
+PASS alignment has 155 rows
+PASS alignment agrees with ciphertext and key
+PASS checkerboard property holds for 155 of 155 groups
+ez positions: [(20, 'ს'), (27, 'ს'), (107, 'ს'), (131, 'ს'), (146, 'ს')]
+sn positions: [(43, 'შ'), (62, 'წ'), (80, 'ც'), (86, 'წ'), (93, 'ც'), (119, 'ც'), (122, 'წ'), (148, 'ჩ')]
+PASS ez read as ს in 5 of 5 positions
+PASS sn read as წ/ც/შ/ჩ in 8 of 8 positions
+p = 1 / C(13,5) = 1/1287 = 0.000777
+PASS C(13,5) = 1287
+on positions: [44, 61, 83, 149] letters: ['h', 'h', 'h', 'h']
+PASS on occurs at 44, 61, 83, 149 and deciphers to h
+STOP string positions: [62, 86, 122] -> ['certili', 'certili', 'certili']
+PASS STOP string at 62, 86, 122 reads certili
+position 130: dg -> k ; position 140: sg -> a
+PASS hand-inserted group 130 (dg) reads k in ak = აქ
+PASS hand-inserted group 140 (sg) reads a in kargat = კარგათ
+ALL CHECKS PASSED

@@ -1,0 +1,155 @@
+{
+ "tsqenkeli (nuvarande nyckel)": {
+  "score": -4.5488,
+  "pt": "berlinitvrahetiivnimiaravimtanaravitarikelsqekrulobaardadvatqsertilitkveniaravisitqrasertilisnobebitavtavimdrozedhogvesitsertiliakmakhekargathidimtsqenkeli",
+  "key": {
+   "da": "l",
+   "dg": "k",
+   "di": "o",
+   "dn": "h",
+   "dz": "n",
+   "ei": "t",
+   "en": "r",
+   "ez": "m",
+   "oa": "g",
+   "on": "q",
+   "oz": "i",
+   "sa": "b",
+   "sg": "a",
+   "si": "e",
+   "sn": "s",
+   "sz": "d",
+   "tg": "u",
+   "ti": "z",
+   "tn": "v"
+  },
+  "fixed": {
+   "ei": "t",
+   "sn": "s",
+   "on": "q"
+  },
+  "cover": 0.2
+ },
+ "cqenkeli": {
+  "score": -4.9625,
+  "pt": "berlinitvrametiivnisiaravistanaravitarikelcqekrulobaardadvatqcertilitkveniaravicitqracertilicnobebitavtavisdrozedmogvecitcertiliaksakmekargatmidistcqenkeli",
+  "key": {
+   "da": "l",
+   "dg": "k",
+   "di": "o",
+   "dn": "m",
+   "dz": "n",
+   "ei": "t",
+   "en": "r",
+   "ez": "s",
+   "oa": "g",
+   "on": "q",
+   "oz": "i",
+   "sa": "b",
+   "sg": "a",
+   "si": "e",
+   "sn": "c",
+   "sz": "d",
+   "tg": "u",
+   "ti": "z",
+   "tn": "v"
+  },
+  "fixed": {
+   "sn": "c",
+   "on": "q"
+  },
+  "cover": 0.3161290322580645
+ },
+ "tsxenkeli": {
+  "score": -4.7724,
+  "pt": "berlinitvrahetiivnimiaravimtanaravitarikelsxekrulobaardadvatxsertilitkveniaravisitxrasertilisnobebitavtavimdrozedhogvesitsertiliakmakhekargathidimtsxenkeli",
+  "key": {
+   "da": "l",
+   "dg": "k",
+   "di": "o",
+   "dn": "h",
+   "dz": "n",
+   "ei": "t",
+   "en": "r",
+   "ez": "m",
+   "oa": "g",
+   "on": "x",
+   "oz": "i",
+   "sa": "b",
+   "sg": "a",
+   "si": "e",
+   "sn": "s",
+   "sz": "d",
+   "tg": "u",
+   "ti": "z",
+   "tn": "v"
+  },
+  "fixed": {
+   "ei": "t",
+   "sn": "s",
+   "on": "x"
+  },
+  "cover": 0.2
+ },
+ "cxenkeli": {
+  "score": -5.0279,
+  "pt": "berlinitvrametiivnisiaravistanaravitarikelcxekrulobaardadvatxcertilitkveniaravicitxracertilicnobebitavtavisdrozedmogvecitcertiliaksakmekargatmidistcxenkeli",
+  "key": {
+   "da": "l",
+   "dg": "k",
+   "di": "o",
+   "dn": "m",
+   "dz": "n",
+   "ei": "t",
+   "en": "r",
+   "ez": "s",
+   "oa": "g",
+   "on": "x",
+   "oz": "i",
+   "sa": "b",
+   "sg": "a",
+   "si": "e",
+   "sn": "c",
+   "sz": "d",
+   "tg": "u",
+   "ti": "z",
+   "tn": "v"
+  },
+  "fixed": {
+   "sn": "c",
+   "on": "x"
+  },
+  "cover": 0.3161290322580645
+ },
+ "tshenkeli": {
+  "score": -4.5753,
+  "pt": "berlinitvrametiivniuiaraviutanaravitarikelshekrplobaardadvathsertilitkveniaravisithrasertilisnobebitavtaviudrozedmogvesitsertiliakuakmekargatmidiutshenkeli",
+  "key": {
+   "da": "l",
+   "dg": "k",
+   "di": "o",
+   "dn": "m",
+   "dz": "n",
+   "ei": "t",
+   "en": "r",
+   "ez": "u",
+   "oa": "g",
+   "on": "h",
+   "oz": "i",
+   "sa": "b",
+   "sg": "a",
+   "si": "e",
+   "sn": "s",
+   "sz": "d",
+   "tg": "p",
+   "ti": "z",
+   "tn": "v"
+  },
+  "fixed": {
+   "ei": "t",
+   "sn": "s",
+   "on": "h"
+  },
+  "cover": 0.2
+ }
+}

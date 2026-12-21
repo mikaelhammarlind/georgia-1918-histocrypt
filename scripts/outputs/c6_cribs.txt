@@ -1,0 +1,39 @@
+stavningar: ['chenkeli', 'chhenkeli', 'chkhenkeli', 'chqenkeli', 'chxenkeli', 'ckhenkeli', 'cqenkeli', 'cxenkeli', 'tchhenkeli', 'tchkhenkeli', 'tchqenkeli', 'tchxenkeli', 'tschhenkeli', 'tschkhenkeli', 'tschqenkeli', 'tschxenkeli', 'tshenkeli', 'tshhenkeli', 'tshkhenkeli', 'tshqenkeli', 'tshxenkeli', 'tskhenkeli', 'tsqenkeli', 'tsxenkeli']
+provade 240 konsistenta 12
+OK tsqenkeli pos 147 - 155 skillnader mot nyckel 0 {} krock {}
+OK cqenkeli pos 148 - 155 skillnader mot nyckel 1 {'sn': ('s', 'c')} krock {}
+OK tshenkeli pos 147 - 155 skillnader mot nyckel 1 {'on': ('q', 'h')} krock {'on': 'h'}
+OK tsxenkeli pos 147 - 155 skillnader mot nyckel 1 {'on': ('q', 'x')} krock {}
+OK chenkeli pos 148 - 155 skillnader mot nyckel 2 {'sn': ('s', 'c'), 'on': ('q', 'h')} krock {'on': 'h'}
+OK chqenkeli pos 147 - 155 skillnader mot nyckel 2 {'ei': ('t', 'c'), 'sn': ('s', 'h')} krock {'sn': 'h'}
+OK cxenkeli pos 148 - 155 skillnader mot nyckel 2 {'sn': ('s', 'c'), 'on': ('q', 'x')} krock {}
+OK chxenkeli pos 147 - 155 skillnader mot nyckel 3 {'ei': ('t', 'c'), 'sn': ('s', 'h'), 'on': ('q', 'x')} krock {'sn': 'h'}
+OK tchqenkeli pos 146 - 155 skillnader mot nyckel 3 {'ez': ('m', 't'), 'ei': ('t', 'c'), 'sn': ('s', 'h')} krock {'sn': 'h'}
+OK tshqenkeli pos 146 - 155 skillnader mot nyckel 3 {'ez': ('m', 't'), 'ei': ('t', 's'), 'sn': ('s', 'h')} krock {'sn': 'h'}
+OK tchxenkeli pos 146 - 155 skillnader mot nyckel 4 {'ez': ('m', 't'), 'ei': ('t', 'c'), 'sn': ('s', 'h'), 'on': ('q', 'x')} krock {'sn': 'h'}
+OK tshxenkeli pos 146 - 155 skillnader mot nyckel 4 {'ez': ('m', 't'), 'ei': ('t', 's'), 'sn': ('s', 'h'), 'on': ('q', 'x')} krock {'sn': 'h'}
+--- exempel pa inkonsekventa med akaki:
+akakichenkeli 143 [('bokstav', 'k', 'sz', 'ez'), ('bokstav', 'k', 'ez', 'dg'), ('digram', 'oz', 'a', 'i'), ('bokstav', 'i', 'ei', 'oz')]
+akakichhenkeli 142 [('bokstav', 'a', 'dn', 'sz'), ('bokstav', 'h', 'sn', 'on'), ('bokstav', 'k', 'oz', 'dg'), ('digram', 'oz', 'k', 'i'), ('bokstav', 'i', 'ez', 'oz')]
+akakichkhenkeli 141 [('bokstav', 'a', 'ei', 'oz'), ('bokstav', 'k', 'dn', 'sz'), ('digram', 'oz', 'a', 'i'), ('digram', 'ei', 'a', 'h'), ('bokstav', 'k', 'sz', 'sn'), ('bokstav', 'h', 'ei', 'on'), ('bokstav', 'k', 'sn', 'dg')]
+akakichqenkeli 142 [('bokstav', 'a', 'dn', 'sz'), ('bokstav', 'k', 'oz', 'dg'), ('digram', 'oz', 'k', 'i'), ('bokstav', 'i', 'ez', 'oz')]
+akakichxenkeli 142 [('bokstav', 'a', 'dn', 'sz'), ('bokstav', 'k', 'oz', 'dg'), ('digram', 'oz', 'k', 'i'), ('bokstav', 'i', 'ez', 'oz')]
+akakickhenkeli 142 [('bokstav', 'a', 'dn', 'sz'), ('bokstav', 'k', 'oz', 'sn'), ('bokstav', 'k', 'sn', 'dg'), ('digram', 'oz', 'k', 'i'), ('bokstav', 'i', 'ez', 'oz')]
+akakicqenkeli 143 [('bokstav', 'k', 'sz', 'ez'), ('bokstav', 'k', 'ez', 'dg'), ('digram', 'oz', 'a', 'i'), ('bokstav', 'i', 'ei', 'oz')]
+akakicxenkeli 143 [('bokstav', 'k', 'sz', 'ez'), ('bokstav', 'k', 'ez', 'dg'), ('digram', 'oz', 'a', 'i'), ('bokstav', 'i', 'ei', 'oz')]
+akakitchhenkeli 141 [('bokstav', 'a', 'ei', 'oz'), ('bokstav', 'k', 'dn', 'sz'), ('digram', 'oz', 'a', 'i'), ('digram', 'ei', 'a', 'c'), ('bokstav', 'h', 'sn', 'on'), ('bokstav', 'k', 'sz', 'dg')]
+akakitchkhenkeli 140 [('bokstav', 'a', 'sg', 'dn'), ('bokstav', 'k', 'ei', 'oz'), ('digram', 'oz', 'k', 't'), ('digram', 'ei', 'k', 'h'), ('bokstav', 'k', 'oz', 'sn'), ('bokstav', 'h', 'ei', 'on'), ('bokstav', 'k', 'sn', 'dg'), ('digram', 'oz', 't', 'i'), ('bokstav', 'i', 'sz', 'oz')]
+akakitchqenkeli 141 [('bokstav', 'a', 'ei', 'oz'), ('bokstav', 'k', 'dn', 'sz'), ('digram', 'oz', 'a', 'i'), ('digram', 'ei', 'a', 'c'), ('bokstav', 'k', 'sz', 'dg')]
+akakitchxenkeli 141 [('bokstav', 'a', 'ei', 'oz'), ('bokstav', 'k', 'dn', 'sz'), ('digram', 'oz', 'a', 'i'), ('digram', 'ei', 'a', 'c'), ('bokstav', 'k', 'sz', 'dg')]
+akakitschhenkeli 140 [('bokstav', 'a', 'sg', 'dn'), ('bokstav', 'k', 'ei', 'oz'), ('digram', 'oz', 'k', 't'), ('digram', 'ei', 'k', 'c'), ('bokstav', 'h', 'sn', 'on'), ('bokstav', 'k', 'oz', 'dg'), ('digram', 'oz', 't', 'i'), ('bokstav', 'i', 'sz', 'oz')]
+akakitschkhenkeli 139 [('bokstav', 'a', 'oa', 'ei'), ('bokstav', 'k', 'sg', 'dn'), ('digram', 'oz', 'i', 's'), ('digram', 'ei', 'a', 'h'), ('bokstav', 'k', 'dn', 'sn'), ('bokstav', 'h', 'ei', 'on'), ('bokstav', 'k', 'sn', 'dg'), ('digram', 'oz', 's', 'i')]
+akakitschqenkeli 140 [('bokstav', 'a', 'sg', 'dn'), ('bokstav', 'k', 'ei', 'oz'), ('digram', 'oz', 'k', 't'), ('digram', 'ei', 'k', 'c'), ('bokstav', 'k', 'oz', 'dg'), ('digram', 'oz', 't', 'i'), ('bokstav', 'i', 'sz', 'oz')]
+akakitschxenkeli 140 [('bokstav', 'a', 'sg', 'dn'), ('bokstav', 'k', 'ei', 'oz'), ('digram', 'oz', 'k', 't'), ('digram', 'ei', 'k', 'c'), ('bokstav', 'k', 'oz', 'dg'), ('digram', 'oz', 't', 'i'), ('bokstav', 'i', 'sz', 'oz')]
+akakitshenkeli 142 [('bokstav', 'a', 'dn', 'sz'), ('bokstav', 'k', 'oz', 'dg'), ('digram', 'oz', 'k', 'i'), ('bokstav', 'i', 'ez', 'oz')]
+akakitshhenkeli 141 [('bokstav', 'a', 'ei', 'oz'), ('bokstav', 'k', 'dn', 'sz'), ('digram', 'oz', 'a', 'i'), ('digram', 'ei', 'a', 's'), ('bokstav', 'h', 'sn', 'on'), ('bokstav', 'k', 'sz', 'dg')]
+akakitshkhenkeli 140 [('bokstav', 'a', 'sg', 'dn'), ('bokstav', 'k', 'ei', 'oz'), ('digram', 'oz', 'k', 't'), ('digram', 'ei', 'k', 'h'), ('bokstav', 'k', 'oz', 'sn'), ('bokstav', 'h', 'ei', 'on'), ('bokstav', 'k', 'sn', 'dg'), ('digram', 'oz', 't', 'i'), ('bokstav', 'i', 'sz', 'oz')]
+akakitshqenkeli 141 [('bokstav', 'a', 'ei', 'oz'), ('bokstav', 'k', 'dn', 'sz'), ('digram', 'oz', 'a', 'i'), ('digram', 'ei', 'a', 's'), ('bokstav', 'k', 'sz', 'dg')]
+akakitshxenkeli 141 [('bokstav', 'a', 'ei', 'oz'), ('bokstav', 'k', 'dn', 'sz'), ('digram', 'oz', 'a', 'i'), ('digram', 'ei', 'a', 's'), ('bokstav', 'k', 'sz', 'dg')]
+akakitskhenkeli 141 [('bokstav', 'a', 'ei', 'oz'), ('bokstav', 'k', 'dn', 'sz'), ('digram', 'oz', 'a', 'i'), ('digram', 'ei', 'a', 's'), ('bokstav', 'k', 'sz', 'sn'), ('bokstav', 'k', 'sn', 'dg')]
+akakitsqenkeli 142 [('bokstav', 'a', 'dn', 'sz'), ('bokstav', 'k', 'oz', 'dg'), ('digram', 'oz', 'k', 'i'), ('bokstav', 'i', 'ez', 'oz')]
+akakitsxenkeli 142 [('bokstav', 'a', 'dn', 'sz'), ('bokstav', 'k', 'oz', 'dg'), ('digram', 'oz', 'k', 'i'), ('bokstav', 'i', 'ez', 'oz')]

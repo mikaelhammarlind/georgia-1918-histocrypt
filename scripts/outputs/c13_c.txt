@@ -1,0 +1,8 @@
+c foljt av: [('ch', 7570), ('cy', 27), ('cg', 18), ('ci', 16), ('ca', 16), ('co', 12), ('cb', 11), ('cr', 10)] totalt 7708
+tecken fore c: [('ac', 1931), ('ic', 1355), ('sc', 783), ('rc', 760), ('ec', 625), ('mc', 403)]
+alternativ konvention (ც/წ = c): andel c 0.0304
+  c foljt av: [('ch', 7569), ('ca', 3662), ('ci', 3278), ('ce', 2414), ('ck', 1764), ('cq', 1490)]
+cnobebi 4
+cnobebit 0
+cerili 35
+certili 0

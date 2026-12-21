@@ -1,0 +1,67 @@
+utan lasning: -4.5488 berlinitvrahetiivnimiaravimtanaravitarikelsqekrulobaardadvatqsertilitkveniaravisitqrasertilisnobebitavtavimdrozedhogvesitsertiliakmakhekargathidimtsqenkeli
+tsqenkeli (nuvarande nyckel): poang -4.549 tackning 0.200
+    berlinitvrahetiivnimiaravimtanaravitarikelsqekrulobaardadvatqsertilitkveniaravisitqrasertilisnobebitavtavimdrozedhogvesitsertiliakmakhekargathidimtsqenkeli
+    da=l dg=k di=o dn=h dz=n ei=t en=r ez=m oa=g on=q oz=i sa=b sg=a si=e sn=s sz=d tg=u ti=z tn=v
+cqenkeli: poang -4.963 tackning 0.316
+    berlinitvrametiivnisiaravistanaravitarikelcqekrulobaardadvatqcertilitkveniaravicitqracertilicnobebitavtavisdrozedmogvecitcertiliaksakmekargatmidistcqenkeli
+    da=l dg=k di=o dn=m dz=n ei=t en=r ez=s oa=g on=q oz=i sa=b sg=a si=e sn=c sz=d tg=u ti=z tn=v
+tsxenkeli: poang -4.772 tackning 0.200
+    berlinitvrahetiivnimiaravimtanaravitarikelsxekrulobaardadvatxsertilitkveniaravisitxrasertilisnobebitavtavimdrozedhogvesitsertiliakmakhekargathidimtsxenkeli
+    da=l dg=k di=o dn=h dz=n ei=t en=r ez=m oa=g on=x oz=i sa=b sg=a si=e sn=s sz=d tg=u ti=z tn=v
+cxenkeli: poang -5.028 tackning 0.316
+    berlinitvrametiivnisiaravistanaravitarikelcxekrulobaardadvatxcertilitkveniaravicitxracertilicnobebitavtavisdrozedmogvecitcertiliaksakmekargatmidistcxenkeli
+    da=l dg=k di=o dn=m dz=n ei=t en=r ez=s oa=g on=x oz=i sa=b sg=a si=e sn=c sz=d tg=u ti=z tn=v
+tshenkeli: poang -4.575 tackning 0.200
+    berlinitvrametiivniuiaraviutanaravitarikelshekrplobaardadvathsertilitkveniaravisithrasertilisnobebitavtaviudrozedmogvesitsertiliakuakmekargatmidiutshenkeli
+    da=l dg=k di=o dn=m dz=n ei=t en=r ez=u oa=g on=h oz=i sa=b sg=a si=e sn=s sz=d tg=p ti=z tn=v
+antal 12464
+efter poang:
+  -4.549 tack 0.200 ()
+      berlinitvrahetiivnimiaravimtanaravitarikelsqekrulobaardadvatqsertilitkveniaravisitqrasertilisnobebitavtavimdrozedhogvesitsertiliakmakhekargathidimtsqenkeli
+  -4.549 tack 0.200 ()
+      berlinitvrahetiivnimiaravimtanaravitarikelsqekrulobaardadvatqsertilitkveniaravisitqrasertilisnobebitavtavimdrozedhogvesitsertiliakmakhekargathidimtsqenkeli
+  -4.549 tack 0.200 ()
+      berlinitvrahetiivnimiaravimtanaravitarikelsqekrulobaardadvatqsertilitkveniaravisitqrasertilisnobebitavtavimdrozedhogvesitsertiliakmakhekargathidimtsqenkeli
+  -4.549 tack 0.200 ()
+      berlinitvrahetiivnimiaravimtanaravitarikelsqekrulobaardadvatqsertilitkveniaravisitqrasertilisnobebitavtavimdrozedhogvesitsertiliakmakhekargathidimtsqenkeli
+  -4.549 tack 0.200 ()
+      berlinitvrahetiivnimiaravimtanaravitarikelsqekrulobaardadvatqsertilitkveniaravisitqrasertilisnobebitavtavimdrozedhogvesitsertiliakmakhekargathidimtsqenkeli
+  -4.549 tack 0.200 ()
+      berlinitvrahetiivnimiaravimtanaravitarikelsqekrulobaardadvatqsertilitkveniaravisitqrasertilisnobebitavtavimdrozedhogvesitsertiliakmakhekargathidimtsqenkeli
+  -4.549 tack 0.200 ()
+      berlinitvrahetiivnimiaravimtanaravitarikelsqekrulobaardadvatqsertilitkveniaravisitqrasertilisnobebitavtavimdrozedhogvesitsertiliakmakhekargathidimtsqenkeli
+  -4.549 tack 0.200 ()
+      berlinitvrahetiivnimiaravimtanaravitarikelsqekrulobaardadvatqsertilitkveniaravisitqrasertilisnobebitavtavimdrozedhogvesitsertiliakmakhekargathidimtsqenkeli
+  -4.549 tack 0.200 ()
+      berlinitvrahetiivnimiaravimtanaravitarikelsqekrulobaardadvatqsertilitkveniaravisitqrasertilisnobebitavtavimdrozedhogvesitsertiliakmakhekargathidimtsqenkeli
+  -4.549 tack 0.200 ()
+      berlinitvrahetiivnimiaravimtanaravitarikelsqekrulobaardadvatqsertilitkveniaravisitqrasertilisnobebitavtavimdrozedhogvesitsertiliakmakhekargathidimtsqenkeli
+  -4.549 tack 0.200 ()
+      berlinitvrahetiivnimiaravimtanaravitarikelsqekrulobaardadvatqsertilitkveniaravisitqrasertilisnobebitavtavimdrozedhogvesitsertiliakmakhekargathidimtsqenkeli
+  -4.549 tack 0.200 ()
+      berlinitvrahetiivnimiaravimtanaravitarikelsqekrulobaardadvatqsertilitkveniaravisitqrasertilisnobebitavtavimdrozedhogvesitsertiliakmakhekargathidimtsqenkeli
+efter tackning:
+  -4.667 tack 0.284 (('ez', 's'), ('sn', 'm'))
+      berlinitvrahetiivnisiaravistanaravitarikelmqekrulobaardadvatqmertilitkveniaravimitqramertilimnobebitavtavisdrozedhogvemitmertiliaksakhekargathidistmqenkeli
+  -4.811 tack 0.284 (('ez', 's'), ('sn', 'p'))
+      berlinitvrahetiivnisiaravistanaravitarikelpqekrulobaardadvatqpertilitkveniaravipitqrapertilipnobebitavtavisdrozedhogvepitpertiliaksakhekargathidistpqenkeli
+  -4.945 tack 0.284 (('ez', 's'), ('sn', 'j'))
+      berlinitvrahetiivnisiaravistanaravitarikeljqekrulobaardadvatqjertilitkveniaravijitqrajertilijnobebitavtavisdrozedhogvejitjertiliaksakhekargathidistjqenkeli
+  -5.095 tack 0.284 (('ez', 's'), ('sn', 'c'))
+      berlinitvrahetiivnisiaravistanaravitarikelcqekrulobaardadvatqcertilitkveniaravicitqracertilicnobebitavtavisdrozedhogvecitcertiliaksakhekargathidistcqenkeli
+  -5.132 tack 0.284 (('ez', 's'), ('sn', 'x'))
+      berlinitvrahetiivnisiaravistanaravitarikelxqekrulobaardadvatqxertilitkveniaravixitqraxertilixnobebitavtavisdrozedhogvexitxertiliaksakhekargathidistxqenkeli
+  -5.172 tack 0.284 (('ez', 's'), ('sn', 'f'))
+      berlinitvrahetiivnisiaravistanaravitarikelfqekrulobaardadvatqfertilitkveniaravifitqrafertilifnobebitavtavisdrozedhogvefitfertiliaksakhekargathidistfqenkeli
+  -5.185 tack 0.284 (('ez', 's'), ('sn', 'y'))
+      berlinitvrahetiivnisiaravistanaravitarikelyqekrulobaardadvatqyertilitkveniaraviyitqrayertiliynobebitavtavisdrozedhogveyityertiliaksakhekargathidistyqenkeli
+  -5.185 tack 0.284 (('ez', 's'), ('sn', 'w'))
+      berlinitvrahetiivnisiaravistanaravitarikelwqekrulobaardadvatqwertilitkveniaraviwitqrawertiliwnobebitavtavisdrozedhogvewitwertiliaksakhekargathidistwqenkeli
+  -4.787 tack 0.258 (('da', 's'), ('sn', 'l'))
+      bersinitvrahetiivnimiaravimtanaravitarikeslqekrusobaardadvatqlertisitkveniaravilitqralertisilnobebitavtavimdrozedhogvelitlertisiakmakhekargathidimtlqenkesi
+  -4.863 tack 0.258 (('da', 's'), ('sn', 'p'))
+      bersinitvrahetiivnimiaravimtanaravitarikespqekrusobaardadvatqpertisitkveniaravipitqrapertisipnobebitavtavimdrozedhogvepitpertisiakmakhekargathidimtpqenkesi
+  -4.957 tack 0.258 (('da', 's'), ('sn', 'j'))
+      bersinitvrahetiivnimiaravimtanaravitarikesjqekrusobaardadvatqjertisitkveniaravijitqrajertisijnobebitavtavimdrozedhogvejitjertisiakmakhekargathidimtjqenkesi
+  -5.106 tack 0.258 (('da', 's'), ('sn', 'c'))
+      bersinitvrahetiivnimiaravimtanaravitarikescqekrusobaardadvatqcertisitkveniaravicitqracertisicnobebitavtavimdrozedhogvecitcertisiakmakhekargathidimtcqenkesi

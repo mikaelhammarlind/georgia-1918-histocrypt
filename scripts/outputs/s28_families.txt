@@ -1,0 +1,7 @@
+playfair {'pairs_mean': 78.4167, 'doubled_mean': 0.0033, 'frac_pairs_doubled': 0.0, 'observed_split_pairs_mean': 3.5667, 'frac_pairs_in_split': 0.0455, 'max_split_pairs': 13, 'runs_all_pairs_in_split': 0}
+twosquare {'pairs_mean': 78.3967, 'doubled_mean': 1.9833, 'frac_pairs_doubled': 0.0253, 'observed_split_pairs_mean': 4.8333, 'frac_pairs_in_split': 0.0617, 'max_split_pairs': 14, 'runs_all_pairs_in_split': 0}
+foursquare {'pairs_mean': 78.4133, 'doubled_mean': 3.1833, 'frac_pairs_doubled': 0.0406, 'observed_split_pairs_mean': 3.08, 'frac_pairs_in_split': 0.0393, 'max_split_pairs': 11, 'runs_all_pairs_in_split': 0}
+bifid5 {'pairs_mean': 77.0, 'doubled_mean': 3.6533, 'frac_pairs_doubled': 0.0474, 'observed_split_pairs_mean': 3.8933, 'frac_pairs_in_split': 0.0506, 'max_split_pairs': 10, 'runs_all_pairs_in_split': 0}
+bifid7 {'pairs_mean': 77.0, 'doubled_mean': 3.5767, 'frac_pairs_doubled': 0.0465, 'observed_split_pairs_mean': 3.9833, 'frac_pairs_in_split': 0.0517, 'max_split_pairs': 9, 'runs_all_pairs_in_split': 0}
+bifid155 {'pairs_mean': 77.0, 'doubled_mean': 3.8633, 'frac_pairs_doubled': 0.0502, 'observed_split_pairs_mean': 3.62, 'frac_pairs_in_split': 0.047, 'max_split_pairs': 12, 'runs_all_pairs_in_split': 0}
+chiffret: (155, 0, 155)

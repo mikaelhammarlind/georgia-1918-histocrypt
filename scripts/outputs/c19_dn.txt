@@ -1,0 +1,42 @@
+utan lasning: -4.5488 berlinitvrahetiivnimiaravimtanaravitarikelsqekrulobaardadvatqsertilitkveniaravisitqrasertilisnobebitavtavimdrozedhogvesitsertiliakmakhekargathidimtsqenkeli
+tsqenkeli (nuvarande nyckel): poang -4.549 tackning 0.200
+    berlinitvrahetiivnimiaravimtanaravitarikelsqekrulobaardadvatqsertilitkveniaravisitqrasertilisnobebitavtavimdrozedhogvesitsertiliakmakhekargathidimtsqenkeli
+    da=l dg=k di=o dn=h dz=n ei=t en=r ez=m oa=g on=q oz=i sa=b sg=a si=e sn=s sz=d tg=u ti=z tn=v
+cqenkeli: poang -4.963 tackning 0.316
+    berlinitvrametiivnisiaravistanaravitarikelcqekrulobaardadvatqcertilitkveniaravicitqracertilicnobebitavtavisdrozedmogvecitcertiliaksakmekargatmidistcqenkeli
+    da=l dg=k di=o dn=m dz=n ei=t en=r ez=s oa=g on=q oz=i sa=b sg=a si=e sn=c sz=d tg=u ti=z tn=v
+tsxenkeli: poang -4.772 tackning 0.200
+    berlinitvrahetiivnimiaravimtanaravitarikelsxekrulobaardadvatxsertilitkveniaravisitxrasertilisnobebitavtavimdrozedhogvesitsertiliakmakhekargathidimtsxenkeli
+    da=l dg=k di=o dn=h dz=n ei=t en=r ez=m oa=g on=x oz=i sa=b sg=a si=e sn=s sz=d tg=u ti=z tn=v
+cxenkeli: poang -5.028 tackning 0.316
+    berlinitvrametiivnisiaravistanaravitarikelcxekrulobaardadvatxcertilitkveniaravicitxracertilicnobebitavtavisdrozedmogvecitcertiliaksakmekargatmidistcxenkeli
+    da=l dg=k di=o dn=m dz=n ei=t en=r ez=s oa=g on=x oz=i sa=b sg=a si=e sn=c sz=d tg=u ti=z tn=v
+tshenkeli: poang -4.575 tackning 0.200
+    berlinitvrametiivniuiaraviutanaravitarikelshekrplobaardadvathsertilitkveniaravisithrasertilisnobebitavtaviudrozedmogvesitsertiliakuakmekargatmidiutshenkeli
+    da=l dg=k di=o dn=m dz=n ei=t en=r ez=u oa=g on=h oz=i sa=b sg=a si=e sn=s sz=d tg=p ti=z tn=v
+dn=m ez=a injektiv=False poang -4.424 tack 0.226  berlinitvrametiivnia ... iliakaakmekargatmidiatsqenkeli
+dn=m ez=b injektiv=False poang -4.661 tack 0.200  berlinitvrametiivnib ... iliakbakmekargatmidibtsqenkeli
+dn=m ez=c injektiv=True poang -4.781 tack 0.200  berlinitvrametiivnic ... iliakcakmekargatmidictsqenkeli
+dn=m ez=d injektiv=False poang -4.476 tack 0.200  berlinitvrametiivnid ... iliakdakmekargatmididtsqenkeli
+dn=m ez=e injektiv=False poang -4.515 tack 0.200  berlinitvrametiivnie ... iliakeakmekargatmidietsqenkeli
+dn=m ez=f injektiv=True poang -4.874 tack 0.200  berlinitvrametiivnif ... iliakfakmekargatmidiftsqenkeli
+dn=m ez=g injektiv=False poang -4.537 tack 0.200  berlinitvrametiivnig ... iliakgakmekargatmidigtsqenkeli
+dn=m ez=h injektiv=True poang -4.673 tack 0.200  berlinitvrametiivnih ... iliakhakmekargatmidihtsqenkeli
+dn=m ez=i injektiv=False poang -4.500 tack 0.200  berlinitvrametiivnii ... iliakiakmekargatmidiitsqenkeli
+dn=m ez=j injektiv=True poang -4.789 tack 0.200  berlinitvrametiivnij ... iliakjakmekargatmidijtsqenkeli
+dn=m ez=k injektiv=False poang -4.547 tack 0.200  berlinitvrametiivnik ... iliakkakmekargatmidiktsqenkeli
+dn=m ez=l injektiv=False poang -4.461 tack 0.200  berlinitvrametiivnil ... iliaklakmekargatmidiltsqenkeli
+dn=m ez=m injektiv=False poang -4.420 tack 0.200  berlinitvrametiivnim ... iliakmakmekargatmidimtsqenkeli
+dn=m ez=n injektiv=False poang -4.443 tack 0.239  berlinitvrametiivnin ... iliaknakmekargatmidintsqenkeli
+dn=m ez=o injektiv=False poang -4.558 tack 0.200  berlinitvrametiivnio ... iliakoakmekargatmidiotsqenkeli
+dn=m ez=p injektiv=True poang -4.663 tack 0.200  berlinitvrametiivnip ... iliakpakmekargatmidiptsqenkeli
+dn=m ez=q injektiv=False poang -4.727 tack 0.200  berlinitvrametiivniq ... iliakqakmekargatmidiqtsqenkeli
+dn=m ez=r injektiv=False poang -4.484 tack 0.200  berlinitvrametiivnir ... iliakrakmekargatmidirtsqenkeli
+dn=m ez=s injektiv=False poang -4.339 tack 0.355  berlinitvrametiivnis ... iliaksakmekargatmidistsqenkeli
+dn=m ez=t injektiv=False poang -4.409 tack 0.232  berlinitvrametiivnit ... iliaktakmekargatmidittsqenkeli
+dn=m ez=u injektiv=False poang -4.536 tack 0.200  berlinitvrametiivniu ... iliakuakmekargatmidiutsqenkeli
+dn=m ez=v injektiv=False poang -4.472 tack 0.200  berlinitvrametiivniv ... iliakvakmekargatmidivtsqenkeli
+dn=m ez=w injektiv=True poang -4.874 tack 0.200  berlinitvrametiivniw ... iliakwakmekargatmidiwtsqenkeli
+dn=m ez=x injektiv=True poang -4.818 tack 0.200  berlinitvrametiivnix ... iliakxakmekargatmidixtsqenkeli
+dn=m ez=y injektiv=True poang -4.874 tack 0.200  berlinitvrametiivniy ... iliakyakmekargatmidiytsqenkeli
+dn=m ez=z injektiv=False poang -4.764 tack 0.200  berlinitvrametiivniz ... iliakzakmekargatmidiztsqenkeli

@@ -1,0 +1,14 @@
+sista 20 grupper: dg sg en oa sg ei dn oz sz oz ez ei sn on si dz dg si da oz
+sista 20 i losningen: kargathidimtsqenkeli
+antal konfliktfria inpassningar (internt konsekventa): 11
+diff mot nyckel 2 crib cxenkeli pos 148 - 155 lika 5 skillnader [('sn', 's', 'c'), ('on', 'q', 'x')] krock med andra digram []
+diff mot nyckel 3 crib chxenkeli pos 147 - 155 lika 5 skillnader [('ei', 't', 'c'), ('sn', 's', 'h'), ('on', 'q', 'x')] krock med andra digram [('sn', 'h')]
+diff mot nyckel 3 crib chhenkeli pos 147 - 155 lika 5 skillnader [('ei', 't', 'c'), ('sn', 's', 'h'), ('on', 'q', 'h')] krock med andra digram [('sn', 'h'), ('on', 'h')]
+diff mot nyckel 3 crib cchenkeli pos 147 - 155 lika 5 skillnader [('ei', 't', 'c'), ('sn', 's', 'c'), ('on', 'q', 'h')] krock med andra digram [('on', 'h')]
+diff mot nyckel 4 crib chkhenkeli pos 146 - 155 lika 5 skillnader [('ez', 'm', 'c'), ('ei', 't', 'h'), ('sn', 's', 'k'), ('on', 'q', 'h')] krock med andra digram [('ei', 'h'), ('on', 'h')]
+diff mot nyckel 4 crib tshhenkeli pos 146 - 155 lika 5 skillnader [('ez', 'm', 't'), ('ei', 't', 's'), ('sn', 's', 'h'), ('on', 'q', 'h')] krock med andra digram [('sn', 'h'), ('on', 'h')]
+diff mot nyckel 6 crib cheneli pos 146 - 152 lika 1 skillnader [('ez', 'm', 'c'), ('ei', 't', 'h'), ('sn', 's', 'e'), ('on', 'q', 'n'), ('dz', 'n', 'l'), ('dg', 'k', 'i')] krock med andra digram [('ei', 'h'), ('dz', 'l'), ('dg', 'i')]
+diff mot nyckel 7 crib cxenkeli pos 145 - 152 lika 1 skillnader [('oz', 'i', 'c'), ('ez', 'm', 'x'), ('ei', 't', 'e'), ('sn', 's', 'n'), ('on', 'q', 'k'), ('dz', 'n', 'l'), ('dg', 'k', 'i')] krock med andra digram [('dz', 'l')]
+diff mot nyckel 8 crib chxenkeli pos 144 - 152 lika 1 skillnader [('sz', 'd', 'c'), ('oz', 'i', 'h'), ('ez', 'm', 'x'), ('ei', 't', 'e'), ('sn', 's', 'n'), ('on', 'q', 'k'), ('dz', 'n', 'l'), ('dg', 'k', 'i')] krock med andra digram [('oz', 'h'), ('dz', 'l')]
+diff mot nyckel 8 crib chhenkeli pos 144 - 152 lika 1 skillnader [('sz', 'd', 'c'), ('oz', 'i', 'h'), ('ez', 'm', 'h'), ('ei', 't', 'e'), ('sn', 's', 'n'), ('on', 'q', 'k'), ('dz', 'n', 'l'), ('dg', 'k', 'i')] krock med andra digram [('oz', 'h'), ('ez', 'h'), ('dz', 'l')]
+diff mot nyckel 8 crib cchenkeli pos 144 - 152 lika 1 skillnader [('sz', 'd', 'c'), ('oz', 'i', 'c'), ('ez', 'm', 'h'), ('ei', 't', 'e'), ('sn', 's', 'n'), ('on', 'q', 'k'), ('dz', 'n', 'l'), ('dg', 'k', 'i')] krock med andra digram [('ez', 'h'), ('dz', 'l')]

@@ -1,0 +1,33 @@
+utan lasning: -4.5488 berlinitvrahetiivnimiaravimtanaravitarikelsqekrulobaardadvatqsertilitkveniaravisitqrasertilisnobebitavtavimdrozedhogvesitsertiliakmakhekargathidimtsqenkeli
+tsqenkeli (nuvarande nyckel): poang -4.549 tackning 0.200
+    berlinitvrahetiivnimiaravimtanaravitarikelsqekrulobaardadvatqsertilitkveniaravisitqrasertilisnobebitavtavimdrozedhogvesitsertiliakmakhekargathidimtsqenkeli
+    da=l dg=k di=o dn=h dz=n ei=t en=r ez=m oa=g on=q oz=i sa=b sg=a si=e sn=s sz=d tg=u ti=z tn=v
+cqenkeli: poang -4.963 tackning 0.316
+    berlinitvrametiivnisiaravistanaravitarikelcqekrulobaardadvatqcertilitkveniaravicitqracertilicnobebitavtavisdrozedmogvecitcertiliaksakmekargatmidistcqenkeli
+    da=l dg=k di=o dn=m dz=n ei=t en=r ez=s oa=g on=q oz=i sa=b sg=a si=e sn=c sz=d tg=u ti=z tn=v
+tsxenkeli: poang -4.772 tackning 0.200
+    berlinitvrahetiivnimiaravimtanaravitarikelsxekrulobaardadvatxsertilitkveniaravisitxrasertilisnobebitavtavimdrozedhogvesitsertiliakmakhekargathidimtsxenkeli
+    da=l dg=k di=o dn=h dz=n ei=t en=r ez=m oa=g on=x oz=i sa=b sg=a si=e sn=s sz=d tg=u ti=z tn=v
+cxenkeli: poang -5.028 tackning 0.316
+    berlinitvrametiivnisiaravistanaravitarikelcxekrulobaardadvatxcertilitkveniaravicitxracertilicnobebitavtavisdrozedmogvecitcertiliaksakmekargatmidistcxenkeli
+    da=l dg=k di=o dn=m dz=n ei=t en=r ez=s oa=g on=x oz=i sa=b sg=a si=e sn=c sz=d tg=u ti=z tn=v
+tshenkeli: poang -4.575 tackning 0.200
+    berlinitvrametiivniuiaraviutanaravitarikelshekrplobaardadvathsertilitkveniaravisithrasertilisnobebitavtaviudrozedmogvesitsertiliakuakmekargatmidiutshenkeli
+    da=l dg=k di=o dn=m dz=n ei=t en=r ez=u oa=g on=h oz=i sa=b sg=a si=e sn=s sz=d tg=p ti=z tn=v
+A nuvarande nyckel: poang -4.549 tackning 0.200 homofonoverskott 0
+    berlinitvrahetiivnimiaravimtanaravitarikelsqekrulobaardadvatqsertilitkveniaravisitqrasertilisnobebitavtavimdrozedhogvesitsertiliakmakhekargathidimtsqenkeli
+    ord: [(31, 'aravitar'), (31, 'aravitari'), (34, 'vitar'), (34, 'vitari'), (69, 'tkven'), (69, 'tkveni'), (75, 'aravis'), (108, 'droze'), (136, 'karga')]
+B dn=m, ez=m (homofon): poang -4.420 tackning 0.200 homofonoverskott 1
+    berlinitvrametiivnimiaravimtanaravitarikelsqekrulobaardadvatqsertilitkveniaravisitqrasertilisnobebitavtavimdrozedmogvesitsertiliakmakmekargatmidimtsqenkeli
+    ord: [(31, 'aravitar'), (31, 'aravitari'), (34, 'vitar'), (34, 'vitari'), (69, 'tkven'), (69, 'tkveni'), (75, 'aravis'), (108, 'droze'), (136, 'karga')]
+C dn=m, ez=s (homofon ez=sn=s): poang -4.339 tackning 0.355 homofonoverskott 1
+    berlinitvrametiivnisiaravistanaravitarikelsqekrulobaardadvatqsertilitkveniaravisitqrasertilisnobebitavtavisdrozedmogvesitsertiliaksakmekargatmidistsqenkeli
+    ord: [(22, 'aravis'), (25, 'vistan'), (31, 'aravitar'), (31, 'aravitari'), (34, 'vitar'), (34, 'vitari'), (69, 'tkven'), (69, 'tkveni'), (75, 'aravis'), (103, 'tavis'), (108, 'droze'), (131, 'sakme'), (136, 'karga'), (142, 'midis')]
+D dn=m, ez=s, on=i (homofoner): poang -4.228 tackning 0.387 homofonoverskott 2
+    berlinitvrametiivnisiaravistanaravitarikelsiekrulobaardadvatisertilitkveniaravisitirasertilisnobebitavtavisdrozedmogvesitsertiliaksakmekargatmidistsienkeli
+    ord: [(22, 'aravis'), (25, 'vistan'), (31, 'aravitar'), (31, 'aravitari'), (34, 'vitar'), (34, 'vitari'), (69, 'tkven'), (69, 'tkveni'), (75, 'aravis'), (81, 'itira'), (103, 'tavis'), (108, 'droze'), (131, 'sakme'), (136, 'karga'), (142, 'midis')]
+E dn=m, ez=c (injektiv): poang -4.781 tackning 0.200 homofonoverskott 0
+    berlinitvrametiivniciaravictanaravitarikelsqekrulobaardadvatqsertilitkveniaravisitqrasertilisnobebitavtavicdrozedmogvesitsertiliakcakmekargatmidictsqenkeli
+    ord: [(31, 'aravitar'), (31, 'aravitari'), (34, 'vitar'), (34, 'vitari'), (69, 'tkven'), (69, 'tkveni'), (75, 'aravis'), (108, 'droze'), (136, 'karga')]
+dn positioner [12, 114, 134, 142]
+ez positioner [20, 27, 107, 131, 146]

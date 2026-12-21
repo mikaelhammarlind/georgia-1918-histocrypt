@@ -1,0 +1,5 @@
+fr {'chars': 2479684, 'tetragrams': 2479681, 'distinct': 42675, 'real_mean': -3.924, 'real_p5': -4.084, 'shuf_mean': -6.635, 'shuf_p95': -6.235}
+en {'chars': 3515448, 'tetragrams': 3515445, 'distinct': 66441, 'real_mean': -4.079, 'real_p5': -4.282, 'shuf_mean': -6.865, 'shuf_p95': -6.484}
+de {'chars': 619942, 'tetragrams': 619939, 'distinct': 32929, 'real_mean': -3.881, 'real_p5': -4.058, 'shuf_mean': -6.703, 'shuf_p95': -6.384}
+ru_lat {'chars': 414386, 'tetragrams': 414383, 'distinct': 41044, 'real_mean': -4.115, 'real_p5': -4.332, 'shuf_mean': -6.507, 'shuf_p95': -6.251}
+ka_lat {'chars': 897142, 'tetragrams': 897139, 'distinct': 44646, 'real_mean': -4.063, 'real_p5': -4.246, 'shuf_mean': -6.428, 'shuf_p95': -6.079}

@@ -1,0 +1,21 @@
+ez= m
+   1 berlinitvrahetiivnimiaravimtana
+  32 ravitarikelsqekrulobaardadvatqs
+  63 ertilitkveniaravisitqrasertilis
+  94 nobebitavtavimdrozedhogvesitser
+ 125 tiliakmakhekargathidimtsqenkeli
+ez= s
+   1 berlinitvrahetiivnisiaravistana
+  32 ravitarikelsqekrulobaardadvatqs
+  63 ertilitkveniaravisitqrasertilis
+  94 nobebitavtavisdrozedhogvesitser
+ 125 tiliaksakhekargathidistsqenkeli
+ez= n
+   1 berlinitvrahetiivniniaravintana
+  32 ravitarikelsqekrulobaardadvatqs
+  63 ertilitkveniaravisitqrasertilis
+  94 nobebitavtavindrozedhogvesitser
+ 125 tiliaknakhekargathidintsqenkeli
+tavistavis 0; tavistavis 0; tavis 178; tavistvis 23; dros 186; droze 8; droit 2; drois 2; tavistavisdroze 0; drouli 3; drosve 1; vnisi 0; nisani 0; gzavnili 0; gamogzavnili 2; aris 238; aravis 47; aravin 64; araferi 0; araperi 68; ara 528; 
+[('tavis', 178), ('tavisi', 155), ('tavistvis', 23), ('tavisas', 12), ('tavisupali', 10), ('tavisuplad', 9), ('tavisupleba', 9), ('tavisis', 7), ('taviseburad', 7), ('tavisuplebani', 6), ('tavisuplebata', 6), ('tavistavad', 6), ('tavisuplebis', 5), ('gantavisupldes', 5), ('tavisa', 4)]
+[('gagzavna', 11), ('gamogigzavni', 5), ('gavugzavnot', 2), ('gavgzavno', 2), ('gaugzavna', 2), ('gaegzavna', 2), ('gamogzavne', 2), ('gamomigzavne', 2), ('gagzavnili', 2), ('gamogzavnili', 2), ('gamogzavna', 1), ('chamogzavnian', 1), ('tsargzavnnes', 1), ('tsarmogzavna', 1), ('mogzavna', 1)]

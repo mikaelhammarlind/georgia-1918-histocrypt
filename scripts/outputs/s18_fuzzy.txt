@@ -1,0 +1,39 @@
+  6 nitvra : natvra
+ 22 aravim : aravin aravis
+ 25 vimtan : vistan
+ 27 mtanar : mtavar
+ 30 naravitar : aravitar
+ 30 naravitari : aravitari
+ 31 aravit : aravin aravis
+ 31 aravita : aravina aravitar
+ 31 aravitar = aravitari aravitar
+ 31 aravitari = aravitari aravitar
+ 31 aravitarik : aravitari
+ 32 ravita : davita
+ 32 ravitar : aravitar
+ 32 ravitari : aravitari
+ 33 avitar : vitar
+ 33 avitari : vitari
+ 34 vitari = vitar vitari
+ 34 vitarik : vitari
+ 36 tarike : tarikh
+ 37 arikel : arakel
+ 52 aardad : mardad
+ 68 itkven : tkven
+ 68 itkveni : tkveni
+ 69 tkveni = tkven tkveni tkvens tkvenis tkueni tkvena
+ 69 tkvenia = tkveni tkvenma tkvenis tkvena
+ 74 iaravis : aravis
+ 75 aravis = aravin aravis
+ 75 aravisi = aravis
+ 76 ravisi : tavisi
+ 80 sitqra : sitqva sitqua
+ 80 sitqras : sitqvas
+ 85 aserti : aseti
+ 92 isnobebi : tsnobebi
+ 93 snobebi : tsnobebi
+ 96 bebita : bebia nebita
+107 mdroze : droze
+108 drozed : droze
+135 ekarga : karga
+136 kargat : kargad karga

@@ -1,0 +1,219 @@
+{
+ "ბერლინი": {
+  "found": true,
+  "defs": [
+   "# {{place|ka|caplc|c/Germany|t1=Berlin}}",
+   "# {{place|ka|state|c/Germany|containing the capital city|t1=Berlin}}"
+  ]
+ },
+ "თვრამეტი": {
+  "found": true,
+  "defs": [
+   "# {{cln|ka|cardinal numbers}} [[eighteen]] (18)"
+  ]
+ },
+ "ივნისი": {
+  "found": true,
+  "defs": [
+   "# [[June]]"
+  ]
+ },
+ "არავის": {
+  "found": false,
+  "err": "'parse'"
+ },
+ "თან": {
+  "found": true,
+  "defs": [
+   "# [[with]], [[alongside]] (mostly the listener)"
+  ]
+ },
+ "არავისთან": {
+  "found": false,
+  "err": "'parse'"
+ },
+ "არავითარი": {
+  "found": true,
+  "defs": [
+   "# [[no]] [[kind]] of, [[not]] [[any]] [[kind]] of, no ... [[whatsoever]]"
+  ]
+ },
+ "თქვენი": {
+  "found": true,
+  "defs": [
+   "# {{lb|ka|formal|or plural}} [[your]], [[yours]]"
+  ]
+ },
+ "არავისი": {
+  "found": false,
+  "err": "'parse'"
+ },
+ "სიტყვა": {
+  "found": true,
+  "defs": [
+   "# [[word]]",
+   "# [[talk]], [[conversation]]",
+   "# what is to be said",
+   "# [[speech]]"
+  ]
+ },
+ "წერილი": {
+  "found": true,
+  "defs": [
+   "# [[letter]] {{gloss|message}}"
+  ]
+ },
+ "ცნობები": {
+  "found": false,
+  "err": "'parse'"
+ },
+ "ცნობებით": {
+  "found": false,
+  "err": "'parse'"
+ },
+ "თავის": {
+  "found": true,
+  "defs": [
+   "# {{inflection of|ka|თავი||gen|s}}",
+   "# {{inflection of|ka|თავისი||dat|s}}"
+  ]
+ },
+ "დროზე": {
+  "found": true,
+  "defs": [
+   "# [[on time]]",
+   "# [[now]]"
+  ]
+ },
+ "საქმე": {
+  "found": true,
+  "defs": [
+   "# [[affair]]",
+   "# [[business]]",
+   "# [[matter]], [[case]]"
+  ]
+ },
+ "კარგად": {
+  "found": true,
+  "defs": [
+   "# [[well]]",
+   "# [[bye]]"
+  ]
+ },
+ "კარგათ": {
+  "found": false,
+  "err": "'parse'"
+ },
+ "მიდის": {
+  "found": true,
+  "defs": [
+   "# {{lb|ka|intransitive|with preverb {{l|ka|მი-}}}} to [[go]]",
+   "# {{lb|ka|intransitive|with preverb {{l|ka|წა-}}}} to [[leave]] for; to [[go]]"
+  ]
+ },
+ "ჩხენკელი": {
+  "found": false,
+  "err": "'parse'"
+ },
+ "შერთილი": {
+  "found": false,
+  "err": "'parse'"
+ },
+ "ჩერთილი": {
+  "found": false,
+  "err": "'parse'"
+ },
+ "ხელშეკრულება": {
+  "found": true,
+  "defs": [
+   "# [[contract]], [[covenant]], [[treaty]]"
+  ]
+ },
+ "ხელშეკრულობა": {
+  "found": false,
+  "err": "'parse'"
+ },
+ "ჰოგვესი": {
+  "found": false,
+  "err": "'parse'"
+ },
+ "მოგვესმა": {
+  "found": false,
+  "err": "'parse'"
+ },
+ "არდადვა": {
+  "found": false,
+  "err": "'parse'"
+ },
+ "ითხრა": {
+  "found": false,
+  "err": "'parse'"
+ },
+ "თხრა": {
+  "found": true,
+  "defs": [
+   "# [[digging]], [[excavation]], [[hollowing out]]",
+   "# {{verbal noun of|ka|თხრის|t=to dig, to excavate}}",
+   "# {{verbal noun of|ka|ითხრის|t=to dig for oneself}}",
+   "# {{verbal noun of|ka|უთხრის|t=to dig for someone}}",
+   "# {{verbal noun of|ka|ითხრება|t=to be dug, to be excavated}}",
+   "# {{verbal noun of|ka|ეთხრება|t=to be dug for someone}}"
+  ]
+ },
+ "ერთობა": {
+  "found": true,
+  "defs": [
+   "# [[unity]], [[oneness]]",
+   "# {{lb|ka|archaic}} [[similarity]]",
+   "# {{lb|ka|archaic}} [[relation]], [[connectedness]]"
+  ]
+ },
+ "შეერთებული": {
+  "found": true,
+  "defs": [
+   "# {{past participle of|ka|შეერთდება}}"
+  ]
+ },
+ "მიიღეს": {
+  "found": false,
+  "err": "'parse'"
+ },
+ "მიღებული": {
+  "found": true,
+  "defs": [
+   "# [[received]], [[got]]",
+   "# {{lb|ka|figurative}} [[approved]]"
+  ]
+ },
+ "აქ": {
+  "found": true,
+  "defs": [
+   "# [[here]]",
+   "# {{lb|ka|colloquial|informal}} {{nonstandard form of|ka|აქვს}}",
+   "# {{lb|ka|colloquial|informal}} {{nonstandard form of|ka|აქვთ}}"
+  ]
+ },
+ "სნობ": {
+  "found": false,
+  "err": "'parse'"
+ },
+ "ცნობა": {
+  "found": true,
+  "defs": [
+   "# [[information]], [[notice]], [[news]]",
+   "# [[certificate]], official [[statement]], [[reference]] {{q|documentary proof}}",
+   "# [[consciousness]], [[awareness]], [[wits]] {{q|archaic or literary}}",
+   "# {{verbal noun of|ka|ცნობს|t=to recognize, acknowledge, identify}}",
+   "# {{verbal noun of|ka|იცნობს|t=to know, be acquainted with}}",
+   "# {{verbal noun of|ka|ეცნობა|t=to get acquainted with, familiarize oneself with}}"
+  ]
+ },
+ "მოგვესი": {
+  "found": false,
+  "err": "'parse'"
+ },
+ "დადვა": {
+  "found": false,
+  "err": "'parse'"
+ }
+}

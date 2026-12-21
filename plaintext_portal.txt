@@ -1,0 +1,13 @@
+# Proposed plaintext in the line order of the ciphertext. Each line: line | Latin letters as deciphered | Georgian words.
+# Word divisions and the Georgian rendering are editorial (no word spaces in the ciphertext).
+# In the Georgian column, digraphs are rendered as one letter (ch = შ, th = თ, tch = ჩ) and თავ-თავის keeps its hyphen.
+001 | berlini tvramet | ბერლინი თვრამეტი-
+002 | i ivnisi aravistan | -თვრამეტი ივნისი არავისთან
+003 | aravitari kelchek | არავითარი ხელშეკრულობა-
+004 | ruloba ar dadvath c | -ხელშეკრულობა არ დადვათ წერტილი-
+005 | ertili tkveni ara v | -წერტილი თქვენი არა ვიცით-
+006 | icith ra certili cn | -ვიცით რა წერტილი ცნობები-
+007 | obebi tavtavis dro | -ცნობები თავ-თავის დროზედ-
+008 | zed mogvecit certi | -დროზედ მოგვეცით წერტილი-
+009 | li ak sakme kargat mid | -წერტილი აქ საქმე კარგათ მიდის-
+010 | is tchenkeli | -მიდის ჩხენკელი

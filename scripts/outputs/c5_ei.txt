@@ -1,0 +1,17 @@
+8 ini[t]vra
+14 ahe[t]iiv
+28 vim[t]ana
+36 avi[t]ari
+60 dva[t]qse
+65 ser[t]ili
+69 ili[t]kve
+82 isi[t]qra
+89 ser[t]ili
+100 ebi[t]avt
+103 tav[t]avi
+121 esi[t]ser
+125 ser[t]ili
+141 rga[t]hid
+147 dim[t]sqe
+ei antal 15
+a -4.960 tack 0.135 dimasqenkeli | b -5.258 tack 0.103 dimbsqenkeli | c -5.616 tack 0.103 dimcsqenkeli | d -4.996 tack 0.174 dimdsqenkeli | e -5.151 tack 0.103 dimesqenkeli | f -5.959 tack 0.103 dimfsqenkeli | g -5.099 tack 0.103 dimgsqenkeli | h -5.496 tack 0.103 dimhsqenkeli | i -5.011 tack 0.103 dimisqenkeli | j -5.562 tack 0.103 dimjsqenkeli | k -5.006 tack 0.135 dimksqenkeli | l -5.216 tack 0.103 dimlsqenkeli | m -5.049 tack 0.103 dimmsqenkeli | n -5.074 tack 0.148 dimnsqenkeli | o -5.283 tack 0.103 dimosqenkeli | p -5.272 tack 0.103 dimpsqenkeli | q -5.418 tack 0.103 dimqsqenkeli | r -5.191 tack 0.103 dimrsqenkeli | s -4.770 tack 0.142 dimssqenkeli | t -4.549 tack 0.200 dimtsqenkeli | u -5.524 tack 0.103 dimusqenkeli | v -5.150 tack 0.103 dimvsqenkeli | w -5.976 tack 0.103 dimwsqenkeli | x -5.882 tack 0.103 dimxsqenkeli | y -5.976 tack 0.103 dimysqenkeli | z -5.380 tack 0.103 dimzsqenkeli | 
