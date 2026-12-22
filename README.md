@@ -2,7 +2,7 @@
 
 Prepared 17 December 2026 for the HistoCrypt 2027 cipher-solutions portal (https://ciphersolutions.histocrypt.org/).
 Human solver: Mikael Hammarlind (affiliation: Independent researcher).
-Status of the proposed solution: PROVISIONAL. Nothing in this package has been submitted or uploaded. Repository: https://github.com/mikaelhammarlind-spec/georgia-1918-histocrypt
+Status of the proposed solution: PROVISIONAL. Nothing in this package has been submitted or uploaded. Repository: https://github.com/mikaelhammarlind/georgia-1918-histocrypt
 
 ## Source
 

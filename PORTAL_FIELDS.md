@@ -65,7 +65,7 @@ Google Translate; Google; used December 2026; Georgian to English; word and phra
 MyMemory; [provider not recorded]; used December 2026; Georgian to English; word lookups; treated as unreliable where it returned errors.
 Wiktionary; Wikimedia Foundation; used December 2026; word lookups.
 
-Public or permanent project repository: https://github.com/mikaelhammarlind-spec/georgia-1918-histocrypt
+Public or permanent project repository: https://github.com/mikaelhammarlind/georgia-1918-histocrypt
 
 Analysis of unresolved or ambiguous parts:
 U-01 | whole text | transcription not checked against the archival image | transcription errors cannot be excluded.

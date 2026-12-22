@@ -1,6 +1,6 @@
 # Checklista: HistoCrypt-inlämning, georgiska telegrammet 18 juni 1918
 
-Repo: https://github.com/mikaelhammarlind-spec/georgia-1918-histocrypt (uppackade filer, ingen zip). Inget har lämnats in i portalen.
+Repo: https://github.com/mikaelhammarlind/georgia-1918-histocrypt (uppackade filer, ingen zip). Inget har lämnats in i portalen.
 
 ## Vad som ingår
 - Maskinläsbara filer: ciphertext.txt, key.json, alignment.csv, alignment_portal.txt, plaintext_latin.txt, plaintext_georgian.txt, plaintext_portal.txt, translation_en.txt.
